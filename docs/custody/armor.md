@@ -46,13 +46,13 @@ $ dotenvx encrypt
 
 ## Run
 
+When you run your app, Dotenvx gets the private key from Armor and loads your decrypted environment variables.
+
 ```console
 $ dotenvx run -- node index.js
 ⟐ injected env (3) from .env (031 F20) via Armor ⛨
 ```
 {: copy="dotenvx run -- node index.js"}
-
-When you run your app, Dotenvx gets the private key from Armor and loads your decrypted environment variables.
 
 ## Team access
 

@@ -106,9 +106,9 @@ Create a separate .env.production:
 
 ```dotenv
 # .env.production
-HELLO="Production"
+HELLO="production"
 ```
-{: copy='HELLO="Production"'}
+{: copy='HELLO="production"'}
 
 ```console
 $ dotenvx encrypt -f .env.production
@@ -132,6 +132,8 @@ Run your deployed app with:
 
 ```console
 $ dotenvx run -f .env.production -- node index.js
+⟐ injected env (2) from .env.production (03A 61D) via .env.keys ⛉
+Hello production
 ```
 {: copy="dotenvx run -f .env.production -- node index.js"}
 

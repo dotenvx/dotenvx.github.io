@@ -8,11 +8,16 @@ eyebrow_href: "/docs/custody/"
 mark: Armor
 ---
 
+## Install Armor
+
+Add Armor to your Dotenvx installation.
+
+```console
+$ dotenvx install --add armor
+```
+{: copy="dotenvx install --add armor"}
+
 Keep your encrypted `.env` in your project. Let Armor manage access to its private key.
-
-## Production deployment
-
-[**Deploy Armor on Heroku →**](/docs/custody/armor/heroku/) Build and release an image, authenticate the running workload, and verify its key-access audit event. The guide also covers cold starts, Armor outages, and the Enclaved Key alternative.
 
 ## Store
 

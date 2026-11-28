@@ -41,23 +41,6 @@ $ dotenvx encrypt
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
-## Store
-
-Start with an [encrypted .env](/docs/custody/classic/). Sign in, then move its private key into Armor:
-
-```console
-$ dotenvx install --add armor
-$ dotenvx armor login
-$ dotenvx armor up
-```
-{: copy="dotenvx install --add armor
-dotenvx armor login
-dotenvx armor up"}
-
-Dotenvx removes the local key after Armor accepts it. Your `.env` stays encrypted.
-
-For a specific environment, use `dotenvx armor up -f .env.production`.
-
 ## Run
 
 ```console

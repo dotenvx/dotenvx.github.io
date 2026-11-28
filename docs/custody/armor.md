@@ -49,7 +49,7 @@ $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx requests the key from Armor before starting your app. Sign in on each machine that needs access. If approval is required, approve the request in Armor.
+Dotenvx requests the key from Armor before starting your app. Sign in on each machine that needs access.
 
 ## Team access
 

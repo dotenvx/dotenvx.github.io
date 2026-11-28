@@ -40,22 +40,25 @@ HELLO="Secret"
 
 ```console
 $ dotenvx encrypt
+◈ encrypted .env (039 D06) via .env.keys ⛉
 ```
 {: copy="dotenvx encrypt"}
 
-When prompted, choose **Classic (.env.keys)**.
+(When prompted, choose Classic (.env.keys).)
 
 Your .env values become ciphertext. The private key that unlocks them goes in .env.keys.
 
 ## Commit
 
-Add this line to your .gitignore:
+Add these lines to your .gitignore:
 
 ```gitignore
 # .gitignore
 .env.keys
+!.env
 ```
-{: .filename-comment copy=".env.keys"}
+{: .filename-comment copy=".env.keys
+!.env"}
 
 Then commit the encrypted .env with your code.
 

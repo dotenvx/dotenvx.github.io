@@ -112,6 +112,7 @@ HELLO="production"
 
 ```console
 $ dotenvx encrypt -f .env.production
+◈ encrypted .env.production (03A 61D) via .env.keys ⛉
 ```
 {: copy="dotenvx encrypt -f .env.production"}
 

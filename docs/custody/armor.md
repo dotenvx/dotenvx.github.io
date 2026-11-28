@@ -8,7 +8,7 @@ eyebrow_href: "/docs/custody/"
 mark: Armor
 ---
 
-## Install Armor
+## Install
 
 Add Armor to your Dotenvx installation.
 
@@ -18,6 +18,15 @@ $ dotenvx install --add armor
 {: copy="dotenvx install --add armor"}
 
 Keep your encrypted `.env` in your project. Let Armor manage access to its private key.
+
+## Log in
+
+Log in to your Armor account.
+
+```console
+$ dotenvx login
+```
+{: copy="dotenvx login"}
 
 ## Store
 

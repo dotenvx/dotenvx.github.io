@@ -86,6 +86,7 @@ Run your app with Dotenvx:
 
 ```console
 $ dotenvx run -- node index.js
+⟐ injected env (2) from .env (039 D06) via .env.keys ⛉
 Hello Secret
 ```
 {: copy="dotenvx run -- node index.js"}

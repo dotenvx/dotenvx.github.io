@@ -45,6 +45,7 @@ $ dotenvx encrypt
 
 ```console
 $ dotenvx run -- node index.js
+⟐ injected env (3) from .env (031 F20) via Armor ⛨
 ```
 {: copy="dotenvx run -- node index.js"}
 

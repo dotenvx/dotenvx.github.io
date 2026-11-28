@@ -8,44 +8,42 @@ eyebrow_href: "/docs/custody/"
 mark: 1Password
 ---
 
-Store the private key in 1Password. Your encrypted `.env` stays in your project.
+Keep the encrypted .env file with your code and store its private key in 1Password.
 
-## Store
+## Install
 
-Install the [1password feature](/docs/cli/install-add/):
+Start with [Dotenvx](/docs/install/), then add the 1Password feature.
 
 ```console
 $ dotenvx install --add 1password
 ```
 {: copy="dotenvx install --add 1password"}
 
-Install the 1Password CLI (`op` version 2) and sign in. Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the key:
+Set up [1Password CLI](https://developer.1password.com/docs/cli/get-started/) (op version 2) and sign in with an account that can create items in your vault.
+
+## Encrypt
+{: #store}
+
+From the project directory containing your .env file, start encryption. At the private key custody prompt, select **more**, then **1Password**.
 
 ```console
-$ dotenvx 1password up
+$ dotenvx encrypt
 ```
-{: copy="dotenvx 1password up"}
+{: copy="dotenvx encrypt"}
 
-Dotenvx creates a vault item, verifies it, and removes the key from `.env.keys`. It saves a reference to the item in your local Dotenvx settings.
-
-For `.env.production`, add `-f .env.production`.
+Commit the encrypted .env file. If you already keep its private key in .env.keys, follow the [1Password migration guide](/docs/cli/1password-up/) instead.
 
 ## Run
+
+Run your app with Dotenvx from the same project directory. Dotenvx uses the signed-in 1Password CLI to read the private key and decrypt the environment variables for your app.
 
 ```console
 $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx reads the key through `op` before starting your app. Keep the CLI signed in with access to the vault.
+Replace node index.js with your app’s start command.
 
 ## Move back
 
-```console
-$ dotenvx 1password down
-```
-{: copy="dotenvx 1password down"}
-
-This writes the key to `.env.keys` and deletes its 1Password item. Use `dotenvx 1password pull` to copy it back without deleting the item.
-
-Keep `.env.keys` out of source control. See [1Password commands](/docs/cli/1password/) for more.
+To return to file-based custody, follow the [1Password down reference](/docs/cli/1password-down/). Keep the resulting .env.keys file out of Git.

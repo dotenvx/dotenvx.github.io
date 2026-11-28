@@ -44,7 +44,7 @@ $ dotenvx encrypt
 ```
 {: copy="dotenvx encrypt"}
 
-(When prompted, choose Classic (.env.keys).)
+(When prompted, choose *Classic (.env.keys)*.)
 
 Your .env values become ciphertext. The private key that unlocks them goes in .env.keys.
 
@@ -115,7 +115,7 @@ $ dotenvx encrypt -f .env.production
 ```
 {: copy="dotenvx encrypt -f .env.production"}
 
-Choose **Classic (.env.keys)** again. Dotenvx adds a separate production key to .env.keys.
+Choose *Classic (.env.keys)* again. Dotenvx adds a separate production key to .env.keys.
 
 Copy the value named DOTENV_PRIVATE_KEY_PRODUCTION into an environment variable with that same name in your deployment settings.
 

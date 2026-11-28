@@ -28,6 +28,8 @@ secrets_artifact: true
 
 > {{ page.description }}
 
+[Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})
+
 ## Encrypt
 
 Create a .env file in your project root.

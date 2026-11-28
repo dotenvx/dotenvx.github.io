@@ -51,6 +51,15 @@ $ dotenvx run -- node index.js
 
 Dotenvx requests the key from Armor before starting your app. Sign in on each machine that needs access. If approval is required, approve the request in Armor.
 
+## Team access
+
+Invite a teammate to your Armor team using their email address.
+
+```console
+$ dotenvx armor invite --email person@example.com
+```
+{: copy="dotenvx armor invite --email person@example.com"}
+
 ## Move back
 
 Move the private key back into `.env.keys`:

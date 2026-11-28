@@ -33,8 +33,6 @@ $ dotenvx encrypt
 ```
 {: copy="dotenvx encrypt"}
 
-[Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})
-
 ## Encrypt
 
 Create a .env file in your project root.
@@ -146,3 +144,7 @@ Hello production
 {: copy="dotenvx run -f .env.production -- node index.js"}
 
 Your encrypted file travels with your code. The production key stays in your deployment environment.
+
+---
+
+Next: [Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})

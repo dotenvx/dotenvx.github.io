@@ -29,6 +29,8 @@ $ dotenvx login
 ```
 {: copy="dotenvx login"}
 
+Sign in on each machine that needs access.
+
 ## Encrypt
 
 Choose Armor when prompted.
@@ -50,7 +52,7 @@ $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx requests the key from Armor before starting your app. Sign in on each machine that needs access.
+Dotenvx requests the key from Armor before starting your app.
 
 ## Team access
 

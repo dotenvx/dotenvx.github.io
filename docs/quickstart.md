@@ -105,9 +105,7 @@ Dotenvx reads the key from .env.keys, decrypts your values, and injects them int
 
 <span id="what-about-production"></span>
 
-The same workflow works in CI and production. Use a separate encrypted file and key for each environment.
-
-Create a separate .env.production:
+The same workflow works in CI and production. Create a separate .env.production.
 
 ```dotenv
 # .env.production

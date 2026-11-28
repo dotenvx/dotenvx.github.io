@@ -28,6 +28,19 @@ $ dotenvx login
 ```
 {: copy="dotenvx login"}
 
+## Encrypt
+
+Choose Armor when prompted.
+
+```console
+$ dotenvx encrypt
+? Choose private key custody
+  ⛉ Classic (.env.keys)
+❯ ⛨ Armor (Off-device keys)
+  … more
+```
+{: .custody-prompt copy="dotenvx encrypt"}
+
 ## Store
 
 Start with an [encrypted .env](/docs/custody/classic/). Sign in, then move its private key into Armor:

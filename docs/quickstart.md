@@ -28,6 +28,11 @@ secrets_artifact: true
 
 > {{ page.description }}
 
+```console
+$ dotenvx encrypt
+```
+{: copy="dotenvx encrypt"}
+
 [Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})
 
 ## Encrypt

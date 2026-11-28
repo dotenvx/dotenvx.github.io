@@ -52,7 +52,7 @@ $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx requests the key from Armor before starting your app.
+When you run your app, Dotenvx gets the private key from Armor and loads your decrypted environment variables.
 
 ## Team access
 

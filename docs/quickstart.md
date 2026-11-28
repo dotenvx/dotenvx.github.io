@@ -100,7 +100,7 @@ Dotenvx reads the key from .env.keys, decrypts your values, and injects them int
 
 ---
 
-## CI & Production
+## CI and Production
 {: #production .quickstart-production}
 
 <span id="what-about-production"></span>
@@ -147,4 +147,6 @@ Your encrypted file travels with your code. The production key stays in your dep
 
 ---
 
-Next: [Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})
+Next:
+
+[Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})

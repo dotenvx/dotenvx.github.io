@@ -2,7 +2,7 @@
 title: Install Dotenvx for Next.js
 main_layout: single
 description: Install the Dotenvx environment loader for Next.js.
-permalink: /docs/install/next/
+permalink: /docs/install/nextjs/
 ---
 
 From your Next.js app directory, install the loader with npm.

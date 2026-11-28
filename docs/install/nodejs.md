@@ -2,7 +2,7 @@
 title: Install Dotenvx for Node.js
 main_layout: single
 description: Install the Dotenvx package as a dependency of your Node.js project.
-permalink: /docs/install/node/
+permalink: /docs/install/nodejs/
 ---
 
 From your project directory, install the SDK with npm.

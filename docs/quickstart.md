@@ -100,7 +100,7 @@ Dotenvx reads the key from .env.keys, decrypts your values, and injects them int
 
 ---
 
-## CI and Production
+## Other Environments
 {: #production .quickstart-production}
 
 <span id="what-about-production"></span>

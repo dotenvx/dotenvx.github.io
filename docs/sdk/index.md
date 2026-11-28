@@ -10,8 +10,10 @@ redirect_from:
 sdk_languages:
   - label: Node.js
     slug: nodejs
+    install_slug: node
   - label: Next.js
     slug: nextjs
+    install_slug: next
     main_only: true
   - label: Python
     slug: python

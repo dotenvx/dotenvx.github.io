@@ -2,6 +2,7 @@
 main_layout: single
 doc_type: custody
 title: Armor
+main_title: Armor ⛨
 description: Safeguard your private keys in Dotenvx Armor ⛨
 permalink: "/docs/custody/armor/"
 eyebrow: Custody

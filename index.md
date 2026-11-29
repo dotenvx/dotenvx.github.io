@@ -203,6 +203,11 @@ For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key cu
 You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection, strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
 {: .design-paragraph}
 
+## Agent Controls
+
+Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
+{: .design-paragraph}
+
 ## <span id="whos-using-dotenvx">Dotenvx Adoption</span>
 {: #dotenvx-adoption}
 

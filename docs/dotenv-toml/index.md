@@ -23,6 +23,16 @@ PORT = { type = "port", redacted = false }
 
 Dotenvx returns the values with your policies applied.
 
+With a valid `DATABASE_URL` and `PORT=""` in `.env`, the empty port fails the required-value check. Dotenvx writes the error to stderr and exits with status 1 before printing either value.
+
+```console
+$ dotenvx get DATABASE_URL PORT
+☠ [INVALID_ENV] PORT is required per Dotenv.toml
+```
+{: copy="dotenvx get DATABASE_URL PORT"}
+
+With `PORT=3000`, the same command succeeds:
+
 ```console
 $ dotenvx get DATABASE_URL PORT
 {"DATABASE_URL":"[REDACTED]","PORT":"3000"}

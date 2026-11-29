@@ -19,6 +19,10 @@ permalink: /docs/advanced/
 - [{{ option.title }}]({{ option.href }})
 {% endfor %}
 
+## Agents
+
+- [Dotenv.toml](/docs/dotenv-toml/)
+
 ## Guides
 
 {% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}

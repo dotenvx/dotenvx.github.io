@@ -198,26 +198,16 @@ Your organization retains custody of its private keys by default. Store developm
 For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
 {: .design-paragraph}
 
-<div class="home-control-heading" markdown="block">
-
 ## Security Controls
 
-Requires Dotenvx 3.0
-{: .home-version-badge}
-
-</div>
+{% include v3-requirement.md %}
 
 You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection, strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
 {: .design-paragraph}
 
-<div class="home-control-heading" markdown="block">
-
 ## Agent Controls
 
-Requires Dotenvx 3.0
-{: .home-version-badge}
-
-</div>
+{% include v3-requirement.md %}
 
 Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
 {: .design-paragraph}

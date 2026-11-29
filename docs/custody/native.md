@@ -18,6 +18,8 @@ $ dotenvx install --add native
 ```
 {: copy="dotenvx install --add native"}
 
+Sign in to your Dotenvx account to install this custom build.
+
 <span id="secret-store"></span><span id="keychain"></span><span id="credential-manager"></span><span id="secret-service"></span>Dotenvx uses macOS Keychain, Windows Credential Manager, or Linux Secret Service under your user account. Linux requires `secret-tool` and an available Secret Service in your desktop session.
 
 ## Encrypt

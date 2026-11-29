@@ -65,6 +65,8 @@ $ dotenvx armor up
 
 When you run your app with Dotenvx, it requests key access from Armor. See the [Armor setup guide](/docs/custody/armor/) to configure access.
 
+That’s it! Your secrets are encrypted, with Armor managing access to the private key.
+
 ---
 
 ## <span id="production"><span id="change-custody"><span id="more">More Custody Options</span></span></span>

@@ -57,7 +57,7 @@ Or if you started with Classic, convert to an armored private key with the comma
 
 ```console
 $ dotenvx armor up
-moved private key from .env.keys ⛉ to Armor ⛨
+◈ moved private key from .env.keys to Armor for .env (039 D06)
 ```
 {: copy="dotenvx armor up"}
 

@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: Armor
 description: Safeguard your private keys in Dotenvx Armor ⛨

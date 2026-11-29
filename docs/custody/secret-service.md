@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: Secret Service
 description: Keep your private keys in Linux Secret Service.

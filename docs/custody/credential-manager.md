@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: Credential Manager
 description: Keep your private keys in Windows Credential Manager.

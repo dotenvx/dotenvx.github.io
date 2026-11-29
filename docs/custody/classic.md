@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: "Classic (.env.keys)"
 description: Keep your private keys in a local .env.keys file.

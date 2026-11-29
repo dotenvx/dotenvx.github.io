@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: 1Password
 description: Keep your private keys in 1Password.

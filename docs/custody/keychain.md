@@ -1,4 +1,5 @@
 ---
+main_layout: single
 doc_type: custody
 title: Keychain
 description: Keep your private keys in macOS Keychain.

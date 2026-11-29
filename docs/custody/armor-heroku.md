@@ -1,4 +1,5 @@
 ---
+main_layout: single
 title: Deploy Armor on Heroku
 description: Deploy encrypted production configuration with Docker, authenticate a Heroku workload to Armor, and verify its key-access audit event.
 permalink: /docs/custody/armor/heroku/

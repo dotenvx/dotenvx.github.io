@@ -55,7 +55,9 @@ $ dotenvx run -- node index.js
 
 That’s it! Your app now loads encrypted secrets with Armor managing access to the private key.
 
-## Armor commands
+---
+
+## Armor Commands
 
 {% assign armor_cli_page = site.pages | where: 'url', '/docs/cli/armor/introduction/' | first %}
 <ul>

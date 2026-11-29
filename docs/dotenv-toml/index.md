@@ -1,11 +1,13 @@
 ---
 title: Dotenv.toml
-description: Define validation, encryption, and redaction rules for your environment variables.
+description: A schema for your .env files.
 permalink: /docs/dotenv-toml/
 main_layout: single
 ---
 
-A Dotenv.toml contains variable names and rules. Values stay in your `.env` files or other environment sources. It is safe to commit.
+Catch missing variables and invalid values before your app starts. Use Dotenv.toml to declare what your app needs, which values to encrypt, and what to redact from output.
+
+Commit the rules alongside your code. Your team and coding agents can understand your app’s configuration without needing its secret values.
 
 ## Quickstart
 

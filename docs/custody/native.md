@@ -13,6 +13,8 @@ mark: Native
 
 Add Native to your Dotenvx installation.
 
+{% include v3-requirement.md %}
+
 ```console
 $ dotenvx install --add native
 ```

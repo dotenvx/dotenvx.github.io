@@ -1,5 +1,6 @@
 ---
 doc_type: cli
+requires_v3: true
 title: install
 main_title: "$ dotenvx install"
 description: Add or remove features from your Dotenvx installation.

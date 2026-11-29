@@ -1,4 +1,8 @@
 > {{ page.description }}
+{% if page.requires_v3 %}
+
+{% include v3-requirement.md %}
+{% endif %}
 
 {% if toml_reference %}
 {% assign reference_parent = page.eyebrow | default: 'Dotenv.toml' %}

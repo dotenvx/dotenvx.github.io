@@ -14,6 +14,8 @@ mark: Armor
 
 Add Armor to your Dotenvx installation.
 
+{% include v3-requirement.md %}
+
 ```console
 $ dotenvx install --add armor
 ```

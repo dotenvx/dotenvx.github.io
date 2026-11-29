@@ -13,6 +13,8 @@ mark: 1Password
 
 Add 1Password to your Dotenvx installation.
 
+{% include v3-requirement.md %}
+
 ```console
 $ dotenvx install --add 1password
 ```

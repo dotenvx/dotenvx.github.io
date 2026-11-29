@@ -9,6 +9,8 @@ permalink: /docs/advanced/
 
 ## Dotenv.toml
 
+{% include v3-requirement.md %}
+
 [Quickstart, guide, and specification →](/docs/dotenv-toml/)
 {% endcapture %}
 

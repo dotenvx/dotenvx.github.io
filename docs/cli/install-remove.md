@@ -1,5 +1,6 @@
 ---
 doc_type: cli
+requires_v3: true
 title: install --remove
 description: Remove features while preserving your current Dotenvx version and other
   installed features.

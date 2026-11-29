@@ -35,16 +35,18 @@ Sign in on each machine that needs access.
 ## Encrypt
 {: #store}
 
-Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the private key into Bitwarden.
+From the project directory containing your .env file, encrypt and choose **more**, then **Bitwarden** when prompted.
 
 ```console
-$ dotenvx bitwarden up
+$ dotenvx encrypt
 ```
-{: copy="dotenvx bitwarden up"}
+{: copy="dotenvx encrypt"}
 
-Dotenvx prompts to unlock your vault if needed. It creates a personal vault item, verifies it, and removes the key from `.env.keys`. A reference to the item stays in your local Dotenvx settings.
+Dotenvx prompts to unlock your vault if needed, encrypts your .env file, and stores the private key in Bitwarden. Commit the encrypted .env file with your code.
 
-For `.env.production`, add `-f .env.production`.
+For .env.production, add `-f .env.production`.
+
+Already using .env.keys? Follow the [Bitwarden migration guide](/docs/cli/bitwarden-up/) to move your existing private key instead.
 
 ## Run
 

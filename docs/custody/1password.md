@@ -37,7 +37,11 @@ $ dotenvx encrypt
 ```
 {: copy="dotenvx encrypt"}
 
-Commit the encrypted .env file. If you already keep its private key in .env.keys, follow the [1Password migration guide](/docs/cli/1password-up/) instead.
+Dotenvx encrypts your .env file and stores the private key in 1Password. Commit the encrypted .env file with your code.
+
+For .env.production, add `-f .env.production`.
+
+Already using .env.keys? Follow the [1Password migration guide](/docs/cli/1password-up/) to move your existing private key instead.
 
 ## Run
 

@@ -25,16 +25,18 @@ $ dotenvx install --add native
 ## Encrypt
 {: #store}
 
-Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the private key into your operating system’s secret store.
+From the project directory containing your .env file, encrypt and choose **more**, then **Native** when prompted.
 
 ```console
-$ dotenvx native up
+$ dotenvx encrypt
 ```
-{: copy="dotenvx native up"}
+{: copy="dotenvx encrypt"}
 
-Dotenvx verifies the stored key before removing it from `.env.keys`. Your `.env` stays encrypted.
+Dotenvx encrypts your .env file and stores the private key in your operating system’s secret store. Commit the encrypted .env file with your code.
 
-For `.env.production`, add `-f .env.production`.
+For .env.production, add `-f .env.production`.
+
+Already using .env.keys? Follow the [Native migration guide](/docs/cli/native/up/) to move your existing private key instead.
 
 ## Run
 

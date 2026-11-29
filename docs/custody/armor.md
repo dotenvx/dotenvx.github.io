@@ -53,6 +53,8 @@ $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
+That’s it! Your app now loads encrypted secrets with Armor managing access to the private key.
+
 ## Team access
 
 Invite a teammate to your Armor team using their email address.

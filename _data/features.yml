@@ -7,8 +7,8 @@ items:
   - label: Choose secrets for each environment
     href: /docs/quickstart
   - label: Redact secrets from runtime output
-    href: /docs/dotenv-toml/redacted/
+    href: /docs/dotenv-toml/#redaction
   - label: Catch missing keys before you run
-    href: /docs/dotenv-toml/commands/
+    href: /docs/dotenv-toml/#commands
   - label: Explore the docs →
     href: /docs

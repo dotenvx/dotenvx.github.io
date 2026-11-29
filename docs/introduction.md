@@ -74,14 +74,8 @@ redirect_from:
 
 ## Dotenv.toml
 
-<ul>
-<li><a href="{{ '/docs/dotenv-toml/quickstart/' | relative_url }}">Quickstart</a></li>
-{% assign toml_page = site.pages | where: 'url', '/docs/dotenv-toml/' | first %}
-{% for option in toml_page.options %}
-<li><a href="{{ option.href | relative_url }}">{{ option.title }}</a></li>
-{% endfor %}
-<li><a href="{{ '/docs/dotenv-toml/spec/' | relative_url }}">Full specification</a></li>
-</ul>
+- [Quickstart]({{ '/docs/dotenv-toml/#quickstart' | relative_url }})
+- [Full guide and specification]({{ '/docs/dotenv-toml/' | relative_url }})
 
 ## Resources
 

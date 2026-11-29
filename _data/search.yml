@@ -80,7 +80,7 @@ entries:
       - secrets in codex
       - runtime leak protection
       - log redaction
-  /docs/dotenv-toml/redacted/:
+  /docs/dotenv-toml/:
     boost: 80
     aliases:
       - redact

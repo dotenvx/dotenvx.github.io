@@ -130,17 +130,22 @@
     "label": "Dotenv.toml",
     "children": [
       {
+        "label": "Quickstart",
+        "href": "/docs/dotenv-toml/#quickstart",
+        "children": []
+      },
+      {
         "label": "Strictness",
-        "href": "/docs/dotenv-toml/strict/",
+        "href": "/docs/dotenv-toml/#strictness",
         "children": []
       },
       {
         "label": "Encryption",
-        "href": "/docs/dotenv-toml/encrypted/",
+        "href": "/docs/dotenv-toml/#encryption",
         "children": []
       },
       {
-        "label": "All Dotenv.toml \u2192",
+        "label": "Full guide \u2192",
         "href": "/docs/dotenv-toml/",
         "children": []
       }
@@ -166,7 +171,7 @@
       },
       {
         "label": "Dotenv.toml Spec",
-        "href": "/docs/dotenv-toml/spec/",
+        "href": "/docs/dotenv-toml/",
         "children": []
       },
       {

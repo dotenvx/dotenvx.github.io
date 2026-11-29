@@ -88,6 +88,12 @@ $ dotenvx run -- node index.js
 
 Replace `node index.js` with your app's command. Try `PORT=not-a-port` in `.env` to see strict validation stop startup. Change it back to `3000`.
 
+```console
+$ PORT=not-a-port dotenvx run -- node index.js
+☠ [INVALID_ENV] PORT must be a valid integer per Dotenv.toml
+```
+{: copy="PORT=not-a-port dotenvx run -- node index.js"}
+
 The app receives the real database URL. Dotenvx redacts it in matching terminal output. Commit `Dotenv.toml` alongside the encrypted `.env` file.
 
 ## Syntax and defaults

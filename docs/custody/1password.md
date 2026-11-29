@@ -2,6 +2,8 @@
 main_layout: single
 doc_type: custody
 title: 1Password
+main_title: 1Password Custody
+main_heading_id: 1password
 description: Keep your private keys in 1Password.
 permalink: "/docs/custody/1password/"
 eyebrow: Custody

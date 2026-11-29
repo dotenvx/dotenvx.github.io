@@ -120,6 +120,9 @@ class MainSite < Jekyll::Generator
     end
     heading = "# #{CGI.escapeHTML(title)}"
     heading += "\n{: ##{anchor}}" if anchor && !anchor.empty?
+    if page.data['main_heading_id']
+      heading += %Q(\n{: id="#{CGI.escapeHTML(page.data['main_heading_id'])}"})
+    end
     "#{heading}\n\n#{content.strip}"
   end
 

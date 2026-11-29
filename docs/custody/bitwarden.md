@@ -2,6 +2,8 @@
 main_layout: single
 doc_type: custody
 title: Bitwarden
+main_title: Bitwarden Custody
+main_heading_id: bitwarden
 description: Keep your private keys in Bitwarden.
 permalink: "/docs/custody/bitwarden/"
 eyebrow: Custody

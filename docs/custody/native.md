@@ -2,6 +2,8 @@
 main_layout: single
 doc_type: custody
 title: Native
+main_title: Native Custody
+main_heading_id: native
 description: Keep your private key in your operating system’s secret store.
 permalink: /docs/custody/native/
 eyebrow: Custody

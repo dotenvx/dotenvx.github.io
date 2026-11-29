@@ -66,7 +66,7 @@ When you run your app with Dotenvx, it requests key access from Armor. See the [
 ## <span id="production"><span id="change-custody"><span id="more">More Custody Options</span></span></span>
 {: #custodians}
 
-Choose a custodian that meets your organization’s security requirements. Each guide explains where your private keys are stored and how to set it up.
+Choose a different custodian that meets your organization’s security requirements. Each guide explains where your private keys are stored and how to set it up.
 
 - [Native](/docs/custody/native/)
 - <span id="password-managers"></span>[1Password](/docs/custody/1password/)

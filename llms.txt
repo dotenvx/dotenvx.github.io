@@ -23,8 +23,9 @@ Follow the current Quickstart before changing a project's environment files. It 
 - [SDKs](https://dotenvx.com/docs/sdk.md): Use dotenvx directly from your application.
 - [CLI](https://dotenvx.com/docs/cli.md): Command reference.
 - [Custody](https://dotenvx.com/docs/custody.md): Choose where private keys live and how they are accessed.
-- [Local custody](https://dotenvx.com/docs/custody/local.md): .env.keys and operating-system secret stores.
+- [Classic custody](https://dotenvx.com/docs/custody/classic.md): Store private keys in .env.keys.
 - [Armor custody](https://dotenvx.com/docs/custody/armor.md): Managed access to private keys.
+- [Native custody](https://dotenvx.com/docs/custody/native.md): Store private keys in your operating system’s secret store.
 - [1Password custody](https://dotenvx.com/docs/custody/1password.md): Store private keys in 1Password.
 - [Bitwarden custody](https://dotenvx.com/docs/custody/bitwarden.md): Store private keys in Bitwarden.
 - [Dotenv.toml](https://dotenvx.com/docs/dotenv-toml.md): Environment-variable declarations, validation, encryption, and redaction rules.

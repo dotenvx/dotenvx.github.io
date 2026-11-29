@@ -19,14 +19,13 @@ DATABASE_URL = { type = "url" }
 PORT = { type = "port", redacted = false }
 ```
 
-Your app gets the real values. When it prints them:
+Dotenvx returns the values with your redaction rules applied:
 
 ```console
-$ dotenvx run -- printenv PORT DATABASE_URL
-3000
-[REDACTED]
+$ dotenvx get DATABASE_URL PORT
+{"DATABASE_URL":"[REDACTED]","PORT":"3000"}
 ```
-{: copy="dotenvx run -- printenv PORT DATABASE_URL"}
+{: copy="dotenvx get DATABASE_URL PORT"}
 
 Your agent knows what your app needs. Dotenvx validates both values, shows the port, and redacts the database URL from terminal output.
 

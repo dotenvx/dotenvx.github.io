@@ -27,6 +27,13 @@ redirect_from:
 {% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
 {% include main-sdk-list.md languages=sdk_page.sdk_languages %}
 
+## Custody
+
+{% assign custody_page = site.pages | where: 'url', '/docs/custody/' | first %}
+{% for option in custody_page.options -%}
+- [{{ option.title }}]({{ option.href }})
+{% endfor %}
+
 </div>
 
 <div markdown="block">
@@ -63,20 +70,6 @@ redirect_from:
 </ul>
 
 [All commands]({{ '/docs/cli/' | relative_url }})
-
-## Custody
-
-{% assign custody_page = site.pages | where: 'url', '/docs/custody/' | first %}
-<ul>
-{% for option in custody_page.options %}
-<li><a href="{{ option.href | relative_url }}">{{ option.title }}</a></li>
-{% endfor %}
-</ul>
-
-## Dotenv.toml
-
-- [Quickstart]({{ '/docs/dotenv-toml/#quickstart' | relative_url }})
-- [Full guide and specification]({{ '/docs/dotenv-toml/' | relative_url }})
 
 ## Resources
 

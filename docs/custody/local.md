@@ -13,15 +13,15 @@ options:
     href: /docs/custody/classic/
     glyph: "▤"
   - title: macOS
-    href: /docs/custody/keychain/
+    href: /docs/custody/native/#keychain
     icon: apple
     description: macOS Keychain
   - title: Windows
-    href: /docs/custody/credential-manager/
+    href: /docs/custody/native/#credential-manager
     icon: windows
     description: Windows Credential Manager
   - title: Linux
-    href: /docs/custody/secret-service/
+    href: /docs/custody/native/#secret-service
     icon: linux
     description: Linux Secret Service
 ---

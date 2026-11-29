@@ -192,10 +192,10 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 ## <span id="who-holds-the-key">Key Custody</span>
 {: #key-custody}
 
-By default, you do. Keep the private key on your machine for development and in your deployment environment for production.
+Your organization retains custody of its private keys by default. Store development keys on developer machines and production keys in the deployment environment.
 {: .design-paragraph}
 
-When you need to manage access across a team, [Armor]({{ '/armor/' | relative_url }}) adds managed key custody, approvals, and auditing. Or choose from [other custody options]({{ '/docs/custody/' | relative_url }}).
+For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}).
 {: .design-paragraph}
 
 ## <span id="whos-using-dotenvx">Dotenvx Adoption</span>

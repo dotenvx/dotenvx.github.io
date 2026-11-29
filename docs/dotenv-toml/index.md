@@ -11,23 +11,24 @@ Give your coding agent this file:
 ```toml
 # Dotenv.toml
 strict = true
-
-[env.DATABASE_URL]
-type = "url"
 required = true
-storage = "encrypted"
 redacted = true
+
+[env]
+DATABASE_URL = { type = "url" }
+PORT = { type = "port", redacted = false }
 ```
 
-Your app gets the real value. Even if it prints it:
+Your app gets the real values. When it prints them:
 
 ```console
-$ dotenvx run -- printenv DATABASE_URL
+$ dotenvx run -- printenv PORT DATABASE_URL
+3000
 [REDACTED]
 ```
-{: copy="dotenvx run -- printenv DATABASE_URL"}
+{: copy="dotenvx run -- printenv PORT DATABASE_URL"}
 
-Your agent knows what your app needs. Dotenvx checks the value and keeps it out of terminal output.
+Your agent knows what your app needs. Dotenvx validates both values, shows the port, and redacts the database URL from terminal output.
 
 ## Quickstart
 
@@ -46,20 +47,15 @@ Create a file named `Dotenv.toml` in your project root.
 ```toml
 # Dotenv.toml
 strict = true
-
-[env.PORT]
-type = "port"
 required = true
-storage = "plaintext"
-
-[env.DATABASE_URL]
-type = "url"
-required = true
-storage = "encrypted"
 redacted = true
+
+[env]
+PORT = { type = "port", storage = "plaintext", redacted = false }
+DATABASE_URL = { type = "url", storage = "encrypted" }
 ```
 
-Both variables are required explicitly. `PORT` stays readable. `DATABASE_URL` is selected for encrypted storage and output redaction. `strict = true` stops your command when a value-validation rule fails.
+The root settings make both variables required and redacted by default. `PORT` overrides redaction and stays readable on disk and in output. `DATABASE_URL` is selected for encrypted storage and stays redacted in output. `strict = true` stops your command when a value-validation rule fails.
 
 ### Encrypt
 
@@ -104,7 +100,7 @@ type = "port"
 storage = "plaintext"
 ```
 
-Declare variables in `[env.NAME]` tables. Names are case-sensitive and must match `[A-Za-z_][A-Za-z0-9_]*`. Put one assignment per line and start comments with `#`.
+Declare variables as inline tables under `[env]`, or use expanded `[env.NAME]` tables. Both forms support the same rules. Names are case-sensitive and must match `[A-Za-z_][A-Za-z0-9_]*`. Put one assignment per line and start comments with `#`.
 
 | Option | Default | Meaning |
 | --- | --- | --- |

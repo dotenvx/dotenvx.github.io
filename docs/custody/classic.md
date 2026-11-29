@@ -2,7 +2,7 @@
 main_layout: single
 doc_type: custody
 title: "Classic (.env.keys)"
-main_title: Classic Custody
+main_title: Classic Custody (.env.keys)
 main_heading_id: classic-envkeys
 description: Keep your private keys in a local .env.keys file.
 permalink: "/docs/custody/classic/"

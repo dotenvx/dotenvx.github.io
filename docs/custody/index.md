@@ -67,15 +67,11 @@ moved private key from .env.keys ⛉ to Armor ⛨
 
 When you run your app with Dotenvx, it requests key access from Armor. See the [Armor setup guide](/docs/custody/armor/) to configure access.
 
----
-
-## <span id="production"><span id="change-custody"><span id="more">Other Custody Options</span></span></span>
+## <span id="production"><span id="change-custody"><span id="more">More Custody Options</span></span></span>
 {: #custodians}
 
 Choose a custodian that meets your organization’s security requirements. Each guide explains where your private keys are stored and how to set it up.
 
-- [Classic](/docs/custody/classic/)
-- [Armor](/docs/custody/armor/)
 - [Native](/docs/custody/native/)
 - <span id="password-managers"></span>[1Password](/docs/custody/1password/)
 - [Bitwarden](/docs/custody/bitwarden/)

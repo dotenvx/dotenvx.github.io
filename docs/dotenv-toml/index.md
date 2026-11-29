@@ -6,6 +6,8 @@ permalink: /docs/dotenv-toml/
 main_layout: single
 ---
 
+Requires Dotenvx v3.
+
 Give your coding agent this file:
 
 ```toml

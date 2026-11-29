@@ -7,8 +7,6 @@ main_layout: single
 
 A Dotenv.toml contains variable names and rules. Values stay in your `.env` files or other environment sources. It is safe to commit.
 
-[Get the complete guide as Markdown →](/docs/dotenv-toml.md)
-
 ## Quickstart
 
 ### Create

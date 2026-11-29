@@ -1,6 +1,7 @@
 ---
 title: Dotenv.toml
-description: A schema for your .env files.
+description: "The dotenv schema for agentic development—from the creator of dotenv."
+hero_description: "The dotenv schema for agentic development—from the creator of [dotenv](https://github.com/motdotla/dotenv)."
 permalink: /docs/dotenv-toml/
 main_layout: single
 ---

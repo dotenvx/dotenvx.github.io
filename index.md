@@ -1,7 +1,7 @@
 ---
 seo_title: "Dotenvx · Encrypt your .env files"
-title: "Dotenvx · A secure dotenv–from the creator of dotenv"
-social_title: "Dotenvx · A secure dotenv–from the creator of dotenv"
+title: "Dotenvx · The secure dotenv–from the creator of dotenv"
+social_title: "Dotenvx · The secure dotenv–from the creator of dotenv"
 description: "Encrypt .env files, commit them safely, and load environment variables in any language or framework with Dotenvx, from the creator of dotenv."
 main_layout: columns
 ---
@@ -28,7 +28,7 @@ The result is a system built entirely from primitives developers already underst
 {% endcapture %}
 
 {% capture home_intro %}
-A secure dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
+The secure dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 {% endcapture %}
 
 

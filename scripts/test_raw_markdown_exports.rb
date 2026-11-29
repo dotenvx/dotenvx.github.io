@@ -13,7 +13,7 @@ class RawMarkdownExportsTest < Minitest::Test
 
     assert result.start_with?("# Dotenvx\n\n")
     assert_includes result, '[Quickstart](/docs/quickstart/)'
-    assert_includes result, '> A secure dotenv'
+    assert_includes result, '> The secure dotenv'
     assert_includes result, '## Deploy to Production'
     assert_includes result, '$ dotenvx run -- node index.js'
     refute_match(/\{%|\{:|<section|<figure|One-Line Upgrade/, result)

@@ -6,9 +6,28 @@ permalink: /docs/dotenv-toml/
 main_layout: single
 ---
 
-Catch missing variables and invalid values before your app starts. Use Dotenv.toml to declare what your app needs, which values to encrypt, and what to redact from output.
+Give your coding agent this file:
 
-Commit the rules alongside your code. Your team and coding agents can understand your app’s configuration without needing its secret values.
+```toml
+# Dotenv.toml
+strict = true
+
+[env.DATABASE_URL]
+type = "url"
+required = true
+storage = "encrypted"
+redacted = true
+```
+
+Your app gets the real value. Even if it prints it:
+
+```console
+$ dotenvx run -- printenv DATABASE_URL
+[REDACTED]
+```
+{: copy="dotenvx run -- printenv DATABASE_URL"}
+
+Your agent knows what your app needs. Dotenvx checks the value and keeps it out of terminal output.
 
 ## Quickstart
 

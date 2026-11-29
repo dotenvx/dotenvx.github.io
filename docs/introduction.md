@@ -15,15 +15,12 @@ redirect_from:
 
 <div markdown="block">
 
-> Get dotenvx working. Understand how it works.
-
-Start with [Install]({{ '/docs/install/' | relative_url }}) for the CLI or an SDK for your language. Then follow the [Quickstart]({{ '/docs/quickstart/' | relative_url }}) to encrypt your first .env, commit it, and run your app.
-
-For more options, see [Advanced]({{ '/docs/advanced/' | relative_url }}). To use dotenvx directly from your application, head to [SDKs]({{ '/docs/sdk/' | relative_url }}).
-
-Your encrypted files travel with your code. Where the private key lives is your choice. [Custody]({{ '/docs/custody/' | relative_url }}) explains the options and links to setup.
-
-Evaluating the security model? Read the [whitepaper]({{ '/whitepaper.pdf' | relative_url }}). Company security review materials are in the [Trust Center]({{ '/trust/' | relative_url }}).
+- [Install]({{ '/docs/install/' | relative_url }})
+- [Quickstart]({{ '/docs/quickstart/' | relative_url }})
+- [Custody]({{ '/docs/custody/' | relative_url }})
+- [Advanced]({{ '/docs/advanced/' | relative_url }})
+- [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
+- [Trust Center]({{ '/trust/' | relative_url }})
 
 </div>
 

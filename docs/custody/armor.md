@@ -18,8 +18,6 @@ $ dotenvx install --add armor
 ```
 {: copy="dotenvx install --add armor"}
 
-Keep your encrypted `.env` in your project. Let Armor manage access to its private key.
-
 ## Login
 {: #log-in}
 

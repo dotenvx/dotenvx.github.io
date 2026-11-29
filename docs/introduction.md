@@ -18,6 +18,7 @@ redirect_from:
 - [Install]({{ '/docs/install/' | relative_url }})
 - [Quickstart]({{ '/docs/quickstart/' | relative_url }})
 - [Custody]({{ '/docs/custody/' | relative_url }})
+- [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }})
 - [Advanced]({{ '/docs/advanced/' | relative_url }})
 - [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
 

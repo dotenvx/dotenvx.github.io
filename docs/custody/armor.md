@@ -32,7 +32,7 @@ Sign in on each machine that needs access.
 
 ## Encrypt
 
-Choose Armor when prompted.
+Encrypt and choose Armor when prompted.
 
 ```console
 $ dotenvx encrypt

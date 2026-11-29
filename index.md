@@ -200,7 +200,7 @@ For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key cu
 
 ## Security Controls
 
-You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection, build a binary with no telemetry code, or omit the get and decrypt commands from production builds while keeping runtime secret injection.
+You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection, strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
 {: .design-paragraph}
 
 ## <span id="whos-using-dotenvx">Dotenvx Adoption</span>

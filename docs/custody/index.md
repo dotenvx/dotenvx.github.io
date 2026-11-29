@@ -17,14 +17,6 @@ options:
   href: "/docs/custody/password-managers/"
 ---
 
-```console
-? Choose private key custody
-❯ ⛉ Classic (.env.keys)
-  ⛨ Armor (Off-device keys)
-  … more
-```
-{: .custody-prompt copy="false"}
-
 ## <span id="local-development"><span id="local">Classic (.env.keys)</span></span>
 {: #classic}
 

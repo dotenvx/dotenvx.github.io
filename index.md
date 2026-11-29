@@ -195,12 +195,12 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 Your organization retains custody of its private keys by default. Store development keys on developer machines and production keys in the deployment environment.
 {: .design-paragraph}
 
-For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}).
+For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
 {: .design-paragraph}
 
 ## Security Controls
 
-You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection or remove telemetry.
+You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection, build a binary with no telemetry code, or omit the get and decrypt commands from production builds while keeping runtime secret injection.
 {: .design-paragraph}
 
 ## <span id="whos-using-dotenvx">Dotenvx Adoption</span>

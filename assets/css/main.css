@@ -878,3 +878,20 @@ body.overflow-hidden { overflow: hidden; }
   font: inherit;
   font-family: var(--main-mono);
 }
+
+.home-control-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+}
+
+.home-control-heading .home-version-badge {
+  margin: 0;
+  padding: 0.1em 0.45em;
+  border: 1px solid currentColor;
+  border-radius: 0.3em;
+  color: var(--syntax);
+  font-size: 12px;
+  line-height: 1.4;
+}

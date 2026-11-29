@@ -14,14 +14,16 @@ $ curl -sfS 'https://dotenvx.sh?add=armor' | sh
 ```
 {: copy="curl -sfS 'https://dotenvx.sh?add=armor' | sh"}
 
-> Install Dotenvx with 1Password
+> Customize Your Install
 
 {% include v3-requirement.md %}
 
 ```console
-$ dotenvx install --add 1password
+$ dotenvx install --add 1password --remove telemetry
 ```
-{: copy="dotenvx install --add 1password"}
+{: copy="dotenvx install --add 1password --remove telemetry"}
+
+Add the features you need and remove the ones you don’t.
 
 Sign in to Dotenvx to add this feature. See the [1Password custody guide](/docs/custody/1password/) for setup.
 

@@ -55,24 +55,11 @@ $ dotenvx run -- node index.js
 
 That’s it! Your app now loads encrypted secrets with Armor managing access to the private key.
 
-## Team access
+## Armor commands
 
-Invite a teammate to your Armor team using their email address.
-
-```console
-$ dotenvx armor invite --email person@example.com
-```
-{: copy="dotenvx armor invite --email person@example.com"}
-
-## Move back
-
-Move the private key back into `.env.keys`:
-
-```console
-$ dotenvx armor down
-```
-{: copy="dotenvx armor down"}
-
-Keep `.env.keys` out of source control.
-
-See [Armor commands](/docs/cli/armor/introduction/) for teams, tokens, and other options.
+{% assign armor_cli_page = site.pages | where: 'url', '/docs/cli/armor/introduction/' | first %}
+<ul>
+{% for command in armor_cli_page.options %}
+<li><a href="{{ command.href | relative_url }}">{{ command.title }}</a></li>
+{% endfor %}
+</ul>

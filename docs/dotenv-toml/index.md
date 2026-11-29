@@ -25,8 +25,6 @@ PORT = { type = "port", redacted = false }
 
 Dotenvx returns the values with your policies applied.
 
-With `PORT=3000`, the same command succeeds:
-
 ```console
 $ dotenvx get DATABASE_URL PORT
 {"DATABASE_URL":"[REDACTED]","PORT":"3000"}

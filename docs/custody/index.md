@@ -34,8 +34,6 @@ When you run dotenvx encrypt and choose Classic, Dotenvx stores your private key
 $ dotenvx encrypt
 ? Choose private key custody
 ❯ ⛉ Classic (.env.keys)
-  ⛨ Armor (Off-device keys)
-  … more
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
@@ -59,9 +57,7 @@ Choose Armor to keep your and your team’s private keys off device.
 ```console
 $ dotenvx encrypt
 ? Choose private key custody
-  ⛉ Classic (.env.keys)
 ❯ ⛨ Armor (Off-device keys)
-  … more
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 

@@ -98,6 +98,8 @@ Hello Secret
 
 Dotenvx reads the key from .env.keys, decrypts your values, and injects them into your app at runtime. Replace node index.js with your own app’s command.
 
+That’s it! You’ve encrypted your secrets and loaded them into your app with Dotenvx.
+
 ---
 
 ## Manage Other Environments

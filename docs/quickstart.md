@@ -123,6 +123,13 @@ $ dotenvx encrypt -f .env.production
 
 Choose *Classic (.env.keys)* again. Dotenvx adds a separate production key to .env.keys.
 
+```dotenv
+# .env.keys
+DOTENV_PRIVATE_KEY="<development-private-key>"
+DOTENV_PRIVATE_KEY_PRODUCTION="<production-private-key>"
+```
+{: .filename-comment}
+
 Copy the value named DOTENV_PRIVATE_KEY_PRODUCTION into an environment variable with that same name in your deployment settings.
 
 Commit the encrypted production file:

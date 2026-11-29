@@ -27,7 +27,7 @@ $ dotenvx get DATABASE_URL PORT
 ```
 {: copy="dotenvx get DATABASE_URL PORT"}
 
-Your agent knows what your app needs. Dotenvx validates both values, shows the port, and redacts the database URL from terminal output.
+Your agent can read the configuration requirements without access to secret values. Dotenvx validates the configuration and applies policy-based redaction to sensitive values in command output.
 
 ## Quickstart
 

@@ -25,6 +25,11 @@ redirect_from:
 
 <div markdown="block">
 
+## SDKs
+
+{% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
+{% include main-sdk-list.md languages=sdk_page.sdk_languages %}
+
 ## Guides
 
 {% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}
@@ -38,11 +43,6 @@ redirect_from:
 </ul>
 
 {% endfor %}
-
-## SDKs
-
-{% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
-{% include main-sdk-list.md languages=sdk_page.sdk_languages %}
 
 </div>
 

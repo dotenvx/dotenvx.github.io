@@ -21,14 +21,14 @@ redirect_from:
 - [Advanced]({{ '/docs/advanced/' | relative_url }})
 - [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
 
-</div>
-
-<div markdown="block">
-
 ## SDKs
 
 {% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
 {% include main-sdk-list.md languages=sdk_page.sdk_languages %}
+
+</div>
+
+<div markdown="block">
 
 ## Guides
 

@@ -19,7 +19,7 @@ DATABASE_URL = { type = "url" }
 PORT = { type = "port", redacted = false }
 ```
 
-Dotenvx returns the values with your redaction rules applied:
+Dotenvx returns the values with your redaction policy applied:
 
 ```console
 $ dotenvx get DATABASE_URL PORT
@@ -80,7 +80,7 @@ The app receives the real database URL. Dotenvx redacts it in matching terminal 
 
 ## Syntax and defaults
 
-Save `Dotenv.toml` in your project root. It contains names and rules and is safe to commit. Keep values in your environment sources.
+Save `Dotenv.toml` in your project root. It contains variable declarations and policy settings and is safe to commit. Keep values in your environment sources.
 
 Dotenvx loads the first existing policy file in this order: `Dotenv.toml`, `dotenv.toml`, `Dotenvx.toml`, then `dotenvx.toml`. The previous names remain supported as fallbacks. Policies are not merged.
 
@@ -99,7 +99,7 @@ type = "port"
 storage = "plaintext"
 ```
 
-Declare variables as inline tables under `[env]`, or use expanded `[env.NAME]` tables. Both forms support the same rules. Names are case-sensitive and must match `[A-Za-z_][A-Za-z0-9_]*`. Put one assignment per line and start comments with `#`.
+Declare variables as inline tables under `[env]`, or use expanded `[env.NAME]` tables. Both forms support the same policy settings. Names are case-sensitive and must match `[A-Za-z_][A-Za-z0-9_]*`. Put one assignment per line and start comments with `#`.
 
 | Option | Default | Meaning |
 | --- | --- | --- |
@@ -134,11 +134,11 @@ Individual declarations override defaults. Use either `required` or `optional` o
 
 
 
-Put global settings before the first table. Use ordinary TOML tables and assignments for rules.
+Put global settings before the first table. Use ordinary TOML tables and assignments to define the policy.
 
 ## Declarations
 
-Save the file as `Dotenv.toml` in your project directory. It contains names and rules. Values stay in `.env` or your other environment sources.
+Save the file as `Dotenv.toml` in your project directory. It contains variable declarations and policy settings. Values stay in `.env` or your other environment sources.
 
 Declare each variable as a table such as `[env.DATABASE_URL]`. Variable names are case-sensitive and must match `[A-Za-z_][A-Za-z0-9_]*`. Comments begin with `#`.
 
@@ -156,7 +156,7 @@ redacted = true
 optional = true
 ```
 
-Variables are optional by default. The default type is `"string"`, storage is `"any"`, and redaction is off. Set rules explicitly or use root settings to change the defaults.
+Variables are optional by default. The default type is `"string"`, storage is `"any"`, and redaction is off. Set policy options explicitly or use root settings to change the defaults.
 
 Put each setting on its own line within the table.
 
@@ -179,7 +179,7 @@ type = "url"
 required = true
 ```
 
-Set strictness at the root, in a file table, or for an individual variable. Set required and storage rules separately. CLI `--strict` also stops on loading errors.
+Set strictness at the root, in a file table, or for an individual variable. Configure required values and storage policies separately. CLI `--strict` also stops on loading errors.
 
 ## Required
 
@@ -196,7 +196,7 @@ Use either `required` or [`optional`](/docs/dotenv-toml/#optional) in a declarat
 
 ## Optional
 
-`required = true` requires a value that is present and not blank. `optional = true` allows missing or blank values. When an optional value is supplied, its other rules still apply.
+`required = true` requires a value that is present and not blank. `optional = true` allows missing or blank values. When an optional value is supplied, its other validation constraints still apply.
 
 Use either `required` or `optional` in a declaration, never both. `optional = false` is equivalent to `required = true`.
 
@@ -285,9 +285,9 @@ type = "port"
 storage = "plaintext"
 ```
 
-The root `storage` setting supplies the default. Variable and file tables can override it. Run `dotenvx encrypt` to apply storage rules to your `.env` file. At startup, `dotenvx run` validates resolved values.
+The root `storage` setting supplies the default. Variable and file tables can override it. Run `dotenvx encrypt` to apply the storage policy to your `.env` file. At startup, `dotenvx run` validates resolved values.
 
-Storage rules and output redaction are independent. Use `redacted = true` to hide sensitive values in output. Keep private keys separate from Git.
+Storage and redaction policies are independent. Use `redacted = true` to hide sensitive values in output. Keep private keys separate from Git.
 
 ## Redaction
 
@@ -304,7 +304,7 @@ storage = "plaintext"
 redacted = false
 ```
 
-Set `redacted = true` at the root to apply redaction by default. A variable table can override that setting. Dotenvx applies the rules when running your app.
+Set `redacted = true` at the root to apply redaction by default. A variable table can override that setting. Dotenvx applies the redaction policy when running your app.
 
 Configure storage and redaction independently.
 
@@ -312,7 +312,7 @@ Undeclared variables use the root defaults. Public-key metadata stays visible in
 
 ## File overrides
 
-Use `[files.".env.production"]` for file-wide settings and `[files.".env.production".env.NAME]` for individual variables. These settings inherit root rules and apply when that file is selected.
+Use `[files.".env.production"]` for file-wide settings and `[files.".env.production".env.NAME]` for individual variables. These settings inherit the root policy and apply when that file is selected.
 
 ```toml
 [env.NODE_ENV]
@@ -333,7 +333,7 @@ required = true
 
 Use literal filenames relative to your project. An override changes only the options it specifies and can introduce a variable that applies only to that file.
 
-When multiple selected files have overrides, earlier files in the selected list take precedence for explicitly specified options. Unspecified options inherit the root rules. File blocks can set `strict`, `required`, and `storage` defaults.
+When multiple selected files have overrides, earlier files in the selected list take precedence for explicitly specified options. Unspecified options inherit the root policy. File blocks can set `strict`, `required`, and `storage` defaults.
 
 ## Profiles
 

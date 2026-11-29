@@ -43,6 +43,8 @@ Share the `.env.keys` file with your team. It’s more secure than sharing secre
 
 That’s it! Your secrets are encrypted, with the private key stored in `.env.keys`.
 
+Ready to get started? Follow the [full Classic custody guide](/docs/custody/classic/).
+
 ## Armor ⛨
 {: #armor}
 
@@ -63,9 +65,11 @@ $ dotenvx armor up
 ```
 {: copy="dotenvx armor up"}
 
-When you run your app with Dotenvx, it requests key access from Armor. See the [Armor setup guide](/docs/custody/armor/) to configure access.
+When you run your app with Dotenvx, it requests key access from Armor.
 
 That’s it! Your secrets are encrypted, with Armor managing access to the private key.
+
+Ready to get started? Follow the [full Armor custody guide](/docs/custody/armor/).
 
 ---
 

@@ -18,7 +18,7 @@ $ dotenvx install --add 1password
 ```
 {: copy="dotenvx install --add 1password"}
 
-Sign in to your Dotenvx account to install this custom build.
+Sign in to Dotenvx to add this feature.
 
 Set up [1Password CLI](https://developer.1password.com/docs/cli/get-started/) (op version 2).
 

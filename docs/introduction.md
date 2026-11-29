@@ -20,7 +20,6 @@ redirect_from:
 - [Custody]({{ '/docs/custody/' | relative_url }})
 - [Advanced]({{ '/docs/advanced/' | relative_url }})
 - [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
-- [Trust Center]({{ '/trust/' | relative_url }})
 
 </div>
 

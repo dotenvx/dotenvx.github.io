@@ -17,7 +17,7 @@ options:
   href: "/docs/custody/password-managers/"
 ---
 
-## <span id="local-development"><span id="local">Classic</span></span>
+## <span id="local-development"><span id="local">Classic (.env.keys)</span></span>
 {: #classic}
 
 When you run dotenvx encrypt and choose Classic, Dotenvx stores your private key in `.env.keys`.

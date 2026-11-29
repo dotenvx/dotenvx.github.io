@@ -27,7 +27,6 @@
       <nav class="main-nav-links" aria-label="Primary">
         <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% elsif main_about_section %} aria-current="location"{% endif %}>About</a>
         <a href="{{ '/docs/' | relative_url }}"{% if page.url == '/docs/' %} aria-current="page"{% elsif main_docs_section %} aria-current="location"{% endif %}>Docs</a>
-        <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %}>Armor</a>
       </nav>
       <div class="main-nav-actions">
         <button type="button" class="main-nav-mode" data-main-mode-toggle aria-label="Dark mode" aria-keyshortcuts="M" aria-pressed="false" title="Toggle light or dark mode (M)">[m]</button>

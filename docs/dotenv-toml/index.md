@@ -96,7 +96,9 @@ $ PORT=not-a-port dotenvx run -- node index.js
 
 The app receives the real database URL. Dotenvx redacts it in matching terminal output. Commit `Dotenv.toml` alongside the encrypted `.env` file.
 
-## Syntax and defaults
+## Declare Variables
+
+### Syntax and defaults
 
 Save `Dotenv.toml` in your project root. It contains variable declarations and policy settings and is safe to commit. Keep values in your environment sources.
 
@@ -154,7 +156,7 @@ Individual declarations override defaults. Use either `required` or `optional` o
 
 Put global settings before the first table. Use ordinary TOML tables and assignments to define the policy.
 
-## Declarations
+### Declarations
 
 Save the file as `Dotenv.toml` in your project directory. It contains variable declarations and policy settings. Values stay in `.env` or your other environment sources.
 
@@ -185,21 +187,7 @@ storage = "plaintext"
 redacted = false
 ```
 
-## Strictness
-
-Use `strict = true` to stop your command when a configured value-validation rule fails. The default is `strict = false`, which reports warnings.
-
-```toml
-strict = true
-
-[env.DATABASE_URL]
-type = "url"
-required = true
-```
-
-Set strictness at the root, in a file table, or for an individual variable. Configure required values and storage policies separately. CLI `--strict` also stops on loading errors.
-
-## Required
+### Required
 
 Variables are optional by default. Set `required = true` at the root to require nonblank values for all declarations by default.
 
@@ -212,7 +200,7 @@ required = true
 
 Use either `required` or [`optional`](/docs/dotenv-toml/#optional) in a declaration, never both. `optional = false` is equivalent to `required = true`.
 
-## Optional
+### Optional
 
 `required = true` requires a value that is present and not blank. `optional = true` allows missing or blank values. When an optional value is supplied, its other validation constraints still apply.
 
@@ -225,7 +213,9 @@ optional = true
 
 The default is `optional = true`, unless a root or file-level `required` setting overrides it.
 
-## Types
+## Validate Values
+
+### Types
 
 Types validate values without converting them: environment values remain strings. The default type is `"string"`.
 
@@ -250,7 +240,7 @@ type = "url"
 
 Storage defaults to `"any"` and redaction is off. Set `storage = "encrypted"` and `redacted = true` for secrets. Integer and port types support inclusive `min` and `max` bounds; string bounds apply to length.
 
-## Choices
+### Choices
 
 `enum` is a nonempty array of quoted strings or integers. Values must match one of the choices. Integer and port choices compare numerically. Other choices compare exactly. When combined with a type, every choice must satisfy that type.
 
@@ -263,7 +253,7 @@ enum = ["development", "test", "production"]
 
 No choices are imposed by default.
 
-## Minimum
+### Minimum
 
 `min` and `max` are inclusive numeric bounds for `type = "integer"` or `type = "port"`, and length bounds for `type = "string"`. The minimum cannot exceed the maximum. Port bounds are clamped to `0`–`65535`.
 
@@ -275,7 +265,7 @@ min = 1
 
 There is no default lower bound for integers. Ports have a minimum of `0` and a maximum of `65535`. String length bounds must be nonnegative.
 
-## Maximum
+### Maximum
 
 `min` and `max` are inclusive numeric bounds for `type = "integer"` or `type = "port"`, and length bounds for `type = "string"`. The minimum cannot exceed the maximum. Port bounds are clamped to `0`–`65535`.
 
@@ -286,6 +276,50 @@ max = 32
 ```
 
 There is no default upper bound for integers. Ports have a minimum of `0` and a maximum of `65535`.
+
+### Validation and errors
+
+`strict = true` stops `dotenvx run` on value-validation failures. The default, `strict = false`, reports warnings. CLI `--strict` also stops on loading errors.
+
+Invalid syntax or settings report `MALFORMED_DOTENVX_TOML`. Value-validation failures report `INVALID_ENV`. Storage validation through primitives reports `INVALID_STORAGE`.
+
+Duplicate declarations in a scope, duplicate options, duplicate normalized file tables, conflicting `required` and `optional` options, and unknown options are errors.
+
+### Strictness
+
+Use `strict = true` to stop your command when a configured value-validation rule fails. The default is `strict = false`, which reports warnings.
+
+```toml
+strict = true
+
+[env.DATABASE_URL]
+type = "url"
+required = true
+```
+
+Set strictness at the root, in a file table, or for an individual variable. Configure required values and storage policies separately. CLI `--strict` also stops on loading errors.
+
+## <span id="redaction">Redact Secrets</span>
+{: #redact-secrets}
+
+`redacted = true` marks a value for output redaction. Your app receives the real value while matching terminal output shows `[REDACTED]`. Redaction is off by default. `redact` is an alias.
+
+```toml
+[env.DATABASE_URL]
+required = true
+redacted = true
+
+[env.PORT]
+type = "port"
+storage = "plaintext"
+redacted = false
+```
+
+Set `redacted = true` at the root to apply redaction by default. A variable table can override that setting. Dotenvx applies the redaction policy when running your app.
+
+Configure storage and redaction independently.
+
+Undeclared variables use the root defaults. Public-key metadata stays visible in output. The `redact` alias applies in variable tables.
 
 ## Encryption
 
@@ -306,27 +340,6 @@ storage = "plaintext"
 The root `storage` setting supplies the default. Variable and file tables can override it. Run `dotenvx encrypt` to apply the storage policy to your `.env` file. At startup, `dotenvx run` validates resolved values.
 
 Storage and redaction policies are independent. Use `redacted = true` to hide sensitive values in output. Keep private keys separate from Git.
-
-## Redaction
-
-`redacted = true` marks a value for output redaction. Your app receives the real value while matching terminal output shows `[REDACTED]`. Redaction is off by default. `redact` is an alias.
-
-```toml
-[env.DATABASE_URL]
-required = true
-redacted = true
-
-[env.PORT]
-type = "port"
-storage = "plaintext"
-redacted = false
-```
-
-Set `redacted = true` at the root to apply redaction by default. A variable table can override that setting. Dotenvx applies the redaction policy when running your app.
-
-Configure storage and redaction independently.
-
-Undeclared variables use the root defaults. Public-key metadata stays visible in output. The `redact` alias applies in variable tables.
 
 ## File overrides
 
@@ -362,14 +375,6 @@ profiles.production = [".env.production", ".env"]
 ```
 
 Profiles contain exact filenames. Profile names must be nonempty and unique. Select these files from the CLI with `dotenvx run -f .env.production -f .env -- node index.js`.
-
-## Validation and errors
-
-`strict = true` stops `dotenvx run` on value-validation failures. The default, `strict = false`, reports warnings. CLI `--strict` also stops on loading errors.
-
-Invalid syntax or settings report `MALFORMED_DOTENVX_TOML`. Value-validation failures report `INVALID_ENV`. Storage validation through primitives reports `INVALID_STORAGE`.
-
-Duplicate declarations in a scope, duplicate options, duplicate normalized file tables, conflicting `required` and `optional` options, and unknown options are errors.
 
 ## Commands
 

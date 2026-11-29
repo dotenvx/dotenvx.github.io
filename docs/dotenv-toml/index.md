@@ -8,7 +8,7 @@ main_layout: single
 
 {% include v3-requirement.md %}
 
-Give your coding agent this file:
+Create a `Dotenv.toml` file in your project root.
 
 ```toml
 # Dotenv.toml

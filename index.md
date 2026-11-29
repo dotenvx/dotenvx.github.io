@@ -198,6 +198,11 @@ Your organization retains custody of its private keys by default. Store developm
 For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}).
 {: .design-paragraph}
 
+## Security Controls
+
+You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can add commit protection or remove telemetry.
+{: .design-paragraph}
+
 ## <span id="whos-using-dotenvx">Dotenvx Adoption</span>
 {: #dotenvx-adoption}
 

@@ -9,12 +9,16 @@ eyebrow: Docs
 eyebrow_href: "/docs/introduction/"
 mark: Custody
 options:
-- title: Local
-  href: "/docs/custody/local/"
+- title: Classic (.env.keys)
+  href: "/docs/custody/classic/"
 - title: Armor ⛨
   href: "/docs/custody/armor/"
-- title: Password Managers
-  href: "/docs/custody/password-managers/"
+- title: Native
+  href: "/docs/custody/native/"
+- title: 1Password
+  href: "/docs/custody/1password/"
+- title: Bitwarden
+  href: "/docs/custody/bitwarden/"
 ---
 
 ## <span id="local-development"><span id="local">Classic (.env.keys)</span></span>

@@ -20,22 +20,7 @@ $ dotenvx install --add native
 
 ## Secret store
 
-Dotenvx uses your operating system’s secret store, under your user account.
-
-### macOS Keychain
-{: #keychain}
-
-On macOS, Dotenvx keeps the private key in macOS Keychain, under your user account.
-
-### Windows Credential Manager
-{: #credential-manager}
-
-On Windows, Dotenvx keeps the private key in Windows Credential Manager, under your user account.
-
-### Linux Secret Service
-{: #secret-service}
-
-On Linux, Dotenvx keeps the private key in your Linux secret store. You need `secret-tool` and an available Secret Service on your desktop session.
+<span id="keychain"></span><span id="credential-manager"></span><span id="secret-service"></span>Dotenvx stores your private key under your user account in macOS Keychain, Windows Credential Manager, or Linux Secret Service. On Linux, you need `secret-tool` and an available Secret Service on your desktop session.
 
 ## Encrypt
 {: #store}

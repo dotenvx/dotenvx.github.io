@@ -9,59 +9,68 @@ eyebrow_href: /docs/custody/
 mark: Native
 ---
 
-Keep your private key in your operating system’s secret store, under your user account. Dotenvx uses the native store for your platform.
+## Install
 
-## macOS Keychain
-{: #keychain}
-
-On macOS, Dotenvx keeps the private key in macOS Keychain, under your user account.
-
-## Windows Credential Manager
-{: #credential-manager}
-
-On Windows, Dotenvx keeps the private key in Windows Credential Manager, under your user account.
-
-## Linux Secret Service
-{: #secret-service}
-
-On Linux, Dotenvx keeps the private key in your Linux secret store. You need `secret-tool` and an available Secret Service on your desktop session.
-
-## Store
-
-Install the [native feature](/docs/cli/install-add/):
+Add Native to your Dotenvx installation.
 
 ```console
 $ dotenvx install --add native
 ```
 {: copy="dotenvx install --add native"}
 
-Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the key:
+## Secret store
+
+Dotenvx uses your operating system’s secret store, under your user account.
+
+### macOS Keychain
+{: #keychain}
+
+On macOS, Dotenvx keeps the private key in macOS Keychain, under your user account.
+
+### Windows Credential Manager
+{: #credential-manager}
+
+On Windows, Dotenvx keeps the private key in Windows Credential Manager, under your user account.
+
+### Linux Secret Service
+{: #secret-service}
+
+On Linux, Dotenvx keeps the private key in your Linux secret store. You need `secret-tool` and an available Secret Service on your desktop session.
+
+## Encrypt
+{: #store}
+
+Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the private key into your operating system’s secret store.
 
 ```console
 $ dotenvx native up
 ```
 {: copy="dotenvx native up"}
 
-Dotenvx verifies the key in your operating system’s secret store before removing it from `.env.keys`. Your `.env` stays encrypted.
+Dotenvx verifies the stored key before removing it from `.env.keys`. Your `.env` stays encrypted.
 
 For `.env.production`, add `-f .env.production`.
 
 ## Run
+
+When you run your app, Dotenvx reads the private key from your operating system’s secret store and loads your decrypted environment variables.
 
 ```console
 $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx reads the key from your operating system’s secret store before starting your app. Run under the same user account, with access to the secret store.
+Run under the same user account, with access to the secret store. Replace node index.js with your app’s start command.
 
-## Move back
+That’s it! Your app now loads encrypted secrets with the private key stored in your operating system’s secret store.
 
-```console
-$ dotenvx native down
-```
-{: copy="dotenvx native down"}
+---
 
-This moves the key back into `.env.keys`. Use `dotenvx native pull` to copy it back while keeping the stored key.
+## Native Commands
 
-Keep `.env.keys` out of source control. See [native commands](/docs/cli/native/) for more.
+{% assign custody_cli_page = site.pages | where: 'url', '/docs/cli/native/' | first %}
+<ul>
+{% for command in custody_cli_page.options %}
+<li><a href="{{ command.href | relative_url }}">{{ command.title }}</a></li>
+{% endfor %}
+</ul>

@@ -9,25 +9,33 @@ eyebrow_href: "/docs/custody/"
 mark: Bitwarden
 ---
 
-Store the private key in Bitwarden. Your encrypted `.env` stays in your project.
+## Install
 
-## Store
-
-Install the [bitwarden feature](/docs/cli/install-add/):
+Add Bitwarden to your Dotenvx installation.
 
 ```console
 $ dotenvx install --add bitwarden
 ```
 {: copy="dotenvx install --add bitwarden"}
 
-Install the Bitwarden CLI (`bw`) and sign in:
+Install the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
+
+## Login
+{: #log-in}
+
+Log in to your Bitwarden account.
 
 ```console
 $ bw login
 ```
 {: copy="bw login"}
 
-Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the key:
+Sign in on each machine that needs access.
+
+## Encrypt
+{: #store}
+
+Start with an [encrypted .env and .env.keys](/docs/custody/classic/), then move the private key into Bitwarden.
 
 ```console
 $ dotenvx bitwarden up
@@ -40,20 +48,24 @@ For `.env.production`, add `-f .env.production`.
 
 ## Run
 
+When you run your app, Dotenvx reads the private key through `bw` and loads your decrypted environment variables.
+
 ```console
 $ dotenvx run -- node index.js
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx reads the key through `bw` before starting your app. For noninteractive use, provide an unlocked `BW_SESSION`.
+For noninteractive use, provide an unlocked `BW_SESSION`. Replace node index.js with your app’s start command.
 
-## Move back
+That’s it! Your app now loads encrypted secrets with the private key stored in Bitwarden.
 
-```console
-$ dotenvx bitwarden down
-```
-{: copy="dotenvx bitwarden down"}
+---
 
-This writes the key to `.env.keys` and deletes its Bitwarden item. Use `dotenvx bitwarden pull` to copy it back without deleting the item.
+## Bitwarden Commands
 
-Keep `.env.keys` out of source control. See [Bitwarden commands](/docs/cli/bitwarden/) for more.
+{% assign custody_cli_page = site.pages | where: 'url', '/docs/cli/bitwarden/' | first %}
+<ul>
+{% for command in custody_cli_page.options %}
+<li><a href="{{ command.href | relative_url }}">{{ command.title }}</a></li>
+{% endfor %}
+</ul>

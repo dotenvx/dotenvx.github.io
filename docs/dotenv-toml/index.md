@@ -6,7 +6,8 @@ permalink: /docs/dotenv-toml/
 main_layout: single
 ---
 
-Requires Dotenvx v3.
+**Requires Dotenvx v3.**
+{: style="text-align: center"}
 
 Give your coding agent this file:
 

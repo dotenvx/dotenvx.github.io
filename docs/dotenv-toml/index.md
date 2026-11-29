@@ -21,7 +21,7 @@ DATABASE_URL = { type = "url" }
 PORT = { type = "port", redacted = false }
 ```
 
-Dotenvx returns the values with your redaction policy applied:
+Dotenvx returns the values with your policies applied.
 
 ```console
 $ dotenvx get DATABASE_URL PORT

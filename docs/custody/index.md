@@ -41,6 +41,8 @@ Keep `.env.keys` out of Git. Commit the encrypted `.env` with your code.
 
 Share the `.env.keys` file with your team. It’s more secure than sharing secrets directly, but it still means passing around a private key. Use Armor to keep private keys off team devices and enforce access policies.
 
+That’s it! Your secrets are encrypted, with the private key stored in `.env.keys`.
+
 ## Armor ⛨
 {: #armor}
 

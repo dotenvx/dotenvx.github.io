@@ -22,8 +22,6 @@ $ dotenvx install --add bitwarden
 ```
 {: copy="dotenvx install --add bitwarden"}
 
-Sign in to Dotenvx to add this feature.
-
 Install the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
 
 ## Login

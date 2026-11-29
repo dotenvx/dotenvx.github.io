@@ -4,7 +4,7 @@ doc_type: custody
 title: Native
 main_title: Native Custody
 main_heading_id: native
-description: Keep your private key in your operating system’s secret store.
+description: Keep your private keys in your operating system secret store.
 permalink: /docs/custody/native/
 eyebrow: Custody
 eyebrow_href: /docs/custody/
@@ -21,8 +21,6 @@ Add Native to your Dotenvx installation.
 $ dotenvx install --add native
 ```
 {: copy="dotenvx install --add native"}
-
-Sign in to Dotenvx to add this feature.
 
 <span id="secret-store"></span><span id="keychain"></span><span id="credential-manager"></span><span id="secret-service"></span>Dotenvx uses macOS Keychain, Windows Credential Manager, or Linux Secret Service under your user account. Linux requires `secret-tool` and an available Secret Service in your desktop session.
 

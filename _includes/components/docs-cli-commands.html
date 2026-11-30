@@ -9,6 +9,10 @@
 {% endunless %}
 <ul class="advanced-cli-commands">
   {% for command in site.data.advanced_cli %}
+    {% if include.root_only %}
+      {% assign command_prefix = command.label | slice: 0, 2 %}
+      {% if command.label contains " " or command_prefix == "--" %}{% continue %}{% endif %}
+    {% endif %}
     {% assign command_root = command.label | split: " " | first %}
     {% assign is_hidden_command = false %}
     {% if site.data.hidden_cli_commands contains command_root %}{% assign is_hidden_command = true %}{% endif %}

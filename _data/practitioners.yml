@@ -12,6 +12,6 @@ john-zila:
   name: John Zila
   organization: Cofounder / Chief Architect at Watt
   image: /assets/img/john-zila.png
-  quote: "Dotenvx lets us securely version and deploy secrets along with code, without taking on a new critical path dependency. It just works."
+  quote: "Dotenvx lets us securely version and deploy secrets along with code, without taking on a new critical path dependency."
   href: /members/watt
   draft: false

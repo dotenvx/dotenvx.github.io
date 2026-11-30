@@ -72,3 +72,45 @@ $ dotenvx ls --json > dotenv-files.json
 {: copy="dotenvx ls --json > dotenv-files.json"}
 
 Requires the ls build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+Core 3.0.0-rc2 requires the ls feature even to display command help. The worked examples below use Dotenvx 2.38.2.
+
+## Search a directory
+
+Start in an empty directory. Pass the project directory to search its subdirectories. The listing shows paths.
+
+```console
+$ mkdir -p demo/backend
+$ touch demo/.env.local demo/backend/.env.production
+$ dotenvx ls demo
+```
+{: copy="mkdir -p demo/backend
+touch demo/.env.local demo/backend/.env.production
+dotenvx ls demo"}
+
+## --file (-f)
+
+Quote a pattern to let Dotenvx match it. This selects production files in the demo tree.
+
+```console
+$ dotenvx ls demo -f '.env.production'
+```
+{: copy="dotenvx ls demo -f '.env.production'"}
+
+## Exclude a filename (-ef)
+
+Exclude local overrides from the listing. The long spelling in 2.38.2 help is --exclude-env-file.
+
+```console
+$ dotenvx ls demo -ef '.env.local'
+```
+{: copy="dotenvx ls demo -ef '.env.local'"}
+
+## Read paths in a script
+
+Pipe the JSON array straight to jq. Each result is an absolute path.
+
+```console
+$ dotenvx ls demo --json | jq -r '.[]'
+```
+{: copy="dotenvx ls demo --json | jq -r '.[]'"}

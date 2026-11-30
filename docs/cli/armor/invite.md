@@ -24,3 +24,32 @@ $ dotenvx armor invite --email teammate@example.com
 {: copy="dotenvx armor invite --email teammate@example.com"}
 
 Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+The examples below use the command syntax from Dotenvx 2.38.2 help. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
+
+## --email
+
+Supply the address of the teammate to invite. The example uses a reserved example domain.
+
+```console
+$ dotenvx armor invite --email teammate@example.com
+```
+{: copy="dotenvx armor invite --email teammate@example.com"}
+
+## --team
+
+Choose which team to invite the teammate to.
+
+```console
+$ dotenvx armor invite --email teammate@example.com --team example-team
+```
+{: copy="dotenvx armor invite --email teammate@example.com --team example-team"}
+
+## --token
+
+Supply a token for the invitation request. Replace the dummy token only in a trusted local session.
+
+```console
+$ dotenvx armor invite --email teammate@example.com --token example-token
+```
+{: copy="dotenvx armor invite --email teammate@example.com --token example-token"}

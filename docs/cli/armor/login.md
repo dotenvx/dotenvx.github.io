@@ -33,3 +33,14 @@ After authentication, dotenvx first attempts to store your access token in your 
 If native secure storage is unavailable, dotenvx falls back to its [settings file](/docs/cli/armor/settings). This follows a common CLI credential-storage pattern: prefer protected OS storage when available while remaining usable in headless or minimal environments.
 
 Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+The examples below use the command syntax from Dotenvx 2.38.2 help. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
+
+## --hostname
+
+Sign in to the Armor service at a specific URL. Replace the example address with your configured service.
+
+```console
+$ dotenvx armor login --hostname https://armor.example.com
+```
+{: copy="dotenvx armor login --hostname https://armor.example.com"}

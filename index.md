@@ -173,6 +173,15 @@ App listening on port 80
 
 {{ home_usage_section | strip }}
 
+{% assign john = site.data.practitioners.john-zila %}
+{% capture john_quote %}"{{ john.quote }}"{% endcapture %}
+{% include components/design-quote.html
+  text=john_quote
+  author=john.name
+  author_url="https://www.linkedin.com/in/jzila/"
+  organization="Previous Head of DevSecOps at Zoom"
+%}
+
 </div>
 
 <div markdown="block" id="what-if-your-repo-is-breached">
@@ -221,17 +230,6 @@ You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#cus
 
 Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
 {: .design-paragraph}
-
----
-
-{% assign john = site.data.practitioners.john-zila %}
-{% capture john_quote %}"{{ john.quote }}"{% endcapture %}
-{% include components/design-quote.html
-  text=john_quote
-  author=john.name
-  author_url="https://www.linkedin.com/in/jzila/"
-  organization="Previous Head of DevSecOps at Zoom"
-%}
 
 </div>
 

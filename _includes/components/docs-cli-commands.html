@@ -7,6 +7,10 @@
 <h2 class="design-page-title design-page-title--flush">{{ cli_commands_title }}</h2>
 {% endif %}
 {% endunless %}
+{% if include.nested %}
+{% assign command_tree = site.data.advanced_cli | cli_command_tree: include.section_links %}
+{% include components/docs-cli-command-branches.html commands=command_tree root=true %}
+{% else %}
 <ul class="advanced-cli-commands">
   {% for command in site.data.advanced_cli %}
     {% if include.root_only %}
@@ -23,3 +27,4 @@
     <li><a class="design-link" href="{{ command_href }}">{{ command.label | escape }}</a></li>
   {% endfor %}
 </ul>
+{% endif %}

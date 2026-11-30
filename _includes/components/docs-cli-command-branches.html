@@ -1,0 +1,10 @@
+<ul{% if include.root %} class="advanced-cli-commands advanced-cli-commands--nested"{% endif %}>
+  {% for node in include.commands %}
+  <li>
+    {% if node.href %}<a class="design-link" href="{{ node.href | escape }}">{{ node.label | escape }}</a>{% else %}{{ node.label | escape }}{% endif %}
+    {% if node.children.size > 0 %}
+      {% include components/docs-cli-command-branches.html commands=node.children %}
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

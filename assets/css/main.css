@@ -528,6 +528,9 @@ body.overflow-hidden { overflow: hidden; }
 .main ul > li { margin: 0 0 12px; }
 .main ol > li { margin: 0 0 20px; }
 
+.main .advanced-cli-commands--nested ul { margin-block: 8px 0; }
+.main .advanced-cli-commands--nested li:has(> ul) { break-inside: auto; }
+
 .main ul.main-blog-posts { padding: 0; list-style: none; }
 .main .main-blog-posts li {
   display: grid;

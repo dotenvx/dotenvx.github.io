@@ -20,3 +20,14 @@ $ dotenvx 1password list
 {: copy="dotenvx 1password list"}
 
 Requires the 1password build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+These examples use the syntax documented for the 1Password-enabled build.
+
+## --pretty-print
+
+Indent the JSON listing to inspect the stored project keys.
+
+```console
+$ dotenvx 1password list --pretty-print
+```
+{: copy="dotenvx 1password list --pretty-print"}

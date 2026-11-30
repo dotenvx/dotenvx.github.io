@@ -6,6 +6,7 @@ description: "The dotenv schema for agents—from the creator of dotenv."
 hero_description: "The dotenv schema for agents—from the creator of [dotenv](https://github.com/motdotla/dotenv)."
 permalink: /docs/dotenv-toml/
 main_layout: single
+code_highlighting: true
 ---
 
 {% include v3-requirement.md %}

@@ -161,6 +161,9 @@ App listening on port 80
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
+Installed 22 million times a week
+{: .main-meta}
+
 ## Used By
 
 - [Google](https://github.com/search?q=dotenvx+org%3Agoogle&type=code)

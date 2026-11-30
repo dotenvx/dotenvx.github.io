@@ -161,6 +161,13 @@ App listening on port 80
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
+## Used By
+
+- [Google](https://github.com/search?q=dotenvx+org%3Agoogle&type=code)
+- [NASA](https://github.com/search?q=repo%3Anasa%2Fearthdata-search+dotenvx&type=code)
+- [AWS](https://docs.amplify.aws/nextjs/deploy-and-host/amplify-hosting/secrets-and-vars/#local-environment-2) (Amplify guide for local development)
+- [CrowdStrike](https://github.com/search?q=org%3ACrowdStrike+dotenvx&type=code)
+
 {{ home_usage_section | strip }}
 
 </div>

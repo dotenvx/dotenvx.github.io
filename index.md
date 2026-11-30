@@ -221,14 +221,6 @@ You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#cus
 
 Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
 {: .design-paragraph}
-
-## <span id="whos-using-dotenvx">Dotenvx Adoption</span>
-{: #dotenvx-adoption}
-
-- [22 million](https://www.npmjs.com/package/@dotenvx/dotenvx) weekly npm installs
-- [Google](https://github.com/search?q=dotenvx+org%3Agoogle&type=code), [NASA](https://github.com/search?q=repo%3Anasa%2Fearthdata-search+dotenvx&type=code), [AWS](https://docs.amplify.aws/nextjs/deploy-and-host/amplify-hosting/secrets-and-vars/#local-environment-2), and [CrowdStrike](https://github.com/search?q=org%3ACrowdStrike+dotenvx&type=code)
-- The previous [Head of DevSecOps at Zoom](/members/watt/)
-
 </div>
 
 </div>

@@ -161,7 +161,7 @@ App listening on port 80
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
-20 million weekly installs.
+[20 million](https://www.npmjs.com/package/@dotenvx/dotenvx) weekly installs. End-to-end encrypted–with private keys you hold.
 {: .main-meta}
 
 ## Used By

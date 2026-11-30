@@ -38,25 +38,6 @@ redirect_from:
 
 - [Dotenv.toml](/docs/dotenv-toml/)
 
-</div>
-
-<div markdown="block">
-
-## Guides
-
-{% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}
-<ul>
-{% for section in guides_page.guide_sections %}
-{% for guide in section.links %}
-<li><a href="{{ guide.href | relative_url }}">{{ guide.label }}</a></li>
-{% endfor %}
-{% endfor %}
-</ul>
-
-</div>
-
-<div markdown="block">
-
 ## CLI
 
 {% assign primary_cli_commands = "run,get,set,del,encrypt,decrypt,keypair,install,armor,1password,bitwarden,native" | split: "," %}
@@ -75,6 +56,25 @@ redirect_from:
 </ul>
 
 [All commands]({{ '/docs/cli/' | relative_url }})
+
+</div>
+
+<div markdown="block">
+
+## Guides
+
+{% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}
+<ul>
+{% for section in guides_page.guide_sections %}
+{% for guide in section.links %}
+<li><a href="{{ guide.href | relative_url }}">{{ guide.label }}</a></li>
+{% endfor %}
+{% endfor %}
+</ul>
+
+</div>
+
+<div markdown="block">
 
 ## Resources
 

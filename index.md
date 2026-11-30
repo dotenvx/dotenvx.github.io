@@ -161,7 +161,7 @@ App listening on port 80
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
-[20 million](https://www.npmjs.com/package/@dotenvx/dotenvx) weekly installs. End-to-end encrypted–with private keys you hold.
+[20 million](https://www.npmjs.com/package/@dotenvx/dotenvx) weekly installs.
 {: .main-meta}
 
 ## Used By
@@ -178,6 +178,9 @@ App listening on port 80
 <div markdown="block" id="what-if-your-repo-is-breached">
 
 ## Dual-Breach Required
+
+End-to-end encrypted–with private keys you hold.
+{: .main-meta}
 
 Decrypting .env values at rest requires both the encrypted file and its matching private key.
 {: .design-paragraph}

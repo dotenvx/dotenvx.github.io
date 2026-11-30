@@ -55,8 +55,6 @@ redirect_from:
 {% endfor %}
 </ul>
 
-[All commands]({{ '/docs/cli/' | relative_url }})
-
 </div>
 
 <div markdown="block">

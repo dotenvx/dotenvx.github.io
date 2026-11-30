@@ -161,7 +161,7 @@ App listening on port 80
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
-Installed 22 million times a week
+20 million weekly installs.
 {: .main-meta}
 
 ## Used By

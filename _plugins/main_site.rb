@@ -83,7 +83,9 @@ class MainSite < Jekyll::Generator
       page.url == '/docs/resources/' || resource_urls.include?(page.url)
     end
 
-    publish_docs(site, cli_pages, links, 'main-cli-reference.md')
+    cli_index, cli_commands = cli_pages.partition { |page| page.url == '/docs/cli/' }
+    publish_docs(site, cli_index, links, 'main-cli-reference.md')
+    publish_docs(site, cli_commands, links, 'main-cli-reference.md', metadata: { 'main_layout' => 'single' })
     publish_docs(site, sdk_pages, links, 'main-cli-reference.md', frame_context: { 'sdk_reference' => true })
     publish_docs(site, custody_pages, links, 'main-custody.md')
     publish_docs(site, toml_pages, links, 'main-guide.md')

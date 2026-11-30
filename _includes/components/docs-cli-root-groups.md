@@ -1,5 +1,5 @@
 {% assign command_group_heading = include.heading | default: '##' %}
-{{ command_group_heading }} Core commands
+{{ command_group_heading }} Core
 
 <ul class="advanced-cli-commands">
 {% for command in site.data.advanced_cli %}
@@ -9,7 +9,7 @@
 {% endfor %}
 </ul>
 
-{{ command_group_heading }} Add more commands
+{{ command_group_heading }} More Commands
 
 Add with [`dotenvx install --add <feature>`]({{ '/docs/cli/install/#add' | relative_url }}).
 

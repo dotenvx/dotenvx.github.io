@@ -229,7 +229,8 @@ Give coding agents a versioned policy for your app’s environment while keeping
 {% include components/design-quote.html
   text=john_quote
   author=john.name
-  organization=john.organization
+  author_url="https://www.linkedin.com/in/jzila/"
+  organization="Previous Head of DevSecOps at Zoom"
 %}
 
 </div>

@@ -40,3 +40,228 @@ $ dotenvx encrypt
 {: copy="dotenvx encrypt"}
 
 Use [Dotenv.toml storage policy](/docs/dotenv-toml/) to select which values remain encrypted or plaintext.
+
+Run each example in its own empty directory with a POSIX shell. Use Classic custody when prompted. The examples use dummy values and keep the private key in a local key file.
+
+## Encrypt in place
+
+Encrypt values in the default `.env` file. With Classic custody, Dotenvx writes the public key into the env file and stores the matching private key in `.env.keys`. Check that the value is encrypted on disk, then read it back with the matching key.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+$ dotenvx get HELLO
+World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+dotenvx get HELLO"}
+
+## `--file` (-f)
+
+Select a different env file, such as `.env.production`. The default target is `.env`. Here only the production file is encrypted.
+
+```console
+$ echo 'HELLO=production' > .env.production
+$ dotenvx encrypt -f .env.production
+$ dotenvx get HELLO -f .env.production
+production
+```
+{: copy="echo 'HELLO=production' > .env.production
+dotenvx encrypt -f .env.production
+dotenvx get HELLO -f .env.production"}
+
+## `--keys-file` (-fk)
+
+Choose where Classic custody writes the private key. By default, Dotenvx uses the `.env.keys` file beside the env file. Use the same key-file path when reading the result.
+
+```console
+$ echo 'HELLO=World' > .env
+$ mkdir -p private
+$ dotenvx encrypt -fk private/.env.keys
+$ dotenvx get HELLO -fk private/.env.keys
+World
+```
+{: copy="echo 'HELLO=World' > .env
+mkdir -p private
+dotenvx encrypt -fk private/.env.keys
+dotenvx get HELLO -fk private/.env.keys"}
+
+## `--with`
+
+Encrypt for a recipient using their public key. Use a fresh file or one already associated with that key. Here the first file supplies a disposable recipient key pair. Reading the second file uses the recipient’s private-key file.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx encrypt
+$ mkdir recipient
+$ echo 'HELLO=second' > recipient/.env
+$ dotenvx encrypt -f recipient/.env --with "$(dotenvx keypair DOTENV_PUBLIC_KEY)"
+$ dotenvx get HELLO -f recipient/.env -fk .env.keys
+second
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx encrypt
+mkdir recipient
+echo 'HELLO=second' > recipient/.env
+dotenvx encrypt -f recipient/.env --with \"$(dotenvx keypair DOTENV_PUBLIC_KEY)\"
+dotenvx get HELLO -f recipient/.env -fk .env.keys"}
+
+## `--format`
+
+Select `classic` or `3` to migrate the env file and its matching local private keys. This example starts with Classic **format**, converts the file to Format 3, and verifies the value is still readable. Format and key custody are separate choices.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx encrypt --format classic
+$ dotenvx encrypt --format 3
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+$ dotenvx get HELLO
+World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx encrypt --format classic
+dotenvx encrypt --format 3
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+dotenvx get HELLO"}
+
+## `--stdout`
+
+Write the encrypted env document to stdout while leaving the input file readable. Redirect the document to a separate file. With Classic custody, keep the key file generated for the encryption.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx encrypt --stdout > encrypted.env
+$ grep '^HELLO=' .env
+HELLO=World
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' encrypted.env && echo 'Copy is encrypted'
+Copy is encrypted
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx encrypt --stdout > encrypted.env
+grep '^HELLO=' .env
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' encrypted.env && echo 'Copy is encrypted'"}
+
+## `--no-create`
+
+Require the input file to exist. In an empty directory the missing file produces an error and exit status 1.
+
+```console
+$ dotenvx encrypt --no-create -f .env.missing
+☠ [MISSING_ENV_FILE] missing file (.env.missing). fix: [https://github.com/dotenvx/dotenvx/issues/484]
+```
+{: copy="dotenvx encrypt --no-create -f .env.missing"}
+
+## The `_PLAIN` suffix
+
+Leave a value readable by giving its variable name the `_PLAIN` suffix. The other assignment in this file is encrypted.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'HELLO_PLAIN=visible' > .env
+$ dotenvx encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+$ grep '^HELLO_PLAIN=' .env
+HELLO_PLAIN=visible
+```
+{: copy="printf '%s\n' 'HELLO=World' 'HELLO_PLAIN=visible' > .env
+dotenvx encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+grep '^HELLO_PLAIN=' .env"}
+
+## Storage policy
+
+Use a Dotenv.toml policy to encrypt HELLO and keep PORT in plaintext.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ printf '%s\n' '[env.HELLO]' 'storage = "encrypted"' '[env.PORT]' 'storage = "plaintext"' > Dotenv.toml
+$ dotenvx encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+$ grep '^PORT=' .env
+PORT=3000
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+printf '%s\n' '[env.HELLO]' 'storage = \"encrypted\"' '[env.PORT]' 'storage = \"plaintext\"' > Dotenv.toml
+dotenvx encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+grep '^PORT=' .env"}
+
+## `--token` (Armor)
+
+The [Armor token option](/docs/cli/encrypt-token/) is for builds that support armored keys. Core 3.0.0-rc2 rejects this flag. The linked guide uses the token already provided by your deployment environment.
+
+```console
+$ dotenvx encrypt --token "$DOTENVX_ARMOR_TOKEN"
+```
+{: copy="dotenvx encrypt --token \"$DOTENVX_ARMOR_TOKEN\""}
+
+## `--quiet` (-q)
+
+Suppress informational diagnostics. Check the resulting assignment after the command.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --quiet encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --quiet encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'"}
+
+## `--verbose` (-v)
+
+Show loading details on stderr. Check the resulting assignment after the command.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --verbose encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --verbose encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'"}
+
+## `--debug` (-d)
+
+Show diagnostic details on stderr. Check the resulting assignment after the command.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --debug encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --debug encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'"}
+
+## `--log-level` (-l)
+
+Choose `error`, `warn`, `info`, `verbose`, or `debug`. With `warn`, successful operations omit informational messages. Check the resulting assignment after the command.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --log-level warn encrypt
+$ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
+HELLO is encrypted
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --log-level warn encrypt
+grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'"}
+
+## `--help` (-h)
+
+List the flags available for this command in your installed build.
+
+```console
+$ dotenvx encrypt --help
+```
+{: copy="dotenvx encrypt --help"}

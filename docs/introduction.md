@@ -34,6 +34,10 @@ redirect_from:
 - [{{ option.title }}]({{ option.href }})
 {% endfor %}
 
+## Agents
+
+- [Dotenv.toml](/docs/dotenv-toml/)
+
 </div>
 
 <div markdown="block">

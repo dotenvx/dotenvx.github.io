@@ -64,3 +64,53 @@ Under the hood, this uses a Git filter to check env files before they're staged,
 {% include components/design-list.html title="FAQ" items=protect_faq_items %}
 
 Requires the protect build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+Core 3.0.0-rc2 requires the protect feature even to display command help. The examples below were tested with Dotenvx 2.38.2. Its interactive setup offers separate protections for plaintext env files and private-key files. In a noninteractive shell it enables the plaintext filter only.
+
+## Check Git staging
+
+After enabling Git protection, try staging a dummy plaintext value in an empty test repository. Git reports a clean-filter error and leaves the file unstaged.
+
+```console
+$ git init -q
+$ echo DEMO=sample > .env
+$ git add -f .env
+```
+{: copy="git init -q
+echo DEMO=sample > .env
+git add -f .env"}
+
+## --docker
+
+From an empty test directory, create a dummy plaintext env file. The check exits with status 1. It runs directly on the files without starting a Docker build.
+
+```console
+$ echo DEMO=sample > .env
+$ dotenvx protect --docker
+```
+{: copy="echo DEMO=sample > .env
+dotenvx protect --docker"}
+
+## Exclude a file from the build context
+
+In the same test directory, add the filename to .dockerignore and repeat the check. It now exits successfully.
+
+```console
+$ echo .env >> .dockerignore
+$ dotenvx protect --docker
+```
+{: copy="echo .env >> .dockerignore
+dotenvx protect --docker"}
+
+## Check a specific directory
+
+Pass the directory after --docker. From an empty parent directory, this checks the dummy plaintext env file under app and reports a failure.
+
+```console
+$ mkdir -p app
+$ echo DEMO=sample > app/.env
+$ dotenvx protect --docker app
+```
+{: copy="mkdir -p app
+echo DEMO=sample > app/.env
+dotenvx protect --docker app"}

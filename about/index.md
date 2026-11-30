@@ -25,5 +25,6 @@ Through each step, the aim stays the same: keep secrets safe without making soft
 
 Questions about the tools or the company? Reach us at [support@dotenvx.com](mailto:support@dotenvx.com). For security review materials, visit our [Trust Center](/trust/).
 
+DOTENVX LLC<br>
 2450 Colorado Ave #100<br>
 Santa Monica, CA 90404

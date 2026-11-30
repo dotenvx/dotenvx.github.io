@@ -1,14 +1,5 @@
 ---
-doc_type: cli
 title: bitwarden up -f
-description: Path to your env file.
 permalink: "/docs/cli/bitwarden-up-f/"
-command: dotenvx bitwarden up -f
-eyebrow: dotenvx bitwarden up
-eyebrow_href: "/docs/cli/bitwarden-up/"
+redirect_to: "/docs/cli/bitwarden-up/#file--f"
 ---
-
-```console
-$ dotenvx bitwarden up -f .env.production
-```
-{: copy="dotenvx bitwarden up -f .env.production"}

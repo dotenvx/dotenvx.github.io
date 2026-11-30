@@ -1,14 +1,5 @@
 ---
-doc_type: cli
 title: native push -f
-description: Path to your env file.
 permalink: "/docs/cli/native-push-f/"
-command: dotenvx native push -f
-eyebrow: dotenvx native push
-eyebrow_href: "/docs/cli/native/push/"
+redirect_to: "/docs/cli/native/push/#file--f"
 ---
-
-```console
-$ dotenvx native push -f .env.production
-```
-{: copy="dotenvx native push -f .env.production"}

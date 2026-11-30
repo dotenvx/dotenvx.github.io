@@ -1,14 +1,5 @@
 ---
-doc_type: cli
 title: native push -fk
-description: Path to your .env.keys file.
 permalink: "/docs/cli/native-push-fk/"
-command: dotenvx native push -fk
-eyebrow: dotenvx native push
-eyebrow_href: "/docs/cli/native/push/"
+redirect_to: "/docs/cli/native/push/#select-the-local-key-file--fk"
 ---
-
-```console
-$ dotenvx native push -fk .env.production.keys
-```
-{: copy="dotenvx native push -fk .env.production.keys"}

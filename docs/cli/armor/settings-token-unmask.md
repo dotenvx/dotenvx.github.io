@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/armor/settings-token-unmask/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: armor settings token --unmask
-command: dotenvx armor settings token --unmask
-description: Print the complete access token.
+permalink: "/docs/cli/armor/settings-token-unmask/"
+redirect_to: "/docs/cli/armor/settings-token/#unmask"
 ---
-
-Print the complete access token.
-
-```console
-$ dotenvx armor settings token --unmask
-```
-{: copy="dotenvx armor settings token --unmask"}

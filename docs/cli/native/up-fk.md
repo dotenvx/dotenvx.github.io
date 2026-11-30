@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/native/up-fk/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: native up -fk
-command: dotenvx native up -fk
-description: Select a specific private-key file.
+permalink: "/docs/cli/native/up-fk/"
+redirect_to: "/docs/cli/native/up/#select-the-local-key-file--fk"
 ---
-
-Select a specific private-key file.
-
-```console
-$ dotenvx native up -fk .env.keys.production
-```
-{: copy="dotenvx native up -fk .env.keys.production"}

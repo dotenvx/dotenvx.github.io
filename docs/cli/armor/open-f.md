@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/armor/open-f/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: armor open -f
-command: dotenvx armor open -f
-description: Select a specific env file.
+permalink: "/docs/cli/armor/open-f/"
+redirect_to: "/docs/cli/armor/open/#file--f"
 ---
-
-Select a specific env file.
-
-```console
-$ dotenvx armor open -f .env.production
-```
-{: copy="dotenvx armor open -f .env.production"}

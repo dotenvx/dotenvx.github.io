@@ -1,14 +1,5 @@
 ---
-doc_type: cli
 title: bitwarden up -fk
-description: Path to your .env.keys file.
 permalink: "/docs/cli/bitwarden-up-fk/"
-command: dotenvx bitwarden up -fk
-eyebrow: dotenvx bitwarden up
-eyebrow_href: "/docs/cli/bitwarden-up/"
+redirect_to: "/docs/cli/bitwarden-up/#select-the-local-key-file--fk"
 ---
-
-```console
-$ dotenvx bitwarden up -fk .env.production.keys
-```
-{: copy="dotenvx bitwarden up -fk .env.production.keys"}

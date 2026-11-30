@@ -1,14 +1,5 @@
 ---
-doc_type: cli
 title: armor logout --hostname
-description: Set Armor ⛨ hostname.
 permalink: "/docs/cli/armor-logout-hostname/"
-command: dotenvx armor logout --hostname
-eyebrow: dotenvx armor logout
-eyebrow_href: "/docs/cli/armor/logout/"
+redirect_to: "/docs/cli/armor/logout/#hostname"
 ---
-
-```console
-$ dotenvx armor logout --hostname https://armor.dotenvx.com
-```
-{: copy="dotenvx armor logout --hostname https://armor.dotenvx.com"}

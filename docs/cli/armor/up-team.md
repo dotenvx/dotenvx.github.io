@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/armor/up-team/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: armor up --team
-command: dotenvx armor up --team
-description: Select an Armor team.
+permalink: "/docs/cli/armor/up-team/"
+redirect_to: "/docs/cli/armor/up/#team"
 ---
-
-Select an Armor team.
-
-```console
-$ dotenvx armor up --team acme
-```
-{: copy="dotenvx armor up --team acme"}

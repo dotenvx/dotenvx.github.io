@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/native/up-f/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: native up -f
-command: dotenvx native up -f
-description: Select a specific env file.
+permalink: "/docs/cli/native/up-f/"
+redirect_to: "/docs/cli/native/up/#file--f"
 ---
-
-Select a specific env file.
-
-```console
-$ dotenvx native up -f .env.production
-```
-{: copy="dotenvx native up -f .env.production"}

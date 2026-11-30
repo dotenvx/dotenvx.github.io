@@ -1,19 +1,5 @@
 ---
-doc_type: cli
-permalink: "/docs/cli/armor/pull-f/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
 title: armor pull -f
-command: dotenvx armor pull -f
-description: Select a specific env file.
+permalink: "/docs/cli/armor/pull-f/"
+redirect_to: "/docs/cli/armor/pull/#file--f"
 ---
-
-Select a specific env file.
-
-```console
-$ dotenvx armor pull -f .env.production
-```
-{: copy="dotenvx armor pull -f .env.production"}

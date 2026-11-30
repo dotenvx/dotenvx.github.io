@@ -45,16 +45,13 @@ redirect_from:
 ## Guides
 
 {% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}
-{% for section in guides_page.guide_sections %}
-### {{ section.title }}
-
 <ul>
+{% for section in guides_page.guide_sections %}
 {% for guide in section.links %}
 <li><a href="{{ guide.href | relative_url }}">{{ guide.label }}</a></li>
 {% endfor %}
-</ul>
-
 {% endfor %}
+</ul>
 
 </div>
 

@@ -20,6 +20,7 @@ redirect_from:
 - [Custody]({{ '/docs/custody/' | relative_url }})
 - [Agents]({{ '/docs/dotenv-toml/' | relative_url }})
 - [Advanced]({{ '/docs/advanced/' | relative_url }})
+- [CLI]({{ '/docs/cli/' | relative_url }})
 - [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
 
 ## SDKs

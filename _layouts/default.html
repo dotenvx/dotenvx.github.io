@@ -74,7 +74,7 @@
       <p><a href="mailto:support@dotenvx.com">support@dotenvx.com</a></p>
     </div>
     <nav aria-label="Footer">
-      {% assign main_footer_remaining = site.data.footer.links | where_exp: 'link', "link.href != '/' and link.href != '/about/' and link.href != '/changelog' and link.href != '/blog' and link.href != '/docs' and link.href != '/corporate' and link.href != '/careers' and link.href != '/careers/' and link.href != '/contact' and link.href != '/contact/' and link.href != '/legal' and link.label != 'NPM' and link.label != 'Whitepaper' and link.label != 'GitHub' and link.label != 'Agents' and link.label != 'Pricing'" %}
+      {% assign footer_links = site.data.footer.more_links %}
       <p class="main-footer-links">
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
@@ -85,7 +85,7 @@
         <a href="{{ main_github_url }}">GitHub</a>
         <a href="{{ '/docs/' | relative_url }}">Docs</a>
         <a href="{{ '/docs/install/' | relative_url }}">Install</a>
-        {% for link in main_footer_remaining -%}
+        {% for link in footer_links -%}
           {%- if link.theme_toggle -%}
             <button type="button" data-main-mode-toggle aria-label="Dark mode" aria-pressed="false">{{ link.label }}</button>
           {%- else -%}

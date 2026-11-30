@@ -1,40 +1,9 @@
 title: DOTENVX LLC
-links:
-  - label: Dotenvx
-    href: /
-  - label: Documentation
-    href: /docs
-  - label: About
-    href: /about/
-  - label: Pricing
-    href: /pricing
-  - label: Agents
-    href: /agents
-  - label: Corporate Involvement
-    href: /corporate
-  - label: Careers
-    href: /careers
+more_links:
   - label: Armor
     href: /armor
-  - label: Changelog
-    href: /changelog
-  - label: Blog
-    href: /blog
   - label: Trust Center
     href: /trust/
-  - label: Contact
-    href: /contact
-  - label: Whitepaper
-    href: /dotenvx.pdf
-    external: true
-  - label: GitHub
-    href: https://github.com/dotenvx/dotenvx
-    external: true
-  - label: NPM
-    href: https://www.npmjs.com/package/@dotenvx/dotenvx
-    external: true
-  - label: Legal
-    href: /legal
   - label: Privacy
     href: /privacy
   - label: Terms

@@ -4,10 +4,7 @@
 {% include v3-requirement.md %}
 {% endif %}
 
-{% if toml_reference %}
-{% assign reference_parent = page.eyebrow | default: 'Dotenv.toml' %}
-{% assign reference_parent_href = page.eyebrow_href | default: '/docs/dotenv-toml/' %}
-{% elsif sdk_reference %}
+{% if sdk_reference %}
 {% assign reference_parent = page.eyebrow | default: 'SDKs' %}
 {% assign reference_parent_href = page.eyebrow_href | default: '/docs/sdk/' %}
 {% else %}
@@ -18,7 +15,7 @@
 
 {% assign reference_has_command = false %}
 {% if page.doc_type == 'cli' or page.doc_type == 'sdk' %}{% assign reference_has_command = true %}{% endif %}
-{% if reference_has_command and toml_reference != true %}
+{% if reference_has_command %}
 {% capture command %}{% include components/docs-cli-command.html eyebrow=reference_parent sdk=sdk_reference %}{% endcapture %}
 {% assign command = command | strip %}
 {% if sdk_reference and page.command_prompt != true %}
@@ -37,7 +34,7 @@
 {% endif %}
 
 {% if docs_body != blank %}
-{% if reference_has_command and toml_reference != true %}
+{% if reference_has_command %}
 ## {{ page.usage_title | default: 'Usage' }}
 {% endif %}
 

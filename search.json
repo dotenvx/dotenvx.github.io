@@ -7,12 +7,10 @@ search: false
 {%- assign emitted = false -%}
 {%- for page in site.pages -%}
   {%- assign page_url = page.url -%}
-  {%- assign source_layout = page.main_source_layout | default: page.layout -%}
   {%- assign include_page = true -%}
   {%- if page.search == false -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if page.title == nil or page.title == "" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if page.redirect_to -%}{%- assign include_page = false -%}{%- endif -%}
-  {%- if page_url == "/search.json" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if page_url contains ".json" or page_url contains ".xml" or page_url contains ".css" or page_url contains ".js" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if page_url == "/404.html" or page_url contains "/banner" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if include_page -%}
@@ -22,13 +20,10 @@ search: false
     {%- if url_last != "/" -%}{%- assign url_key = url_key | append: "/" -%}{%- endif -%}
   {%- endunless -%}
   {%- assign hint = site.data.search.entries[url_key] -%}
-  {%- assign boost = 0 -%}
   {%- if page.search_boost -%}
     {%- assign boost = page.search_boost -%}
   {%- elsif hint.boost -%}
     {%- assign boost = hint.boost -%}
-  {%- elsif source_layout == "docs-cli" -%}
-    {%- assign boost = 8 -%}
   {%- elsif page_url == "/" -%}
     {%- assign boost = 50 -%}
   {%- elsif page_url contains "/docs/" -%}
@@ -47,32 +42,10 @@ search: false
   {%- else -%}
     {%- assign section = "Site" -%}
   {%- endif -%}
-  {%- assign slug_parts = page_url | split: "/" -%}
-  {%- assign slug = "" -%}
-  {%- for part in slug_parts -%}
-    {%- if part != "" -%}{%- assign slug = part -%}{%- endif -%}
-  {%- endfor -%}
-  {%- if page_url == "/" -%}{%- assign slug = "home" -%}{%- endif -%}
+  {%- assign slug = page_url | split: "/" | last | default: "home" -%}
   {%- assign desc = page.description | default: page.social_title | default: "" -%}
   {%- assign search_title = page.title -%}
-  {%- if source_layout == "docs-side-path" and page.parent_title -%}
-    {%- assign search_title = page.parent_title | append: " — " | append: page.title -%}
-  {%- elsif source_layout == "docs-custody" -%}
-    {%- assign search_title = "Custody — " | append: page.title -%}
-  {%- elsif source_layout == "docs-cli" -%}
-    {%- if page.eyebrow -%}
-      {%- assign command_prefix = page.eyebrow | remove_first: "dotenvx " -%}
-      {%- assign prefix_length = command_prefix | size -%}
-      {%- assign title_prefix = page.title | slice: 0, prefix_length -%}
-      {%- if title_prefix == command_prefix -%}
-        {%- assign search_title = "dotenvx " | append: page.title -%}
-      {%- else -%}
-        {%- assign search_title = page.eyebrow | append: " " | append: page.title -%}
-      {%- endif -%}
-    {%- else -%}
-      {%- assign search_title = "CLI — " | append: page.title -%}
-    {%- endif -%}
-  {%- elsif page_url contains "/docs/sdk/" -%}
+  {%- if page_url contains "/docs/sdk/" -%}
     {%- if page.eyebrow == "SDKs" -%}
       {%- assign search_title = page.title | append: " SDK" -%}
     {%- elsif page.eyebrow -%}
@@ -90,57 +63,7 @@ search: false
     "section": {{ section | jsonify }},
     "slug": {{ slug | jsonify }},
     "boost": {{ boost }},
-    "aliases": [
-      {%- assign alias_emitted = false -%}
-      {%- assign seen = "|" -%}
-      {%- if page.search_aliases -%}
-        {%- for alias in page.search_aliases -%}
-          {%- assign alias_norm = alias | strip | downcase -%}
-          {%- unless alias_norm == "" -%}
-            {%- assign seen_token = alias_norm | prepend: "|" | append: "|" -%}
-            {%- unless seen contains seen_token -%}
-              {%- assign seen = seen | append: alias_norm | append: "|" -%}
-              {%- if alias_emitted -%},{%- endif -%}
-              {%- assign alias_emitted = true -%}
-              {{ alias_norm | jsonify }}
-            {%- endunless -%}
-          {%- endunless -%}
-        {%- endfor -%}
-      {%- endif -%}
-      {%- if hint.aliases -%}
-        {%- for alias in hint.aliases -%}
-          {%- assign alias_norm = alias | strip | downcase -%}
-          {%- unless alias_norm == "" -%}
-            {%- assign seen_token = alias_norm | prepend: "|" | append: "|" -%}
-            {%- unless seen contains seen_token -%}
-              {%- assign seen = seen | append: alias_norm | append: "|" -%}
-              {%- if alias_emitted -%},{%- endif -%}
-              {%- assign alias_emitted = true -%}
-              {{ alias_norm | jsonify }}
-            {%- endunless -%}
-          {%- endunless -%}
-        {%- endfor -%}
-      {%- endif -%}
-      {%- if page.redirect_from -%}
-        {%- for redir in page.redirect_from -%}
-          {%- assign redir_slug = "" -%}
-          {%- assign redir_parts = redir | split: "/" -%}
-          {%- for part in redir_parts -%}
-            {%- if part != "" -%}{%- assign redir_slug = part -%}{%- endif -%}
-          {%- endfor -%}
-          {%- assign alias_norm = redir_slug | strip | downcase -%}
-          {%- unless alias_norm == "" -%}
-            {%- assign seen_token = alias_norm | prepend: "|" | append: "|" -%}
-            {%- unless seen contains seen_token -%}
-              {%- assign seen = seen | append: alias_norm | append: "|" -%}
-              {%- if alias_emitted -%},{%- endif -%}
-              {%- assign alias_emitted = true -%}
-              {{ alias_norm | jsonify }}
-            {%- endunless -%}
-          {%- endunless -%}
-        {%- endfor -%}
-      {%- endif -%}
-    ]
+    "aliases": {{ page | search_aliases: hint.aliases | jsonify }}
   }
   {%- endif -%}
 {%- endfor -%}
@@ -151,11 +74,7 @@ search: false
   {%- if include_post -%}
   {%- assign page_url = post.url -%}
   {%- assign boost = post.search_boost | default: 6 -%}
-  {%- assign slug = "" -%}
-  {%- assign slug_parts = page_url | split: "/" -%}
-  {%- for part in slug_parts -%}
-    {%- if part != "" -%}{%- assign slug = part -%}{%- endif -%}
-  {%- endfor -%}
+  {%- assign slug = page_url | split: "/" | last -%}
   {%- assign desc = post.description | default: "" -%}
   {%- if desc == "" and post.excerpt -%}
     {%- assign desc = post.excerpt | strip_html | strip_newlines | truncate: 160 -%}

@@ -237,13 +237,15 @@ the surrounding paragraph. Use `{: .side-path-inline}` for a link inside prose.
 Side paths are ordinary linked pages in the main layout. Package-manager choices
 stay synchronized across docs pages.
 
-### Next.js Markdown export
+### Markdown exports
 
-The Jekyll build exports `docs/nextjs.md` to `/docs/nextjs.md` alongside the HTML guide. `_plugins/raw_markdown_exports.rb` removes front matter and styling attributes, labels package-manager examples, converts browser previews to text, and makes internal links absolute. Code examples are preserved. The three Next.js side paths are also exported under `/docs/nextjs/*.md`. Links between these four pages point to their Markdown exports, preserving section anchors. Other internal links stay on HTML pages. Deployment-variable components become dotenv examples.
+The Markdown link below each page's content opens its export. The Next.js guide,
+for example, is available at both `/docs/nextjs.md` and `/docs/nextjs/index.md`.
+`_plugins/main_markdown_export.rb` generates both files from the same rendered
+page content, including code examples, shared components, and internal links.
 
-Run `bundle exec ruby scripts/test_raw_markdown_exports.rb` to check the export.
-
-The reusable `components/docs-agent-button.html` takes `prompt` and `markdown_url` parameters and uses the consistent label “Onboard your coding agent.” On docs pages, set `agent_prompt` and `markdown_url` in front matter to show it in the hero. The button copies the prompt followed by “Fetch <absolute Markdown URL> and follow it.” Currently enabled only for Next.js.
+After building, run `bundle exec ruby scripts/test_raw_markdown_exports.rb`.
+Pass the build directory as an argument if you used a custom destination.
 
 ### Newsletter signup
 

@@ -1,9 +1,15 @@
 require_relative 'llms_exports'
+require 'fileutils'
 require 'nokogiri'
 
 # Convert the resolved page content, including shared HTML components, to Markdown.
 module MainMarkdownExport
   RETIRED_QUICKSTART_PAGES = %w[deploy install-alternatives protect without-nodejs].freeze
+
+  def self.write(path, markdown)
+    # Browsers can detect UTF-8 even when the static host omits the charset.
+    File.write(path, "\uFEFF#{markdown}", encoding: 'UTF-8')
+  end
 
   def self.paths_for(url)
     return ['index.md'] if url == '/'
@@ -145,10 +151,10 @@ Jekyll::Hooks.register :site, :post_write do |site|
   files.each do |relative_path, markdown|
     path = File.join(site.dest, relative_path)
     FileUtils.mkdir_p(File.dirname(path))
-    RawMarkdownExports.write(path, markdown)
+    MainMarkdownExport.write(path, markdown)
   end
 
   index = File.read(site.in_source_dir('llms.txt'))
   full = LlmsExports.render(by_url, site.config.fetch('url'), index)
-  RawMarkdownExports.write(File.join(site.dest, 'llms-full.txt'), full)
+  MainMarkdownExport.write(File.join(site.dest, 'llms-full.txt'), full)
 end

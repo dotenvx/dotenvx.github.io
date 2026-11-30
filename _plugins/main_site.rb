@@ -1,4 +1,3 @@
-require_relative 'raw_markdown_exports'
 require_relative 'design_codeblock'
 require 'kramdown-parser-gfm'
 require 'nokogiri'
@@ -57,8 +56,7 @@ class MainSite < Jekyll::Generator
   def generate(site)
     links = canonical_links(site)
     home = site.pages.find { |page| page.url == '/' }
-    source = File.read(site.in_source_dir('index.md'))
-    markdown = RawMarkdownExports.homepage_markdown(source, site)
+    markdown = render_source(site, home, home.content)
     publish(site, home, "# Dotenvx\n\n#{markdown}", links)
 
     %w[pricing about armor opensource corporate legal privacy terms changelog blog newsletter pricing-old docs/install docs/quickstart docs/advanced docs/cli docs/sdk docs/guides docs careers careers/agent-engineer careers/corporate-sponsorships members/watt members/supermemory search sitemap 404.html].each do |slug|

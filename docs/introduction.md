@@ -41,20 +41,7 @@ redirect_from:
 
 ## CLI
 
-{% assign primary_cli_commands = "run,get,set,del,encrypt,decrypt,keypair,install,armor,1password,bitwarden,native" | split: "," %}
-<ul class="advanced-cli-commands">
-{% for label in primary_cli_commands %}
-{% assign command = site.data.advanced_cli | where: "label", label | first %}
-{% if command %}
-<li><a href="{{ command.href | relative_url }}">{{ command.label | escape }}</a></li>
-{% endif %}
-{% endfor %}
-{% for command in site.data.advanced_cli %}
-{% assign prefix = command.label | slice: 0, 2 %}
-{% if command.label contains " " or prefix == "--" or primary_cli_commands contains command.label %}{% continue %}{% endif %}
-<li><a href="{{ command.href | relative_url }}">{{ command.label | escape }}</a></li>
-{% endfor %}
-</ul>
+{% include components/docs-cli-root-groups.md heading='###' %}
 
 </div>
 

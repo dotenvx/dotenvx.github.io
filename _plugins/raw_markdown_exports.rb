@@ -19,7 +19,6 @@ module RawMarkdownExports
     'docs/side-paths/docker-build-secrets.md' => '/docs/docker/build-secrets.md',
     'docs/install.md' => '/docs/install.md',
     'docs/quickstart.md' => '/docs/quickstart.md',
-    'docs/side-paths/quickstart-env-files.md' => '/docs/quickstart/env-files.md',
     'docs/github-actions.md' => '/docs/github-actions.md',
     'docs/hono.md' => '/docs/hono.md',
     'docs/side-paths/hono-bun.md' => '/docs/hono/bun.md',

@@ -226,7 +226,7 @@ guide_sections:
   - title: Encryption
     links:
       - label: Multiple Environments
-        href: /docs/quickstart/env-files/
+        href: /docs/quickstart/#production
         icon: dotenvx
 ---
 

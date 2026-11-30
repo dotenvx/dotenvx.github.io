@@ -173,15 +173,6 @@ App listening on port 80
 
 {{ home_usage_section | strip }}
 
-{% assign john = site.data.practitioners.john-zila %}
-{% capture john_quote %}"{{ john.quote }}"{% endcapture %}
-{% include components/design-quote.html
-  text=john_quote
-  author=john.name
-  author_url="https://www.linkedin.com/in/jzila/"
-  organization="Previous Head of DevSecOps at Zoom"
-%}
-
 </div>
 
 <div markdown="block" id="what-if-your-repo-is-breached">
@@ -203,6 +194,15 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 {: #design-principles}
 
 {{ home_design_content | strip }}
+
+{% assign john = site.data.practitioners.john-zila %}
+{% capture john_quote %}"{{ john.quote }}"{% endcapture %}
+{% include components/design-quote.html
+  text=john_quote
+  author=john.name
+  author_url="https://www.linkedin.com/in/jzila/"
+  organization="Previous Head of DevSecOps at Zoom"
+%}
 
 </div>
 

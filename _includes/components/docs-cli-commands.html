@@ -14,6 +14,8 @@
     {% if site.data.hidden_cli_commands contains command_root %}{% assign is_hidden_command = true %}{% endif %}
     {% if include.group == "hidden" and is_hidden_command == false %}{% continue %}{% endif %}
     {% if include.group == "standard" and is_hidden_command %}{% continue %}{% endif %}
-    <li><a class="design-link" href="{{ command.href }}">{{ command.label | escape }}</a></li>
+    {% assign command_href = command.href %}
+    {% if include.section_links %}{% assign command_href = command.section_href | default: command.href %}{% endif %}
+    <li><a class="design-link" href="{{ command_href }}">{{ command.label | escape }}</a></li>
   {% endfor %}
 </ul>

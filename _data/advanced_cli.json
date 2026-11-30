@@ -5,35 +5,43 @@
   },
   {
     "label": "run --file",
-    "href": "/docs/cli/run-f/"
+    "href": "/docs/cli/run-f/",
+    "section_href": "/docs/cli/run/#--file--f"
   },
   {
     "label": "run --keys-file",
-    "href": "/docs/cli/run-fk/"
+    "href": "/docs/cli/run-fk/",
+    "section_href": "/docs/cli/run/#--keys-file--fk"
   },
   {
     "label": "run --env",
-    "href": "/docs/cli/run-env/"
+    "href": "/docs/cli/run-env/",
+    "section_href": "/docs/cli/run/#--env--e"
   },
   {
     "label": "run --overload",
-    "href": "/docs/cli/run-overload/"
+    "href": "/docs/cli/run-overload/",
+    "section_href": "/docs/cli/run/#--overload--o"
   },
   {
     "label": "run --strict",
-    "href": "/docs/cli/run-strict/"
+    "href": "/docs/cli/run-strict/",
+    "section_href": "/docs/cli/run/#--strict"
   },
   {
     "label": "run --ignore",
-    "href": "/docs/cli/run-ignore/"
+    "href": "/docs/cli/run-ignore/",
+    "section_href": "/docs/cli/run/#--ignore"
   },
   {
     "label": "run --convention",
-    "href": "/docs/cli/run-convention/"
+    "href": "/docs/cli/run-convention/",
+    "section_href": "/docs/cli/run/#--convention"
   },
   {
     "label": "run --token",
-    "href": "/docs/cli/run-token/"
+    "href": "/docs/cli/run-token/",
+    "section_href": "/docs/cli/run/#--token-armor"
   },
   {
     "label": "get",
@@ -41,47 +49,58 @@
   },
   {
     "label": "get --file",
-    "href": "/docs/cli/get-key-f/"
+    "href": "/docs/cli/get-key-f/",
+    "section_href": "/docs/cli/get/#--file--f"
   },
   {
     "label": "get --keys-file",
-    "href": "/docs/cli/get-key-fk/"
+    "href": "/docs/cli/get-key-fk/",
+    "section_href": "/docs/cli/get/#--keys-file--fk"
   },
   {
     "label": "get --env",
-    "href": "/docs/cli/get-key-env/"
+    "href": "/docs/cli/get-key-env/",
+    "section_href": "/docs/cli/get/#--env--e"
   },
   {
     "label": "get --overload",
-    "href": "/docs/cli/get-key-overload/"
+    "href": "/docs/cli/get-key-overload/",
+    "section_href": "/docs/cli/get/#--overload--o"
   },
   {
     "label": "get --strict",
-    "href": "/docs/cli/get-key-strict/"
+    "href": "/docs/cli/get-key-strict/",
+    "section_href": "/docs/cli/get/#--strict"
   },
   {
     "label": "get --ignore",
-    "href": "/docs/cli/get-key-ignore/"
+    "href": "/docs/cli/get-key-ignore/",
+    "section_href": "/docs/cli/get/#--ignore"
   },
   {
     "label": "get --convention",
-    "href": "/docs/cli/get-convention/"
+    "href": "/docs/cli/get-convention/",
+    "section_href": "/docs/cli/get/#--convention"
   },
   {
     "label": "get --token",
-    "href": "/docs/cli/get-token/"
+    "href": "/docs/cli/get-token/",
+    "section_href": "/docs/cli/get/#--token-armor"
   },
   {
     "label": "get --all",
-    "href": "/docs/cli/get-all/"
+    "href": "/docs/cli/get-all/",
+    "section_href": "/docs/cli/get/#--all--a"
   },
   {
     "label": "get --pretty-print",
-    "href": "/docs/cli/get-pretty-print/"
+    "href": "/docs/cli/get-pretty-print/",
+    "section_href": "/docs/cli/get/#--pretty-print--pp"
   },
   {
     "label": "get --format",
-    "href": "/docs/cli/get-format/"
+    "href": "/docs/cli/get-format/",
+    "section_href": "/docs/cli/get/#--format"
   },
   {
     "label": "set",
@@ -89,27 +108,33 @@
   },
   {
     "label": "set --file",
-    "href": "/docs/cli/set-key-value-f/"
+    "href": "/docs/cli/set-key-value-f/",
+    "section_href": "/docs/cli/set/#--file--f"
   },
   {
     "label": "set --keys-file",
-    "href": "/docs/cli/set-key-value-fk/"
+    "href": "/docs/cli/set-key-value-fk/",
+    "section_href": "/docs/cli/set/#--keys-file--fk"
   },
   {
     "label": "set --token",
-    "href": "/docs/cli/set-token/"
+    "href": "/docs/cli/set-token/",
+    "section_href": "/docs/cli/set/#--token-armor"
   },
   {
     "label": "set --encrypt",
-    "href": "/docs/cli/set-key-value-encrypt/"
+    "href": "/docs/cli/set-key-value-encrypt/",
+    "section_href": "/docs/cli/set/#--encrypt"
   },
   {
     "label": "set --plain",
-    "href": "/docs/cli/set-key-value-plain/"
+    "href": "/docs/cli/set-key-value-plain/",
+    "section_href": "/docs/cli/set/#--plain"
   },
   {
     "label": "set --no-create",
-    "href": "/docs/cli/set-key-value-no-create/"
+    "href": "/docs/cli/set-key-value-no-create/",
+    "section_href": "/docs/cli/set/#--no-create"
   },
   {
     "label": "del",
@@ -117,7 +142,8 @@
   },
   {
     "label": "del --file",
-    "href": "/docs/cli/del-key-f/"
+    "href": "/docs/cli/del-key-f/",
+    "section_href": "/docs/cli/del/#--file--f"
   },
   {
     "label": "encrypt",
@@ -125,27 +151,33 @@
   },
   {
     "label": "encrypt --file",
-    "href": "/docs/cli/encrypt-f/"
+    "href": "/docs/cli/encrypt-f/",
+    "section_href": "/docs/cli/encrypt/#--file--f"
   },
   {
     "label": "encrypt --keys-file",
-    "href": "/docs/cli/encrypt-fk/"
+    "href": "/docs/cli/encrypt-fk/",
+    "section_href": "/docs/cli/encrypt/#--keys-file--fk"
   },
   {
     "label": "encrypt --token",
-    "href": "/docs/cli/encrypt-token/"
+    "href": "/docs/cli/encrypt-token/",
+    "section_href": "/docs/cli/encrypt/#--token-armor"
   },
   {
     "label": "encrypt --with",
-    "href": "/docs/cli/encrypt-with/"
+    "href": "/docs/cli/encrypt-with/",
+    "section_href": "/docs/cli/encrypt/#--with"
   },
   {
     "label": "encrypt --stdout",
-    "href": "/docs/cli/encrypt-stdout/"
+    "href": "/docs/cli/encrypt-stdout/",
+    "section_href": "/docs/cli/encrypt/#--stdout"
   },
   {
     "label": "encrypt --no-create",
-    "href": "/docs/cli/encrypt-no-create/"
+    "href": "/docs/cli/encrypt-no-create/",
+    "section_href": "/docs/cli/encrypt/#--no-create"
   },
   {
     "label": "decrypt",
@@ -153,19 +185,23 @@
   },
   {
     "label": "decrypt --file",
-    "href": "/docs/cli/decrypt-f/"
+    "href": "/docs/cli/decrypt-f/",
+    "section_href": "/docs/cli/decrypt/#--file--f"
   },
   {
     "label": "decrypt --keys-file",
-    "href": "/docs/cli/decrypt-fk/"
+    "href": "/docs/cli/decrypt-fk/",
+    "section_href": "/docs/cli/decrypt/#--keys-file--fk"
   },
   {
     "label": "decrypt --token",
-    "href": "/docs/cli/decrypt-token/"
+    "href": "/docs/cli/decrypt-token/",
+    "section_href": "/docs/cli/decrypt/#--token-armor"
   },
   {
     "label": "decrypt --stdout",
-    "href": "/docs/cli/decrypt-stdout/"
+    "href": "/docs/cli/decrypt-stdout/",
+    "section_href": "/docs/cli/decrypt/#--stdout"
   },
   {
     "label": "keypair",
@@ -173,23 +209,28 @@
   },
   {
     "label": "keypair --file",
-    "href": "/docs/cli/keypair-f/"
+    "href": "/docs/cli/keypair-f/",
+    "section_href": "/docs/cli/keypair/#--file--f"
   },
   {
     "label": "keypair --keys-file",
-    "href": "/docs/cli/keypair-fk/"
+    "href": "/docs/cli/keypair-fk/",
+    "section_href": "/docs/cli/keypair/#--keys-file--fk"
   },
   {
     "label": "keypair --token",
-    "href": "/docs/cli/keypair-token/"
+    "href": "/docs/cli/keypair-token/",
+    "section_href": "/docs/cli/keypair/#token-armor"
   },
   {
     "label": "keypair --pretty-print",
-    "href": "/docs/cli/keypair-pretty-print/"
+    "href": "/docs/cli/keypair-pretty-print/",
+    "section_href": "/docs/cli/keypair/#--pretty-print--pp"
   },
   {
     "label": "keypair --format",
-    "href": "/docs/cli/keypair-format/"
+    "href": "/docs/cli/keypair-format/",
+    "section_href": "/docs/cli/keypair/#--format"
   },
   {
     "label": "install",
@@ -197,39 +238,48 @@
   },
   {
     "label": "install --add",
-    "href": "/docs/cli/install-add/"
+    "href": "/docs/cli/install-add/",
+    "section_href": "/docs/cli/install/#add"
   },
   {
     "label": "install --remove",
-    "href": "/docs/cli/install-remove/"
+    "href": "/docs/cli/install-remove/",
+    "section_href": "/docs/cli/install/#remove"
   },
   {
     "label": "install --build",
-    "href": "/docs/cli/install-build/"
+    "href": "/docs/cli/install-build/",
+    "section_href": "/docs/cli/install/#build"
   },
   {
     "label": "install --version",
-    "href": "/docs/cli/install-version/"
+    "href": "/docs/cli/install-version/",
+    "section_href": "/docs/cli/install/#version"
   },
   {
     "label": "install --directory",
-    "href": "/docs/cli/install-directory/"
+    "href": "/docs/cli/install-directory/",
+    "section_href": "/docs/cli/install/#directory"
   },
   {
     "label": "install --os",
-    "href": "/docs/cli/install-os/"
+    "href": "/docs/cli/install-os/",
+    "section_href": "/docs/cli/install/#os"
   },
   {
     "label": "install --arch",
-    "href": "/docs/cli/install-arch/"
+    "href": "/docs/cli/install-arch/",
+    "section_href": "/docs/cli/install/#arch"
   },
   {
     "label": "install --id",
-    "href": "/docs/cli/install-id/"
+    "href": "/docs/cli/install-id/",
+    "section_href": "/docs/cli/install/#id"
   },
   {
     "label": "install --hostname",
-    "href": "/docs/cli/install-hostname/"
+    "href": "/docs/cli/install-hostname/",
+    "section_href": "/docs/cli/install/#hostname"
   },
   {
     "label": "update",
@@ -237,7 +287,8 @@
   },
   {
     "label": "update --hostname",
-    "href": "/docs/cli/update-hostname/"
+    "href": "/docs/cli/update-hostname/",
+    "section_href": "/docs/cli/update/#hostname"
   },
   {
     "label": "uninstall",
@@ -249,7 +300,8 @@
   },
   {
     "label": "login --hostname",
-    "href": "/docs/cli/login-hostname/"
+    "href": "/docs/cli/login-hostname/",
+    "section_href": "/docs/cli/login/#hostname"
   },
   {
     "label": "logout",
@@ -257,7 +309,8 @@
   },
   {
     "label": "logout --hostname",
-    "href": "/docs/cli/logout-hostname/"
+    "href": "/docs/cli/logout-hostname/",
+    "section_href": "/docs/cli/logout/#hostname"
   },
   {
     "label": "token",
@@ -265,7 +318,8 @@
   },
   {
     "label": "token --unmask",
-    "href": "/docs/cli/token-unmask/"
+    "href": "/docs/cli/token-unmask/",
+    "section_href": "/docs/cli/token/#unmask"
   },
   {
     "label": "info",
@@ -273,7 +327,8 @@
   },
   {
     "label": "info --pretty-print",
-    "href": "/docs/cli/info-pretty-print/"
+    "href": "/docs/cli/info-pretty-print/",
+    "section_href": "/docs/cli/info/#pretty-print--pp"
   },
   {
     "label": "protect",
@@ -281,7 +336,8 @@
   },
   {
     "label": "protect --docker",
-    "href": "/docs/cli/protect-docker-directory/"
+    "href": "/docs/cli/protect-docker-directory/",
+    "section_href": "/docs/cli/protect/#check-a-specific-directory"
   },
   {
     "label": "ls",
@@ -289,15 +345,18 @@
   },
   {
     "label": "ls --file",
-    "href": "/docs/cli/ls-f/"
+    "href": "/docs/cli/ls-f/",
+    "section_href": "/docs/cli/ls/#file--f"
   },
   {
     "label": "ls --exclude-file",
-    "href": "/docs/cli/ls-ef/"
+    "href": "/docs/cli/ls-ef/",
+    "section_href": "/docs/cli/ls/#exclude-a-filename--ef"
   },
   {
     "label": "ls --json",
-    "href": "/docs/cli/ls-json/"
+    "href": "/docs/cli/ls-json/",
+    "section_href": "/docs/cli/ls/#json-output"
   },
   {
     "label": "genexample",
@@ -305,7 +364,8 @@
   },
   {
     "label": "genexample --file",
-    "href": "/docs/cli/genexample-f/"
+    "href": "/docs/cli/genexample-f/",
+    "section_href": "/docs/cli/genexample/#file--f"
   },
   {
     "label": "gitignore",
@@ -313,7 +373,8 @@
   },
   {
     "label": "gitignore --pattern",
-    "href": "/docs/cli/gitignore-pattern/"
+    "href": "/docs/cli/gitignore-pattern/",
+    "section_href": "/docs/cli/gitignore/#pattern"
   },
   {
     "label": "precommit",
@@ -321,11 +382,13 @@
   },
   {
     "label": "precommit --install",
-    "href": "/docs/cli/precommit-install/"
+    "href": "/docs/cli/precommit-install/",
+    "section_href": "/docs/cli/precommit/#install--i"
   },
   {
     "label": "precommit --uninstall",
-    "href": "/docs/cli/precommit-uninstall/"
+    "href": "/docs/cli/precommit-uninstall/",
+    "section_href": "/docs/cli/precommit/#uninstall"
   },
   {
     "label": "prebuild",
@@ -341,11 +404,13 @@
   },
   {
     "label": "native up --file",
-    "href": "/docs/cli/native/up-f/"
+    "href": "/docs/cli/native/up-f/",
+    "section_href": "/docs/cli/native/up/#file--f"
   },
   {
     "label": "native up --keys-file",
-    "href": "/docs/cli/native/up-fk/"
+    "href": "/docs/cli/native/up-fk/",
+    "section_href": "/docs/cli/native/up/#select-the-local-key-file--fk"
   },
   {
     "label": "native down",
@@ -353,11 +418,13 @@
   },
   {
     "label": "native down --file",
-    "href": "/docs/cli/native-down-f/"
+    "href": "/docs/cli/native-down-f/",
+    "section_href": "/docs/cli/native/down/#file--f"
   },
   {
     "label": "native down --keys-file",
-    "href": "/docs/cli/native-down-fk/"
+    "href": "/docs/cli/native-down-fk/",
+    "section_href": "/docs/cli/native/down/#select-the-local-key-file--fk"
   },
   {
     "label": "native push",
@@ -365,11 +432,13 @@
   },
   {
     "label": "native push --file",
-    "href": "/docs/cli/native-push-f/"
+    "href": "/docs/cli/native-push-f/",
+    "section_href": "/docs/cli/native/push/#file--f"
   },
   {
     "label": "native push --keys-file",
-    "href": "/docs/cli/native-push-fk/"
+    "href": "/docs/cli/native-push-fk/",
+    "section_href": "/docs/cli/native/push/#select-the-local-key-file--fk"
   },
   {
     "label": "native pull",
@@ -377,11 +446,13 @@
   },
   {
     "label": "native pull --file",
-    "href": "/docs/cli/native-pull-f/"
+    "href": "/docs/cli/native-pull-f/",
+    "section_href": "/docs/cli/native/pull/#file--f"
   },
   {
     "label": "native pull --keys-file",
-    "href": "/docs/cli/native-pull-fk/"
+    "href": "/docs/cli/native-pull-fk/",
+    "section_href": "/docs/cli/native/pull/#select-the-local-key-file--fk"
   },
   {
     "label": "native list",
@@ -389,7 +460,8 @@
   },
   {
     "label": "native list --pretty-print",
-    "href": "/docs/cli/native/list-pretty-print/"
+    "href": "/docs/cli/native/list-pretty-print/",
+    "section_href": "/docs/cli/native/list/#pretty-print"
   },
   {
     "label": "native show",
@@ -397,7 +469,8 @@
   },
   {
     "label": "native show --pretty-print",
-    "href": "/docs/cli/native/show-pretty-print/"
+    "href": "/docs/cli/native/show-pretty-print/",
+    "section_href": "/docs/cli/native/show/#pretty-print"
   },
   {
     "label": "1password",
@@ -409,11 +482,13 @@
   },
   {
     "label": "1password up --file",
-    "href": "/docs/cli/1password-up-f/"
+    "href": "/docs/cli/1password-up-f/",
+    "section_href": "/docs/cli/1password-up/#file--f"
   },
   {
     "label": "1password up --keys-file",
-    "href": "/docs/cli/1password-up-fk/"
+    "href": "/docs/cli/1password-up-fk/",
+    "section_href": "/docs/cli/1password-up/#select-the-local-key-file--fk"
   },
   {
     "label": "1password down",
@@ -421,11 +496,13 @@
   },
   {
     "label": "1password down --file",
-    "href": "/docs/cli/1password-down-f/"
+    "href": "/docs/cli/1password-down-f/",
+    "section_href": "/docs/cli/1password-down/#file--f"
   },
   {
     "label": "1password down --keys-file",
-    "href": "/docs/cli/1password-down-fk/"
+    "href": "/docs/cli/1password-down-fk/",
+    "section_href": "/docs/cli/1password-down/#select-the-local-key-file--fk"
   },
   {
     "label": "1password push",
@@ -433,11 +510,13 @@
   },
   {
     "label": "1password push --file",
-    "href": "/docs/cli/1password-push-f/"
+    "href": "/docs/cli/1password-push-f/",
+    "section_href": "/docs/cli/1password-push/#file--f"
   },
   {
     "label": "1password push --keys-file",
-    "href": "/docs/cli/1password-push-fk/"
+    "href": "/docs/cli/1password-push-fk/",
+    "section_href": "/docs/cli/1password-push/#select-the-local-key-file--fk"
   },
   {
     "label": "1password pull",
@@ -445,11 +524,13 @@
   },
   {
     "label": "1password pull --file",
-    "href": "/docs/cli/1password-pull-f/"
+    "href": "/docs/cli/1password-pull-f/",
+    "section_href": "/docs/cli/1password-pull/#file--f"
   },
   {
     "label": "1password pull --keys-file",
-    "href": "/docs/cli/1password-pull-fk/"
+    "href": "/docs/cli/1password-pull-fk/",
+    "section_href": "/docs/cli/1password-pull/#select-the-local-key-file--fk"
   },
   {
     "label": "1password list",
@@ -457,7 +538,8 @@
   },
   {
     "label": "1password list --pretty-print",
-    "href": "/docs/cli/1password/list-pretty-print/"
+    "href": "/docs/cli/1password/list-pretty-print/",
+    "section_href": "/docs/cli/1password/list/#pretty-print"
   },
   {
     "label": "1password show",
@@ -465,7 +547,8 @@
   },
   {
     "label": "1password show --pretty-print",
-    "href": "/docs/cli/1password/show-pretty-print/"
+    "href": "/docs/cli/1password/show-pretty-print/",
+    "section_href": "/docs/cli/1password/show/#pretty-print"
   },
   {
     "label": "bitwarden",
@@ -477,11 +560,13 @@
   },
   {
     "label": "bitwarden up --file",
-    "href": "/docs/cli/bitwarden-up-f/"
+    "href": "/docs/cli/bitwarden-up-f/",
+    "section_href": "/docs/cli/bitwarden-up/#file--f"
   },
   {
     "label": "bitwarden up --keys-file",
-    "href": "/docs/cli/bitwarden-up-fk/"
+    "href": "/docs/cli/bitwarden-up-fk/",
+    "section_href": "/docs/cli/bitwarden-up/#select-the-local-key-file--fk"
   },
   {
     "label": "bitwarden down",
@@ -489,11 +574,13 @@
   },
   {
     "label": "bitwarden down --file",
-    "href": "/docs/cli/bitwarden-down-f/"
+    "href": "/docs/cli/bitwarden-down-f/",
+    "section_href": "/docs/cli/bitwarden-down/#file--f"
   },
   {
     "label": "bitwarden down --keys-file",
-    "href": "/docs/cli/bitwarden-down-fk/"
+    "href": "/docs/cli/bitwarden-down-fk/",
+    "section_href": "/docs/cli/bitwarden-down/#select-the-local-key-file--fk"
   },
   {
     "label": "bitwarden push",
@@ -501,11 +588,13 @@
   },
   {
     "label": "bitwarden push --file",
-    "href": "/docs/cli/bitwarden-push-f/"
+    "href": "/docs/cli/bitwarden-push-f/",
+    "section_href": "/docs/cli/bitwarden-push/#file--f"
   },
   {
     "label": "bitwarden push --keys-file",
-    "href": "/docs/cli/bitwarden-push-fk/"
+    "href": "/docs/cli/bitwarden-push-fk/",
+    "section_href": "/docs/cli/bitwarden-push/#select-the-local-key-file--fk"
   },
   {
     "label": "bitwarden pull",
@@ -513,11 +602,13 @@
   },
   {
     "label": "bitwarden pull --file",
-    "href": "/docs/cli/bitwarden-pull-f/"
+    "href": "/docs/cli/bitwarden-pull-f/",
+    "section_href": "/docs/cli/bitwarden-pull/#file--f"
   },
   {
     "label": "bitwarden pull --keys-file",
-    "href": "/docs/cli/bitwarden-pull-fk/"
+    "href": "/docs/cli/bitwarden-pull-fk/",
+    "section_href": "/docs/cli/bitwarden-pull/#select-the-local-key-file--fk"
   },
   {
     "label": "bitwarden list",
@@ -525,7 +616,8 @@
   },
   {
     "label": "bitwarden list --pretty-print",
-    "href": "/docs/cli/bitwarden/list-pretty-print/"
+    "href": "/docs/cli/bitwarden/list-pretty-print/",
+    "section_href": "/docs/cli/bitwarden/list/#pretty-print"
   },
   {
     "label": "bitwarden show",
@@ -533,7 +625,8 @@
   },
   {
     "label": "bitwarden show --pretty-print",
-    "href": "/docs/cli/bitwarden/show-pretty-print/"
+    "href": "/docs/cli/bitwarden/show-pretty-print/",
+    "section_href": "/docs/cli/bitwarden/show/#pretty-print"
   },
   {
     "label": "armor",
@@ -545,15 +638,18 @@
   },
   {
     "label": "armor up --file",
-    "href": "/docs/cli/armor/up-f/"
+    "href": "/docs/cli/armor/up-f/",
+    "section_href": "/docs/cli/armor/up/#file--f"
   },
   {
     "label": "armor up --token",
-    "href": "/docs/cli/armor/up-token/"
+    "href": "/docs/cli/armor/up-token/",
+    "section_href": "/docs/cli/armor/up/#token"
   },
   {
     "label": "armor up --team",
-    "href": "/docs/cli/armor/up-team/"
+    "href": "/docs/cli/armor/up-team/",
+    "section_href": "/docs/cli/armor/up/#team"
   },
   {
     "label": "armor down",
@@ -561,15 +657,18 @@
   },
   {
     "label": "armor down --file",
-    "href": "/docs/cli/armor-down-f/"
+    "href": "/docs/cli/armor-down-f/",
+    "section_href": "/docs/cli/armor/down/#file--f"
   },
   {
     "label": "armor down --token",
-    "href": "/docs/cli/armor-down-token/"
+    "href": "/docs/cli/armor-down-token/",
+    "section_href": "/docs/cli/armor/down/#token"
   },
   {
     "label": "armor down --team",
-    "href": "/docs/cli/armor-down-team/"
+    "href": "/docs/cli/armor-down-team/",
+    "section_href": "/docs/cli/armor/down/#team"
   },
   {
     "label": "armor push",
@@ -577,15 +676,18 @@
   },
   {
     "label": "armor push --file",
-    "href": "/docs/cli/armor-push-f/"
+    "href": "/docs/cli/armor-push-f/",
+    "section_href": "/docs/cli/armor/push/#file--f"
   },
   {
     "label": "armor push --token",
-    "href": "/docs/cli/armor-push-token/"
+    "href": "/docs/cli/armor-push-token/",
+    "section_href": "/docs/cli/armor/push/#token"
   },
   {
     "label": "armor push --team",
-    "href": "/docs/cli/armor-push-team/"
+    "href": "/docs/cli/armor-push-team/",
+    "section_href": "/docs/cli/armor/push/#team"
   },
   {
     "label": "armor pull",
@@ -593,15 +695,18 @@
   },
   {
     "label": "armor pull --file",
-    "href": "/docs/cli/armor/pull-f/"
+    "href": "/docs/cli/armor/pull-f/",
+    "section_href": "/docs/cli/armor/pull/#file--f"
   },
   {
     "label": "armor pull --token",
-    "href": "/docs/cli/armor/pull-token/"
+    "href": "/docs/cli/armor/pull-token/",
+    "section_href": "/docs/cli/armor/pull/#token"
   },
   {
     "label": "armor pull --team",
-    "href": "/docs/cli/armor/pull-team/"
+    "href": "/docs/cli/armor/pull-team/",
+    "section_href": "/docs/cli/armor/pull/#team"
   },
   {
     "label": "armor list",
@@ -609,11 +714,13 @@
   },
   {
     "label": "armor list --pretty-print",
-    "href": "/docs/cli/armor/list-pretty-print/"
+    "href": "/docs/cli/armor/list-pretty-print/",
+    "section_href": "/docs/cli/armor/list/#pretty-print"
   },
   {
     "label": "armor list --token",
-    "href": "/docs/cli/armor/list-token/"
+    "href": "/docs/cli/armor/list-token/",
+    "section_href": "/docs/cli/armor/list/#token"
   },
   {
     "label": "armor show",
@@ -621,15 +728,18 @@
   },
   {
     "label": "armor show --pretty-print",
-    "href": "/docs/cli/armor/show-pretty-print/"
+    "href": "/docs/cli/armor/show-pretty-print/",
+    "section_href": "/docs/cli/armor/show/#pretty-print"
   },
   {
     "label": "armor show --token",
-    "href": "/docs/cli/armor/show-token/"
+    "href": "/docs/cli/armor/show-token/",
+    "section_href": "/docs/cli/armor/show/#token"
   },
   {
     "label": "armor show --team",
-    "href": "/docs/cli/armor/show-team/"
+    "href": "/docs/cli/armor/show-team/",
+    "section_href": "/docs/cli/armor/show/#team"
   },
   {
     "label": "armor open",
@@ -637,7 +747,8 @@
   },
   {
     "label": "armor open --file",
-    "href": "/docs/cli/armor/open-f/"
+    "href": "/docs/cli/armor/open-f/",
+    "section_href": "/docs/cli/armor/open/#file--f"
   },
   {
     "label": "armor invite",
@@ -645,15 +756,18 @@
   },
   {
     "label": "armor invite --team",
-    "href": "/docs/cli/armor/invite-team/"
+    "href": "/docs/cli/armor/invite-team/",
+    "section_href": "/docs/cli/armor/invite/#team"
   },
   {
     "label": "armor invite --email",
-    "href": "/docs/cli/armor/invite-email/"
+    "href": "/docs/cli/armor/invite-email/",
+    "section_href": "/docs/cli/armor/invite/#email"
   },
   {
     "label": "armor invite --token",
-    "href": "/docs/cli/armor/invite-token/"
+    "href": "/docs/cli/armor/invite-token/",
+    "section_href": "/docs/cli/armor/invite/#token"
   },
   {
     "label": "armor login",
@@ -661,7 +775,8 @@
   },
   {
     "label": "armor login --hostname",
-    "href": "/docs/cli/armor-login-hostname/"
+    "href": "/docs/cli/armor-login-hostname/",
+    "section_href": "/docs/cli/armor/login/#hostname"
   },
   {
     "label": "armor logout",
@@ -669,7 +784,8 @@
   },
   {
     "label": "armor logout --hostname",
-    "href": "/docs/cli/armor-logout-hostname/"
+    "href": "/docs/cli/armor-logout-hostname/",
+    "section_href": "/docs/cli/armor/logout/#hostname"
   },
   {
     "label": "armor status",
@@ -689,7 +805,8 @@
   },
   {
     "label": "armor settings token --unmask",
-    "href": "/docs/cli/armor/settings-token-unmask/"
+    "href": "/docs/cli/armor/settings-token-unmask/",
+    "section_href": "/docs/cli/armor/settings-token/#unmask"
   },
   {
     "label": "armor settings device",
@@ -697,7 +814,8 @@
   },
   {
     "label": "armor settings device --unmask",
-    "href": "/docs/cli/armor/settings-device-unmask/"
+    "href": "/docs/cli/armor/settings-device-unmask/",
+    "section_href": "/docs/cli/armor/settings-device/#unmask"
   },
   {
     "label": "armor settings hostname",
@@ -717,163 +835,203 @@
   },
   {
     "label": "del KEY",
-    "href": "/docs/cli/del-key/"
+    "href": "/docs/cli/del-key/",
+    "section_href": "/docs/cli/del/#delete-one-assignment"
   },
   {
     "label": "encrypt KEY_PLAIN",
-    "href": "/docs/cli/encrypt-plain-suffix/"
+    "href": "/docs/cli/encrypt-plain-suffix/",
+    "section_href": "/docs/cli/encrypt/#the-_plain-suffix"
   },
   {
     "label": "genexample directory",
-    "href": "/docs/cli/genexample-directory/"
+    "href": "/docs/cli/genexample-directory/",
+    "section_href": "/docs/cli/genexample/#choose-a-directory"
   },
   {
     "label": "get --all --pretty-print",
-    "href": "/docs/cli/get-all-pretty-print/"
+    "href": "/docs/cli/get-all-pretty-print/",
+    "section_href": "/docs/cli/get/#--pretty-print--pp"
   },
   {
     "label": "get --format eval-export",
-    "href": "/docs/cli/get-eval-export/"
+    "href": "/docs/cli/get-eval-export/",
+    "section_href": "/docs/cli/get/#eval-export-output"
   },
   {
     "label": "get --format eval",
-    "href": "/docs/cli/get-eval/"
+    "href": "/docs/cli/get-eval/",
+    "section_href": "/docs/cli/get/#eval-output"
   },
   {
     "label": "get (json)",
-    "href": "/docs/cli/get-json/"
+    "href": "/docs/cli/get-json/",
+    "section_href": "/docs/cli/get/#json-output"
   },
   {
     "label": "get --convention=nextjs",
-    "href": "/docs/cli/get-key-convention-nextjs/"
+    "href": "/docs/cli/get-key-convention-nextjs/",
+    "section_href": "/docs/cli/get/#--convention"
   },
   {
     "label": "get -f directory",
-    "href": "/docs/cli/get-key-f-directory/"
+    "href": "/docs/cli/get-key-f-directory/",
+    "section_href": "/docs/cli/get/#file-directories"
   },
   {
     "label": "get KEY -f",
-    "href": "/docs/cli/get-key-f/"
+    "href": "/docs/cli/get-key-f/",
+    "section_href": "/docs/cli/get/#--file--f"
   },
   {
     "label": "get KEY",
-    "href": "/docs/cli/get-key/"
+    "href": "/docs/cli/get-key/",
+    "section_href": "/docs/cli/get/#select-keys-and-glob-patterns"
   },
   {
     "label": "get --format shell",
-    "href": "/docs/cli/get-shell/"
+    "href": "/docs/cli/get-shell/",
+    "section_href": "/docs/cli/get/#shell-output"
   },
   {
     "label": "keypair --format json",
-    "href": "/docs/cli/keypair-json/"
+    "href": "/docs/cli/keypair-json/",
+    "section_href": "/docs/cli/keypair/#--format"
   },
   {
     "label": "keypair KEY",
-    "href": "/docs/cli/keypair-key/"
+    "href": "/docs/cli/keypair-key/",
+    "section_href": "/docs/cli/keypair/#select-one-key"
   },
   {
     "label": "keypair --format shell",
-    "href": "/docs/cli/keypair-shell/"
+    "href": "/docs/cli/keypair-shell/",
+    "section_href": "/docs/cli/keypair/#--format"
   },
   {
     "label": "prebuild directory",
-    "href": "/docs/cli/prebuild-directory/"
+    "href": "/docs/cli/prebuild-directory/",
+    "section_href": "/docs/cli/prebuild/#choose-a-directory"
   },
   {
     "label": "precommit directory",
-    "href": "/docs/cli/precommit-directory/"
+    "href": "/docs/cli/precommit-directory/",
+    "section_href": "/docs/cli/precommit/#choose-a-directory"
   },
   {
     "label": "protect --docker",
-    "href": "/docs/cli/protect-docker/"
+    "href": "/docs/cli/protect-docker/",
+    "section_href": "/docs/cli/protect/#docker"
   },
   {
     "label": "run Alternate Values",
-    "href": "/docs/cli/run-alternate-values/"
+    "href": "/docs/cli/run-alternate-values/",
+    "section_href": "/docs/cli/run/#alternate-values"
   },
   {
     "label": "run Command Substitution",
-    "href": "/docs/cli/run-command-substitution/"
+    "href": "/docs/cli/run-command-substitution/",
+    "section_href": "/docs/cli/run/#command-substitution"
   },
   {
     "label": "run Contextual Help",
-    "href": "/docs/cli/run-contextual-help/"
+    "href": "/docs/cli/run-contextual-help/",
+    "section_href": "/docs/cli/run/#contextual-help"
   },
   {
     "label": "run DOTENV_ENV=production",
-    "href": "/docs/cli/run-convention-flow-dotenv-env/"
+    "href": "/docs/cli/run-convention-flow-dotenv-env/",
+    "section_href": "/docs/cli/run/#flow-file-loading"
   },
   {
     "label": "run --convention=nextjs",
-    "href": "/docs/cli/run-convention-nextjs/"
+    "href": "/docs/cli/run-convention-nextjs/",
+    "section_href": "/docs/cli/run/#nextjs-file-loading"
   },
   {
     "label": "run Default Values",
-    "href": "/docs/cli/run-default-values/"
+    "href": "/docs/cli/run-default-values/",
+    "section_href": "/docs/cli/run/#default-values"
   },
   {
     "label": "run DOTENV_FILE=.env.ci",
-    "href": "/docs/cli/run-dotenv-private-key-ci/"
+    "href": "/docs/cli/run-dotenv-private-key-ci/",
+    "section_href": "/docs/cli/run/#ci-env-files"
   },
   {
     "label": "run Combine Multiple",
-    "href": "/docs/cli/run-dotenv-private-key-multiple/"
+    "href": "/docs/cli/run-dotenv-private-key-multiple/",
+    "section_href": "/docs/cli/run/#combine-multiple-env-files"
   },
   {
     "label": "run DOTENV_FILE=.env.production",
-    "href": "/docs/cli/run-dotenv-private-key-production/"
+    "href": "/docs/cli/run-dotenv-private-key-production/",
+    "section_href": "/docs/cli/run/#production-env-files"
   },
   {
     "label": "run DOTENV_PRIVATE_KEY",
-    "href": "/docs/cli/run-dotenv-private-key/"
+    "href": "/docs/cli/run-dotenv-private-key/",
+    "section_href": "/docs/cli/run/#private-keys-at-runtime"
   },
   {
     "label": "run Environment Variable Precedence",
-    "href": "/docs/cli/run-environment-variable-precedence/"
+    "href": "/docs/cli/run-environment-variable-precedence/",
+    "section_href": "/docs/cli/run/#environment-variable-precedence"
   },
   {
     "label": "run -f directory",
-    "href": "/docs/cli/run-f-directory/"
+    "href": "/docs/cli/run-f-directory/",
+    "section_href": "/docs/cli/run/#file-directories"
   },
   {
     "label": "run -f",
-    "href": "/docs/cli/run-f/"
+    "href": "/docs/cli/run-f/",
+    "section_href": "/docs/cli/run/#--file--f"
   },
   {
     "label": "run Interpolation Syntax Summary",
-    "href": "/docs/cli/run-interpolation-syntax-summary/"
+    "href": "/docs/cli/run-interpolation-syntax-summary/",
+    "section_href": "/docs/cli/run/#interpolation-syntax"
   },
   {
     "label": "run Multiline",
-    "href": "/docs/cli/run-multiline/"
+    "href": "/docs/cli/run-multiline/",
+    "section_href": "/docs/cli/run/#multiline"
   },
   {
     "label": "run Shell Expansion",
-    "href": "/docs/cli/run-shell-expansion/"
+    "href": "/docs/cli/run-shell-expansion/",
+    "section_href": "/docs/cli/run/#shell-expansion"
   },
   {
     "label": "run -- node index.js",
-    "href": "/docs/cli/run-validate/"
+    "href": "/docs/cli/run-validate/",
+    "section_href": "/docs/cli/run/#validate-with-dotenvtoml"
   },
   {
     "label": "run Variable Expansion",
-    "href": "/docs/cli/run-variable-expansion/"
+    "href": "/docs/cli/run-variable-expansion/",
+    "section_href": "/docs/cli/run/#variable-expansion"
   },
   {
     "label": "set KEY_PLAIN value",
-    "href": "/docs/cli/set-key-plain-suffix/"
+    "href": "/docs/cli/set-key-plain-suffix/",
+    "section_href": "/docs/cli/set/#the-_plain-suffix"
   },
   {
     "label": "set Values with leading dash",
-    "href": "/docs/cli/set-key-value-with-leading-dash/"
+    "href": "/docs/cli/set-key-value-with-leading-dash/",
+    "section_href": "/docs/cli/set/#values-beginning-with-a-dash"
   },
   {
     "label": "set Values with spaces",
-    "href": "/docs/cli/set-key-value-with-spaces/"
+    "href": "/docs/cli/set-key-value-with-spaces/",
+    "section_href": "/docs/cli/set/#values-with-spaces"
   },
   {
     "label": "set KEY value",
-    "href": "/docs/cli/set-key-value/"
+    "href": "/docs/cli/set-key-value/",
+    "section_href": "/docs/cli/set/#create-or-update-a-key"
   },
   {
     "label": "--quiet",

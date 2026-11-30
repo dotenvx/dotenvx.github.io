@@ -131,9 +131,13 @@ $ dotenvx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null
 ```
 {: copy="dotenvx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null"}
 
+## --token (Armor)
+
+Supply an Armor access token for this command. This option applies to Armor-enabled builds. Core 3.0.0-rc2 rejects it.
+
 ## Command help
 
-Check the options available in your installed build. The separate --token reference applies to Armor-enabled builds. Core 3.0.0-rc2 rejects that option.
+Check the options available in your installed build.
 
 ```console
 $ dotenvx keypair --help

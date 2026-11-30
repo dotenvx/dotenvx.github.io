@@ -28,7 +28,7 @@ permalink: /docs/advanced/
 {% assign guides_page = site.pages | where: 'url', '/docs/guides/' | first %}
 {% include main-guide-list.md sections=guides_page.guide_sections %}
 
-{% include components/docs-cli-commands.html main=true %}
+{% include components/docs-cli-commands.html main=true section_links=true %}
 
 ## Resources
 

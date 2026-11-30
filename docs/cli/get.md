@@ -74,3 +74,280 @@ $ dotenvx get HELLO PORT
 $ dotenvx get 'PUBLIC*' 'VITE_*'
 ```
 {: copy="dotenvx get 'PUBLIC*' 'VITE_*'"}
+
+Try each example in a separate, empty directory using a POSIX shell. All values below are sample data.
+
+## Select keys and glob patterns
+
+One exact key prints its value. Select several keys by name or quote a glob to match names without expanding filenames in your shell.
+
+```console
+$ printf '%s\n' 'PUBLIC_HOST=localhost' 'PUBLIC_PORT=3000' 'MODE=dev' > .env
+$ dotenvx get MODE
+dev
+$ dotenvx get 'PUBLIC_*'
+{"PUBLIC_HOST":"localhost","PUBLIC_PORT":"3000"}
+```
+{: copy="printf '%s\n' 'PUBLIC_HOST=localhost' 'PUBLIC_PORT=3000' 'MODE=dev' > .env
+dotenvx get MODE
+dotenvx get 'PUBLIC_*'"}
+
+## `--file` (-f)
+
+Choose an env file instead of the default `.env`. List multiple paths in priority order, separated by commas. The first file defining a key wins unless you enable overload.
+
+```console
+$ echo 'HELLO=World' > .env
+$ echo 'HELLO=production' > .env.production
+$ dotenvx get HELLO -f .env.production,.env
+production
+```
+{: copy="echo 'HELLO=World' > .env
+echo 'HELLO=production' > .env.production
+dotenvx get HELLO -f .env.production,.env"}
+
+## File directories
+
+Pass a directory to load its `.env`. This reads the root file from a nested workspace.
+
+```console
+$ echo 'HELLO=World' > .env
+$ mkdir -p apps/web
+$ (cd apps/web && dotenvx get HELLO -f ../..)
+World
+```
+{: copy="echo 'HELLO=World' > .env
+mkdir -p apps/web
+(cd apps/web && dotenvx get HELLO -f ../..)"}
+
+## `--keys-file` (-fk)
+
+Read an encrypted value using a separate key file. By default Dotenvx looks for `.env.keys` beside the env file. Choose Classic custody if prompted in this example.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx encrypt
+$ mkdir -p private
+$ mv .env.keys private/.env.keys
+$ dotenvx get HELLO -fk private/.env.keys
+World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx encrypt
+mkdir -p private
+mv .env.keys private/.env.keys
+dotenvx get HELLO -fk private/.env.keys"}
+
+## `--env` (-e)
+
+Pass an assignment directly. Quote the entire assignment to preserve spaces.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx get GREETING -e 'GREETING=Hello World'
+Hello World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx get GREETING -e 'GREETING=Hello World'"}
+
+## `--overload` (-o)
+
+An inherited environment variable normally wins. Enable overload to return the value from the selected file instead.
+
+```console
+$ echo 'HELLO=World' > .env
+$ HELLO=host dotenvx get HELLO
+host
+$ HELLO=host dotenvx get HELLO --overload
+World
+```
+{: copy="echo 'HELLO=World' > .env
+HELLO=host dotenvx get HELLO
+HELLO=host dotenvx get HELLO --overload"}
+
+## `--strict`
+
+Exit with status 1 on a loading error. Here the requested file does not exist.
+
+```console
+$ dotenvx get HELLO --strict -f .env.missing
+☠ [MISSING_ENV_FILE] missing file (.env.missing). fix: [https://github.com/dotenvx/dotenvx/issues/484]
+```
+{: copy="dotenvx get HELLO --strict -f .env.missing"}
+
+## `--ignore`
+
+Ignore a specific error code when loading. Here an inline assignment supplies the requested value even though the optional file is missing.
+
+```console
+$ dotenvx get HELLO -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE
+fallback
+```
+{: copy="dotenvx get HELLO -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE"}
+
+## `--convention`
+
+Load files according to `nextjs` or `flow` conventions. Here the Next.js development-local value takes precedence over the shared default.
+
+```console
+$ echo 'HELLO=World' > .env
+$ echo 'HELLO=local' > .env.development.local
+$ NODE_ENV=development dotenvx get HELLO --convention=nextjs
+local
+```
+{: copy="echo 'HELLO=World' > .env
+echo 'HELLO=local' > .env.development.local
+NODE_ENV=development dotenvx get HELLO --convention=nextjs"}
+
+## `--all` (-a)
+
+Include machine environment variables as well as loaded values. This example starts with an empty process environment and adds just one machine variable so the output stays small.
+
+```console
+$ echo 'HELLO=World' > .env
+$ env -i REGION=west "$(command -v dotenvx)" get --all
+{"HELLO":"World","REGION":"west"}
+```
+{: copy="echo 'HELLO=World' > .env
+env -i REGION=west \"$(command -v dotenvx)\" get --all"}
+
+## `--pretty-print` (-pp)
+
+Indent JSON for readability. Combine it with `--all` to include inherited variables.
+
+```console
+$ echo 'HELLO=World' > .env
+$ env -i REGION=west "$(command -v dotenvx)" get --all --pretty-print
+{
+  "HELLO": "World",
+  "REGION": "west"
+}
+```
+{: copy="echo 'HELLO=World' > .env
+env -i REGION=west \"$(command -v dotenvx)\" get --all --pretty-print"}
+
+## `--format`
+
+Choose `json` (the default), `shell`, `colon`, `eval`, or `eval-export`. Colon output separates each name from its value with a colon.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ dotenvx get --format colon
+HELLO:World PORT:3000
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+dotenvx get --format colon"}
+
+## JSON output
+
+Read the whole file as a JSON object by omitting the key.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ dotenvx get --format json
+{"HELLO":"World","PORT":"3000"}
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+dotenvx get --format json"}
+
+## `shell` output
+
+Print shell-style assignments for the selected values.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ dotenvx get --format shell
+HELLO=World PORT=3000
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+dotenvx get --format shell"}
+
+## `eval` output
+
+Produce quoted assignments for shell evaluation.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ dotenvx get --format eval
+HELLO='World'
+PORT='3000'
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+dotenvx get --format eval"}
+
+## `eval-export` output
+
+Produce quoted export statements so a shell can pass the variables to child processes.
+
+```console
+$ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+$ dotenvx get --format eval-export
+export HELLO='World'
+export PORT='3000'
+```
+{: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
+dotenvx get --format eval-export"}
+
+## `--token` (Armor)
+
+The [Armor token option](/docs/cli/get-token/) supplies a token for a build that supports armored keys. Core 3.0.0-rc2 rejects this flag. For an Armor-enabled installation with `DOTENVX_ARMOR_TOKEN` already configured:
+
+```console
+$ dotenvx get HELLO --token "$DOTENVX_ARMOR_TOKEN"
+```
+{: copy="dotenvx get HELLO --token \"$DOTENVX_ARMOR_TOKEN\""}
+
+## `--quiet` (-q)
+
+Suppress informational diagnostics.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --quiet get HELLO
+World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --quiet get HELLO"}
+
+## `--verbose` (-v)
+
+Show loading details on stderr.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --verbose get HELLO
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --verbose get HELLO"}
+
+## `--debug` (-d)
+
+Show diagnostic details on stderr.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --debug get HELLO
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --debug get HELLO"}
+
+## `--log-level` (-l)
+
+Select `error`, `warn`, `info`, `verbose`, or `debug`. At `warn`, routine informational messages are suppressed.
+
+```console
+$ echo 'HELLO=World' > .env
+$ dotenvx --log-level warn get HELLO
+World
+```
+{: copy="echo 'HELLO=World' > .env
+dotenvx --log-level warn get HELLO"}
+
+## `--help` (-h)
+
+List the arguments and flags available in your installed build.
+
+```console
+$ dotenvx get --help
+```
+{: copy="dotenvx get --help"}

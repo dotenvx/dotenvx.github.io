@@ -153,9 +153,3 @@ Hello production
 Your encrypted file travels with your code. The production key stays in your deployment environment.
 
 That’s it! Your app now loads encrypted secrets in production, with the private key stored in your deployment environment.
-
----
-
-Next:
-
-[Custody]({{ '/docs/custody/' | relative_url }}) • [Advanced]({{ '/docs/advanced/' | relative_url }})

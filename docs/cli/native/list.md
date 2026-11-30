@@ -20,3 +20,14 @@ $ dotenvx native list
 {: copy="dotenvx native list"}
 
 Requires the native build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+
+These examples use the syntax documented for the feature-enabled build.
+
+## --pretty-print
+
+Indent the JSON listing to inspect the stored project keys.
+
+```console
+$ dotenvx native list --pretty-print
+```
+{: copy="dotenvx native list --pretty-print"}

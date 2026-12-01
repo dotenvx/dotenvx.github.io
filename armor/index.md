@@ -16,8 +16,6 @@ Dotenvx lets you safely commit encrypted `.env` files. Anyone with the private k
 
 Armor manages access to those private keys. Keep your encrypted files in Git, move keys off developer devices, and control their use from one place.
 
-Kortix, [Supermemory]({{ '/members/supermemory/' | relative_url }}), and Comp AI use Armor.
-
 ## When you need more control
 
 **A teammate needs access.** Give them access through Armor instead of sending them a private key. Revoke their Armor access when they leave.

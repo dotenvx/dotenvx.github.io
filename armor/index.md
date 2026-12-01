@@ -8,7 +8,7 @@ main_layout: single
 ---
 
 
-> You've encrypted your secrets. Who gets the key?
+> Managed key custody for encrypted .env files.
 
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 

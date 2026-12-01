@@ -3,7 +3,7 @@ title: "Dotenvx Armor for Security Professionals"
 social_title: "Dotenvx Armor for Security Professionals"
 description: "You've encrypted your .env files. Armor controls who gets the key, requires approval, and records access."
 image: "/assets/img/og-image-armor.png"
-main_title: Armor
+main_title: "Armor ⛨"
 main_layout: single
 ---
 
@@ -17,8 +17,6 @@ Armor manages access to those private keys. Keep your encrypted files in Git, mo
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
 Kortix, [Supermemory]({{ '/members/supermemory/' | relative_url }}), and Comp AI use Armor.
-
-[**Deploy Armor on Heroku →**]({{ '/docs/custody/armor/heroku/' | relative_url }}) Follow the production path from CI to runtime access and its audit event, including what happens during an Armor outage.
 
 ## When you need more control
 

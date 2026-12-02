@@ -72,19 +72,15 @@ A successful key retrieval by a workload using an automation token produces an e
 Managed key custody, with access you control.
 {: .main-meta}
 
-Dotenvx separates the encrypted file from the key. Armor lets you control who can retrieve that key without handing out permanent copies. You can require approval, record the request, or revoke future access.
+Dotenvx encrypts your .env values locally. The encrypted file and its public key stay with your code. Armor stores the matching private key separately, off developer devices.
+{: .design-paragraph}
 
-Dotenvx separates the key from the file. Armor separates access from possession.
+At startup, Dotenvx authenticates to Armor. If the request is authorized, it retrieves the private key and decrypts the file locally, in memory. Armor can require approval before releasing the key, logs each request, and lets you revoke future access.
+{: .design-paragraph}
 
 </div>
 
 <div markdown="block">
-
-## Keys move off-device.
-
-Your encrypted .env stays in Git. Its private key lives in Armor. Teammates and agents request access when they need it, without distributing .env.keys files across your organization.
-
-{% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
 
 ---
 

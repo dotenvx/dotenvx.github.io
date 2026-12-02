@@ -11,7 +11,7 @@ main_layout: columns
 
 <div markdown="block">
 
-> Hardened Dotenvx. Off-device keys, approval gates, and audit logs.
+> Hardened Dotenvx. Off-device keys. Controlled access for teams and agents.
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 

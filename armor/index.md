@@ -37,6 +37,8 @@ $ dotenvx armor invite --email teammate@example.com
 ```
 {: copy="dotenvx armor invite --email teammate@example.com"}
 
+Grant decryption, not possession: teammates can decrypt when authorized without keeping a private key file on their devices.
+
 Run your app as usual:
 
 ```console

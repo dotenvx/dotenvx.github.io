@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor for Security Professionals"
 social_title: "Dotenvx Armor for Security Professionals"
-description: "Add Armor to Dotenvx to manage who can decrypt your secrets. Move keys off developer devices, require approvals, and audit access."
+description: "Turn your .env private keys into Armored Keys. Keep them off developer devices and give your team access to decrypt without handing out key files. Move keys off developer devices, require approvals, and audit access."
 image: "/assets/img/og-image-armor.png"
 main_title: "Armor ⛨"
 main_layout: single
@@ -10,14 +10,6 @@ main_layout: single
 > Private keys. Off device. Under guard.
 
 Add Armor to Dotenvx to manage who can decrypt your secrets.
-
-## Features
-
-- **Key custody.** Move private keys off developer devices. Store Armored Keys in Armor or Enclaved Keys on your own infrastructure.
-- **Team access.** Grant and revoke access for teammates and agents.
-- **Human approvals.** Require approval with Guard before a protected key can be used.
-- **Audit logs.** See who accessed each key and when.
-- **API access.** Manage keys, approvals, and audit logs through the [Armor API]({{ '/docs/api/' | relative_url }}).
 
 ## Usage
 
@@ -58,3 +50,13 @@ Dotenvx requests the key from Armor at runtime. Armor checks access and any requ
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
+
+## Features
+
+An Armored Key is a private key kept in Armor. Your encrypted .env stays in Git. When Dotenvx needs to decrypt it, Armor checks who’s asking, enforces any required approval, and logs the request.
+
+- **Key custody.** Keep Armored Keys in Armor or use Enclaved Keys on your own infrastructure.
+- **Team access.** Grant and revoke access for teammates and agents.
+- **Human approvals.** Require approval with Guard before a protected key can be used.
+- **Audit logs.** See who accessed each key and when.
+- **API access.** Manage keys, approvals, and audit logs through the [Armor API]({{ '/docs/api/' | relative_url }}).

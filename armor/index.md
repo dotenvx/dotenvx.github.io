@@ -17,7 +17,7 @@ main_layout: columns
 
 Add Armor to Dotenvx to control who can use your private keys, require human approval, and record access across your organization.
 
-## Armor up in one command.
+## Usage
 
 Start with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt). Add the Armor feature with `dotenvx install --add armor`, then move your private key into Armor:
 

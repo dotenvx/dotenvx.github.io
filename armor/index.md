@@ -135,9 +135,9 @@ With the platform key configured, startup can proceed without retrieving a key f
 
 With an Armored deployment, CI can build and publish an image containing the encrypted .env.production without receiving the production private key. The running service uses its Armor automation token to retrieve the key at startup.
 
-Our Heroku guide walks through the image, runtime credentials, startup check, matching audit event, and behavior during an Armor outage. It also covers the Enclaved alternative.
+Our AWS ECS guide walks through the container image, Secrets Manager token injection, task execution role, startup check, matching audit event, and behavior during an Armor outage.
 
-[Deploy Armor on Heroku →]({{ '/docs/custody/armor/heroku/' | relative_url }})
+[Deploy Armor on AWS ECS →]({{ '/docs/custody/armor/aws-ecs/' | relative_url }})
 
 ### Plans
 

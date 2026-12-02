@@ -4,8 +4,12 @@ social_title: "Dotenvx Armor for Security Professionals"
 description: "Turn your .env private keys into Armored Keys. Keep them off developer devices and give your team access to decrypt without handing out key files. Move keys off developer devices, require approvals, and audit access."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
-main_layout: columns
+main_layout: two-columns
 ---
+
+<div class="main-section-columns" markdown="block">
+
+<div markdown="block">
 
 > Private keys. Off device. Under guard.
 
@@ -51,6 +55,10 @@ Dotenvx requests the key from Armor at runtime. Armor checks access and any requ
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 
+</div>
+
+<div markdown="block">
+
 ## Features
 
 An Armored Key is a private key kept in Armor. Your encrypted .env stays in Git. When Dotenvx needs to decrypt it, Armor checks who’s asking, enforces any required approval, and logs the request.
@@ -60,3 +68,7 @@ An Armored Key is a private key kept in Armor. Your encrypted .env stays in Git.
 - **Human approvals.** Require approval with Guard before a protected key can be used.
 - **Audit logs.** See who accessed each key and when.
 - **API access.** Manage keys, approvals, and audit logs through the [Armor API]({{ '/docs/api/' | relative_url }}).
+
+</div>
+
+</div>

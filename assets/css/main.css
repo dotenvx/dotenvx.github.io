@@ -170,7 +170,7 @@ body:not(.main-has-subnav) > .main-header {
   .main-nav :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; }
   .main-nav-actions { gap: 0.75rem; }
   .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-  .main-nav-links a[data-umami-event="Primary Nav Armor link"] { column-gap: 0.25em; }
+  .main-nav-links a[data-umami-event="Primary Nav Armor link"] { display: inline-block; line-height: 44px; }
   .main-subnav {
     justify-content: flex-start;
     column-gap: clamp(0.25rem, 1.5vw, 0.75rem);

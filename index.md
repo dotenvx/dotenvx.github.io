@@ -217,15 +217,8 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 Your organization retains custody of its private keys by default. Store development keys on developer machines and production keys in the deployment environment.
 {: .design-paragraph}
 
-You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
+For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
 {: .design-paragraph}
-
-### Add Armor ⛨ for team access
-
-When your team needs to control who can use its private keys, add Armor. Move keys off developer devices, manage team access, require human approval, and audit key-access requests. Your encrypted .env files stay in Git.
-{: .design-paragraph}
-
-[Explore Armor →]({{ '/armor/' | relative_url }}){: data-umami-event="Homepage Custody Armor link"}
 
 ## Security Controls
 

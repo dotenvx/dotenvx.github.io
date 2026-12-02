@@ -15,8 +15,6 @@ main_layout: columns
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
-Add Armor to Dotenvx to control who can use your private keys, require human approval, and record access across your organization.
-
 ## How Armor Works
 
 Choose Armor when encrypting your .env file. Armor keeps your and your team’s private keys off device.

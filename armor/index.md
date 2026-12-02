@@ -85,6 +85,8 @@ Your encrypted .env stays in Git. Its private key lives in Armor. Teammates and 
 
 {% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
 
+---
+
 ## Security controls
 
 - **Key custody.** Move private keys off developer devices and into Armor.

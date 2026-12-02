@@ -12,7 +12,7 @@ main_layout: single
 
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
-Armor is managed key custody for encrypted .env files. Keep the encrypted files in Git and the private keys off developer devices. Decide who can use each key, require approval when needed, and see when it was used.
+**Add Armor to your Dotenvx.** Move private keys off developer devices, control who can decrypt, require human approval, and record access.
 
 ## Armor up in one command
 

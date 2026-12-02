@@ -30,7 +30,7 @@ $ dotenvx encrypt
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
-Sign in with `dotenvx login` if prompted. Commit your encrypted .env with your code. Keep any .env.keys files out of Git.
+Your .env file is encrypted, and its private key is stored securely in Armor.
 
 Run your app as usual:
 

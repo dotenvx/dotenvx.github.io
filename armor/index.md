@@ -49,6 +49,7 @@ Run your app as usual.
 
 ```console
 $ dotenvx run -- npm start
+⟐ injected env (3) from .env (031 F20) via Armor ⛨
 ```
 {: copy="dotenvx run -- npm start"}
 

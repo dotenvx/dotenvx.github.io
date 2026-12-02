@@ -70,6 +70,7 @@ A successful key retrieval by a workload using an automation token produces an e
 ## Keys Off-Device
 
 Managed key custody, with access you control.
+{: .main-meta}
 
 Dotenvx separates the encrypted file from the key. Armor lets you control who can retrieve that key without handing out permanent copies. You can require approval, record the request, or revoke future access.
 

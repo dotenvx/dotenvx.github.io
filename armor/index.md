@@ -19,15 +19,18 @@ Add Armor to Dotenvx to control who can use your private keys, require human app
 
 ## How Armor Works
 
-Start with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt). Add the Armor feature with `dotenvx install --add armor`, then move your private key into Armor:
+Encrypt and choose Armor when prompted.
 
 ```console
-$ dotenvx armor up
-◈ moved private key from .env.keys to Armor for .env (039 D06)
+$ dotenvx encrypt
+? Choose private key custody
+  ⛉ Classic (.env.keys)
+❯ ⛨ Armor (Off-device keys)
+  … more
 ```
-{: copy="dotenvx armor up"}
+{: .custody-prompt copy="dotenvx encrypt"}
 
-Sign in with `dotenvx login` if prompted. Keep your encrypted .env committed with your code and any remaining .env.keys files out of Git.
+Sign in with `dotenvx login` if prompted. Commit your encrypted .env with your code. Keep any .env.keys files out of Git.
 
 Run your app as usual:
 

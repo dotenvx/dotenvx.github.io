@@ -11,7 +11,7 @@ main_layout: columns
 
 <div markdown="block">
 
-> Hardened Dotenvx—with private keys off device and under guard.
+> Hardened Dotenvx. Off-device keys, approval gates, and audit logs.
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 

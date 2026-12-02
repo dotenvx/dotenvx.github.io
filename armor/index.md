@@ -19,7 +19,7 @@ main_layout: columns
 
 ### Harden
 
-Armor keeps your and your team’s private keys off device. Choose Armor when Dotenvx asks where to store the private key.
+Harden your .env workflow by removing long-lived private key files from developer devices. Choose Armor when Dotenvx asks where to store the private key.
 
 ```console
 $ dotenvx encrypt

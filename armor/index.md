@@ -19,7 +19,7 @@ Add Armor to Dotenvx to manage who can decrypt your secrets.
 - **Audit logs.** See who accessed each key and when.
 - **API access.** Manage keys, approvals, and audit logs through the [Armor API]({{ '/docs/api/' | relative_url }}).
 
-## Try Armor
+## Usage
 
 From a project with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt), add Armor and move the private key into it.
 

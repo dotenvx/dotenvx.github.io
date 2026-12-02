@@ -21,7 +21,9 @@ Add Armor to Dotenvx to manage who can decrypt your secrets.
 
 ## Usage
 
-From a project with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt), add Armor and move the private key into it.
+### Armor Up
+
+Start with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt). Install Armor, then move your private key into it. Sign in with dotenvx login if prompted.
 
 ```console
 $ dotenvx install --add armor
@@ -30,9 +32,20 @@ $ dotenvx armor up
 {: copy="dotenvx install --add armor
 dotenvx armor up"}
 
-[Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
+### Commit
 
-Sign in with `dotenvx armor login` if needed, then run your app as usual.
+Commit the encrypted .env with your code. Keep .env.keys out of Git.
+
+```console
+$ git add .env
+$ git commit -m "encrypt .env"
+```
+{: copy='git add .env
+git commit -m "encrypt .env"'}
+
+### Ship
+
+Run your app as usual.
 
 ```console
 $ dotenvx run -- npm start
@@ -40,5 +53,7 @@ $ dotenvx run -- npm start
 {: copy="dotenvx run -- npm start"}
 
 Dotenvx requests the key from Armor at runtime. Armor checks access and any required approval, and records the request.
+
+[Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})

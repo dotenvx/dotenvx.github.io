@@ -37,7 +37,7 @@ $ dotenvx armor invite --email teammate@example.com
 
 Grant decryption, not possession: teammates can decrypt when authorized without keeping a private key file on their devices.
 
-Run your app as usual:
+Everything else works as usual.
 
 ```console
 $ dotenvx run -- npm start

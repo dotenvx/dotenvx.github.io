@@ -32,14 +32,12 @@ $ dotenvx encrypt
 
 ### Grant
 
-Decide which teammates, agents, and workloads can use your private keys to decrypt configuration.
+Grant decryption, not possession. Dotenvx retrieves private keys only when an authorized workflow needs them and uses them in memory. Developers, CI jobs, and agents can decrypt without keeping long-lived private keys on disk.
 
 ```console
 $ dotenvx armor invite --email teammate@example.com
 ```
 {: copy="dotenvx armor invite --email teammate@example.com"}
-
-Grant decryption, not possession: teammates can decrypt when authorized without keeping a private key file on their devices.
 
 ### Audit
 

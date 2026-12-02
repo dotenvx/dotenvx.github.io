@@ -15,39 +15,21 @@ main_layout: columns
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
-Private keys. Off device. Under guard.
-{: .main-meta}
+Add Armor to Dotenvx to control who can use your private keys, require human approval, and record access across your organization.
 
-Add Armor to Dotenvx to control access to your organization’s private keys, require human approval, and audit access. Your encrypted .env files stay with your code.
+## Armor up in one command.
 
-## Usage
-
-### Armor Up
-
-Start with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt). Install Armor, then move your private key into it. Sign in with dotenvx login if prompted.
+Start with an [encrypted .env file]({{ '/docs/quickstart/' | relative_url }}#encrypt). Add the Armor feature with `dotenvx install --add armor`, then move your private key into Armor:
 
 ```console
-$ dotenvx install --add armor
 $ dotenvx armor up
 ◈ moved private key from .env.keys to Armor for .env (039 D06)
 ```
-{: copy="dotenvx install --add armor
-dotenvx armor up"}
+{: copy="dotenvx armor up"}
 
-### Commit
+Sign in with `dotenvx login` if prompted. Keep your encrypted .env committed with your code and any remaining .env.keys files out of Git.
 
-Commit the encrypted .env with your code. Keep .env.keys out of Git.
-
-```console
-$ git add -f .env
-$ git commit -m "encrypt .env"
-```
-{: copy='git add -f .env
-git commit -m "encrypt .env"'}
-
-### Ship
-
-Run your app as usual.
+Run your app as usual:
 
 ```console
 $ dotenvx run -- npm start
@@ -55,7 +37,7 @@ $ dotenvx run -- npm start
 ```
 {: copy="dotenvx run -- npm start"}
 
-Dotenvx authenticates to Armor, retrieves the Armored private key subject to its access settings, and decrypts your configuration before starting the app.
+Dotenvx authenticates to Armor, retrieves the key subject to its access settings, and decrypts configuration before starting your app.
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 
@@ -63,85 +45,71 @@ Dotenvx authenticates to Armor, retrieves the Armored private key subject to its
 
 <div markdown="block">
 
-## Features
+## Keys move off-device.
+
+Your encrypted .env stays in Git. Its private key lives in Armor. Teammates and agents request access when they need it, without distributing .env.keys files across your organization.
+
+{% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
+
+## Security controls
 
 - **Key custody.** Move private keys off developer devices and into Armor.
-- **Team access.** Grant and revoke access for teammates and agents.
+- **Team access.** Grant and revoke access for teammates and agents. Business adds rules for individual keys and secrets.
 - **Human approvals.** Require approval with Guard before a protected key can be used.
-- **Audit logs.** Inspect key-access requests and their outcomes.
+- **Audit logs.** Inspect key-access requests, the credentials used, and their outcomes.
 - **API access.** Manage key access, Guard settings, and audit queries through the [Armor API]({{ '/docs/api/' | relative_url }}).
 - **Deployment options.** Use Armored Keys or provision Enclaved Keys into your platform’s secret store.
 
-### Approve access with Guard
+### Investigate access
 
-Enable Guard on a protected key to require human approval when it is requested. Review the command, device, and location associated with the request before approving or denying it.
+An Armored key request produces a key-access event. Review when it happened, which key was requested, and whether access succeeded. For automation, the token prefix identifies the credential used.
 
-An example approval request:
-
-| Detail | Value |
-| --- | --- |
-| Command | `dotenvx run -- npm start` |
-| Device | macOS |
-| Location | San Francisco, California |
-| Decision | Approve or deny |
-
-### Trace key access
-
-Use the audit log to investigate which credential requested a key, when the request occurred, and whether it succeeded. Query activity by team, user, or key through the API.
-
-For example, a successful Armored workload startup produces a key-access record with these fields. Values below are illustrative.
-
-```json
-{
-  "name": "keypair/access",
-  "outcome": "success",
-  "metadata": {
-    "endpoint": "/api/armor/keyring",
-    "public_key": "<production-public-key>",
-    "access_token_short": "<token-prefix>"
-  },
-  "occurred_at": "2026-12-02T12:00:00Z"
-}
-```
-{: copy="false"}
-
-For automation, the token identifies the credential used. For a human session, use the associated user and device context to investigate access.
-
-[Armor API reference →]({{ '/docs/api/' | relative_url }})
+[Audit API reference →]({{ '/docs/api/' | relative_url }}#logs)
 
 </div>
 
 <div markdown="block">
 
-## Deployment and Key Custody
+## Approve access.
 
-{% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
+Enable Guard on a protected key to require human approval when it is requested. Review the command, device, and location before deciding.
 
-Choose where the private key lives and how your workload gets access to it.
+An example request:
 
-### Armored Keys
+| Grant this decryption? | |
+| --- | --- |
+| Command | `dotenvx run -- npm start` |
+| Location | San Francisco, California |
+| Device | macOS |
+| Decision | Approve or deny |
 
-Armor stores the private key. Your workload authenticates with an Armor token, and Dotenvx retrieves the key before starting the app. Access settings and configured Guard approvals apply to that request, which Armor records in its audit log.
+Guard puts an approval step between a request and access to the key. The app receives its configuration after authorized retrieval and decryption.
 
-A new process needs access to Armor to retrieve its key. An already-running app keeps the environment loaded at startup. Revoking access prevents future authorized retrievals; it does not erase values already loaded into a process.
+## Questions before you buy
 
-### Enclaved Keys
+### Is Armor a paid addition to Dotenvx?
 
-Armor can provision a private key into your deployment platform’s secret store. The platform supplies it to your workload, and Dotenvx decrypts locally.
+Yes. Dotenvx is free and open source. Add Armor for managed key custody, approvals, team access, and audit history.
 
-With the platform key configured, startup can proceed without retrieving a key from Armor. Local decryption follows the platform’s access controls and does not produce a per-startup Armor approval or key-access event.
+### Which plan do I need?
 
-### From CI to production
+Member includes unlimited keys, human approvals, and a 5-day trial. Business adds access rules for individual keys and secrets, automation tokens, and longer audit retention.
 
-With an Armored deployment, CI can build and publish an image containing the encrypted .env.production without receiving the production private key. The running service uses its Armor automation token to retrieve the key at startup.
+[Compare plans →]({{ '/pricing/' | relative_url }})
 
-Our AWS ECS guide walks through the container image, Secrets Manager token injection, task execution role, startup check, matching audit event, and behavior during an Armor outage.
+### Can I use it in production?
+
+Yes. An Armored workload uses an automation token to retrieve its key at startup. CI can build and publish an image containing encrypted configuration without receiving that private key. Automation tokens require Business.
+
+You can also provision an Enclaved Key into your platform’s secret store. Local decryption uses the platform-held key and does not produce a per-startup Armor approval or key-access event.
 
 [Deploy Armor on AWS ECS →]({{ '/docs/custody/armor/aws-ecs/' | relative_url }})
 
-### Plans
+### What happens if Armor is unavailable?
 
-Member includes managed keys, human approvals, and audit history. Business adds access rules for individual keys and secrets, automation tokens, and longer audit retention.
+An already-running app keeps its loaded environment. A new Armored process needs Armor to retrieve its key. With no other key source, `--strict` stops startup if retrieval fails. Plan Guard approval timing alongside deployments and restarts.
+
+Revoking access prevents future authorized retrievals. It does not erase keys copied earlier or secrets already loaded into a running process.
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Footer Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 

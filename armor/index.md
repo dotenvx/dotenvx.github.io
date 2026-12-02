@@ -12,7 +12,7 @@ main_layout: single
 
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
-**Add Armor to your Dotenvx.** Move private keys off developer devices, control who can decrypt, require human approval, and record access.
+**Add Armor to Dotenvx.** Move private keys off developer devices, control who can decrypt, require human approval, and record access.
 
 ## Armor up in one command
 

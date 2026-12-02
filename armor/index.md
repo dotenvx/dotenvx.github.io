@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor for Security Professionals"
 social_title: "Dotenvx Armor for Security Professionals"
-description: "Turn your .env private keys into Armored Keys. Keep them off developer devices and give your team access to decrypt without handing out key files. Move keys off developer devices, require approvals, and audit access."
+description: "Add Armor to Dotenvx to manage who can decrypt your secrets. Move keys off developer devices, require approvals, and audit access."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: two-columns
@@ -13,7 +13,7 @@ main_layout: two-columns
 
 > Private keys. Off device. Under guard.
 
-Add Armor to Dotenvx to manage who can decrypt your secrets.
+Turn your .env private keys into Armored Keys. Keep them off developer devices and give your team access to decrypt without handing out key files.
 
 ## Usage
 

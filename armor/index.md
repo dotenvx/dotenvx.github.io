@@ -17,7 +17,7 @@ main_layout: columns
 
 ## How Armor Works
 
-Choose Armor when encrypting your .env file. Armor keeps your and your team’s private keys off device.
+Armor keeps your and your team’s private keys off device.
 
 ```console
 $ dotenvx encrypt

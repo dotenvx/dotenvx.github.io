@@ -51,7 +51,7 @@ $ dotenvx run -- npm start
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 
-## Decryption by Permission
+## Keys Off-Device
 
 Dotenvx separates the encrypted file from the key. Armor lets you control who can retrieve that key without handing out permanent copies. You can require approval, record the request, or revoke future access.
 

@@ -49,6 +49,22 @@ $ dotenvx run -- npm start
 ```
 {: copy="dotenvx run -- npm start"}
 
+A successful key retrieval by a workload using an automation token produces an event like this:
+
+```json
+{
+  "name": "keypair/access",
+  "outcome": "success",
+  "metadata": {
+    "endpoint": "/api/armor/keyring",
+    "public_key": "<production-public-key>",
+    "access_token_short": "<token-prefix>"
+  },
+  "occurred_at": "2026-12-02T12:00:00Z"
+}
+```
+{: copy="false"}
+
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 
 ## Keys Off-Device

@@ -32,7 +32,7 @@ $ dotenvx encrypt
 
 ### Grant
 
-The private key is stored securely in Armor. Invite your teammates to Armor, granting them access.
+Decide which teammates, agents, and workloads can use your private keys to decrypt configuration.
 
 ```console
 $ dotenvx armor invite --email teammate@example.com

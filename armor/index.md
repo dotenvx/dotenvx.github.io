@@ -19,7 +19,7 @@ main_layout: columns
 
 ### Harden
 
-Harden your .env workflow by removing long-lived private key files from developer devices. Choose Armor when Dotenvx asks where to store the private key.
+Harden Dotenvx by moving private keys off developer devices.
 
 ```console
 $ dotenvx encrypt

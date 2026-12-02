@@ -49,18 +49,17 @@ $ dotenvx run -- npm start
 ```
 {: copy="dotenvx run -- npm start"}
 
-A successful key retrieval by a workload using an automation token produces an event like this:
+After the command completes, Armor can show a `cli/run` event like this:
 
 ```json
 {
-  "name": "keypair/access",
-  "outcome": "success",
-  "metadata": {
-    "endpoint": "/api/armor/keyring",
-    "public_key": "<production-public-key>",
-    "access_token_short": "<token-prefix>"
+  "phase": "complete",
+  "options": {
+    "envFile": [".env"]
   },
-  "occurred_at": "2026-12-02T12:00:00Z"
+  "exit_code": 0,
+  "team_slug": "example-team",
+  "duration_ms": 240
 }
 ```
 {: copy="false"}

@@ -19,7 +19,7 @@ Add Armor to Dotenvx to control who can use your private keys, require human app
 
 ## How Armor Works
 
-Encrypt and choose Armor when prompted.
+Choose Armor when encrypting your .env file. Armor keeps your and your team’s private keys off device.
 
 ```console
 $ dotenvx encrypt

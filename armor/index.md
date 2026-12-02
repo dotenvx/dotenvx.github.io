@@ -13,7 +13,7 @@ main_layout: columns
 
 > Dotenvx for security professionals.
 
-{% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
+<p><img class="main-image" src="{{ '/assets/img/armor-hero.png' | relative_url }}" alt="Steel Armor shield with a raised cross and yellow dotenvx. armored. lettering" width="768" height="307"></p>
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
@@ -116,6 +116,8 @@ For automation, the token identifies the credential used. For a human session, u
 <div markdown="block">
 
 ## Deployment and Key Custody
+
+{% include components/keysee-viewer.html public_key="03c969504ab3c95c2873cab950575d874b061f4582186971c740dc60b27e87de7f" %}
 
 Choose where the private key lives and how your workload gets access to it.
 

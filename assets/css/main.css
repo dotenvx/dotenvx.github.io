@@ -885,3 +885,34 @@ body.overflow-hidden { overflow: hidden; }
   font: inherit;
   font-family: var(--main-mono);
 }
+
+/* Keysee identifies the example public key on the Armor overview. */
+.armor-keysee {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 768 / 400;
+  margin-block: 24px;
+  overflow: hidden;
+  break-inside: avoid;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.armor-keysee:active { cursor: grabbing; }
+.armor-keysee [data-keysee-viewer], .armor-keysee .keysee-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+.armor-keysee-fallback {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  height: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+}
+.armor-keysee-fallback code { overflow-wrap: anywhere; }
+.armor-keysee[data-keysee-active="true"] .armor-keysee-fallback { visibility: hidden; }

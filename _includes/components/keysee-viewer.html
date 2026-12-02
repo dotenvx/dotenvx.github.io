@@ -1,0 +1,5 @@
+<div class="armor-keysee keysee-tile" data-keysee-viewer-root data-keysee-public-key="{{ include.public_key | escape }}" data-keysee-spin-speed="0.34" data-keysee-render-mode="solid" role="img" aria-label="Keysee visualization of an example public key">
+  <div class="armor-keysee-fallback" aria-hidden="true"><strong>Armored Key ⛨</strong><code>{{ include.public_key | escape }}</code></div>
+  <div data-keysee-viewer aria-hidden="true"></div>
+</div>
+<script type="module" src="{{ '/assets/js/keysee-viewer.js' | relative_url }}"></script>

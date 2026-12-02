@@ -53,6 +53,8 @@ $ dotenvx run -- npm start
 
 ## Keys Off-Device
 
+Managed key custody, with access you control.
+
 Dotenvx separates the encrypted file from the key. Armor lets you control who can retrieve that key without handing out permanent copies. You can require approval, record the request, or revoke future access.
 
 Dotenvx separates the key from the file. Armor separates access from possession.

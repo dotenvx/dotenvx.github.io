@@ -41,15 +41,13 @@ $ dotenvx armor invite --email teammate@example.com
 
 ### Audit
 
-Everything else works as usual.
+Dotenvx authenticates to Armor, retrieves the key subject to its access settings, and decrypts configuration before starting your app.
 
 ```console
 $ dotenvx run -- npm start
 ⟐ injected env (3) from .env (031 F20) via Armor ⛨
 ```
 {: copy="dotenvx run -- npm start"}
-
-Dotenvx authenticates to Armor, retrieves the key subject to its access settings, and decrypts configuration before starting your app.
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 

@@ -13,8 +13,6 @@ main_layout: columns
 
 > Dotenvx for security professionals.
 
-<p><img class="main-image" src="{{ '/assets/img/armor-hero.png' | relative_url }}" alt="Steel Armor shield with a raised cross and yellow dotenvx. armored. lettering" width="768" height="307"></p>
-
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
 Private keys. Off device. Under guard.

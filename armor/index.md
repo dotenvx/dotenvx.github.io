@@ -8,13 +8,11 @@ main_layout: single
 ---
 
 
-> Managed key custody for encrypted .env files.
+> Private keys. Off device. Under guard.
 
 [Try Armor](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [See plans]({{ '/pricing/' | relative_url }})
 
-Dotenvx lets you safely commit encrypted `.env` files. Anyone with the private key can decrypt them. As teammates and agents start using those secrets, you need a way to decide who gets access and see when they use it.
-
-Armor manages access to those private keys. Keep your encrypted files in Git, move keys off developer devices, and control their use from one place.
+Armor is managed key custody for encrypted .env files. Keep the encrypted files in Git and the private keys off developer devices. Decide who can use each key, require approval when needed, and see when it was used.
 
 ## When you need more control
 

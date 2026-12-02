@@ -17,6 +17,8 @@ main_layout: columns
 
 ## How Armor Works
 
+### Harden
+
 Armor keeps your and your team’s private keys off device. Choose Armor when Dotenvx asks where to store the private key.
 
 ```console
@@ -28,6 +30,8 @@ $ dotenvx encrypt
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
+### Grant
+
 The private key is stored securely in Armor. Invite your teammates to Armor, granting them access.
 
 ```console
@@ -36,6 +40,8 @@ $ dotenvx armor invite --email teammate@example.com
 {: copy="dotenvx armor invite --email teammate@example.com"}
 
 Grant decryption, not possession: teammates can decrypt when authorized without keeping a private key file on their devices.
+
+### Audit
 
 Everything else works as usual.
 

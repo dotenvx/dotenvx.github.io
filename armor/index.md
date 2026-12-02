@@ -28,7 +28,14 @@ $ dotenvx encrypt
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
-The private key is stored securely in Armor rather than locally in .env.keys.
+The private key is stored securely in Armor.
+
+Invite teammates to your Armor team to give them access.
+
+```console
+$ dotenvx armor invite --email teammate@example.com
+```
+{: copy="dotenvx armor invite --email teammate@example.com"}
 
 Run your app as usual:
 

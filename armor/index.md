@@ -41,7 +41,7 @@ $ dotenvx armor invite --email teammate@example.com
 
 ### Audit
 
-Dotenvx authenticates to Armor, retrieves the key subject to its access settings, and decrypts configuration before starting your app.
+Dotenvx authenticates to Armor, retrieves the key subject to its access settings, and decrypts configuration before starting your app. Armor records each key access request in an audit trail: who or what requested the key, when, and whether access succeeded.
 
 ```console
 $ dotenvx run -- npm start

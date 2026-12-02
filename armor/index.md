@@ -28,7 +28,7 @@ $ dotenvx encrypt
 ```
 {: .custody-prompt copy="dotenvx encrypt"}
 
-Your .env file is encrypted, and its private key is stored securely in Armor.
+The private key is stored securely in Armor rather than locally in .env.keys.
 
 Run your app as usual:
 

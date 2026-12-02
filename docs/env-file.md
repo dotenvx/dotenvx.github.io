@@ -199,6 +199,17 @@ DATABASE_URL="postgres://$(whoami)@localhost/my_database"
 
 More recently, dotenvx pioneered encryption support for .env files. Built by the same creator as dotenv, it extends the familiar format with ciphertext values and asymmetric key pairs: a public key encrypts values, and a separate private key decrypts them.
 
+Already using .env? Encrypt it without changing how your app reads configuration.
+
+```console
+$ dotenvx encrypt
+```
+{: copy="dotenvx encrypt"}
+
+Load the encrypted file with Dotenvx at runtime. Your app still reads its configuration from environment variables.
+
+[Encrypt your first .env →]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Env Reference Quickstart link"}
+
 [Learn more about the encrypted .env format →](/docs/encrypted-env-file/)
 
 ## History

@@ -65,6 +65,10 @@ Armor can record a `cli/run` event when Dotenvx finishes preparing the environme
 
 [Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
 
+</div>
+
+<div markdown="block">
+
 ## Keys Off-Device
 
 Managed key custody, with access you control.
@@ -75,10 +79,6 @@ Dotenvx encrypts your .env values locally. The encrypted file and its public key
 
 At startup, Dotenvx authenticates to Armor. If the request is authorized, it retrieves the private key and decrypts the file locally, in memory. Armor can require approval before releasing the key, logs each request, and lets you revoke future access.
 {: .design-paragraph}
-
-</div>
-
-<div markdown="block">
 
 ---
 

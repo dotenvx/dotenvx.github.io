@@ -3,6 +3,7 @@ title: About
 description: "We built dotenv. Now we’re securing it."
 permalink: /about/
 main_layout: two-columns
+keep_description_period: true
 ---
 
 > {{ page.description }}

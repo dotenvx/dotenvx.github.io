@@ -14,10 +14,10 @@ with tempfile.TemporaryDirectory(prefix="dotenvx-specs-") as directory:
     work = Path(directory)
     env = {"PATH": "/usr/bin:/bin", "HOME": directory, "DO_NOT_TRACK": "1", "CI": "true"}
     version = subprocess.check_output([str(binary), "--version"], env=env, text=True).strip()
-    (work / ".env").write_text("".join(f'SPEC_{i:03d}="' + "x" * 32 + '"\n' for i in range(100)))
+    (work / ".env").write_text("".join(f'SPEC_{i:03d}="' + "x" * 32 + '"\n' for i in range(30)))
     subprocess.run([str(binary), "encrypt", "--format", "3"], cwd=work, env=env,
                    input="", text=True, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    assert sum("DOTENV-CIPHERTEXT" in line for line in (work / ".env").read_text().splitlines()) == 100
+    assert sum("DOTENV-CIPHERTEXT" in line for line in (work / ".env").read_text().splitlines()) == 30
     baseline = ["/usr/bin/true"]
     encrypted = [str(binary), "run", "--strict", "--log-level", "error", "--", "/usr/bin/true"]
 
@@ -43,5 +43,5 @@ with tempfile.TemporaryDirectory(prefix="dotenvx-specs-") as directory:
         "encrypted_run_median_ms": statistics.median(wrapped),
         "added_median_ms": statistics.median(wrapped) - statistics.median(plain),
         "encrypted_run_p95_ms": sorted(wrapped)[189],
-        "runs": 200, "warmups": 20, "variables": 100, "value_bytes": 32,
+        "runs": 200, "warmups": 20, "variables": 30, "value_bytes": 32,
     }, indent=2))

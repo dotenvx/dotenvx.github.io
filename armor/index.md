@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Hardened Dotenvx"
 social_title: "Dotenvx Armor · Hardened Dotenvx"
-description: "Hardened Dotenvx—with private keys off device and under guard. Add managed key custody, team access, human approvals, and audit logs to Dotenvx."
+description: "Hardened Dotenvx–with private keys off device and under guard. Add managed key custody, team access, human approvals, and audit logs to Dotenvx."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: columns
@@ -11,7 +11,7 @@ main_layout: columns
 
 <div markdown="block">
 
-> Hardened Dotenvx—off-device keys, controls for teams and agents.
+> Hardened Dotenvx–off-device keys, controls for teams and agents.
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 

@@ -173,35 +173,7 @@ App listening on port 80
 
 {{ home_usage_section | strip }}
 
-## Technical Specs
 
-{% assign specs = site.data.technical_specs %}
-{% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
-{% assign sdk_languages = sdk_page.sdk_languages | where_exp: 'language', 'language.slug != "nextjs"' %}
-
-<table class="main-data-table home-tech-specs">
-  <thead><tr><th scope="col">Spec</th><th scope="col">Value</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">File size</th><td>{{ specs.binary_bytes | divided_by: 1000000.0 | round: 2 }} MB</td></tr>
-    <tr><th scope="row">Load · {{ specs.variables }} keys</th><td>{{ specs.encrypted_run_median_ms | round: 1 }} ms</td></tr>
-    <tr><th scope="row">Overhead</th><td>{{ specs.added_median_ms | round: 1 }} ms</td></tr>
-    <tr><th scope="row">SDK languages</th><td><a href="{{ '/docs/sdk/' | relative_url }}">{{ sdk_languages.size }}</a></td></tr>
-    <tr><th scope="row">Cipher</th><td>AES-256-GCM</td></tr>
-    <tr><th scope="row">Curve</th><td>secp256k1 · 256 bits</td></tr>
-  </tbody>
-</table>
-
-{{ specs.release }} · {{ specs.platform }}
-{: .main-table-note}
-
-<details class="home-tech-specs-method" markdown="block">
-<summary>Measurement details</summary>
-
-{{ specs.os }}, {{ specs.cpu }} (shared cloud machine). Medians of {{ specs.runs }} runs after {{ specs.warmups }} warmups; {{ specs.variables }} encrypted variables with {{ specs.value_bytes }}-byte values, local .env.keys custody, logging disabled. Load time includes CLI startup, local decryption, environment injection, and executing /usr/bin/true. Overhead subtracts the median for /usr/bin/true alone. These are warm-cache measurements; hardware and workload affect results. File size is the uncompressed executable; MB = 1,000,000 bytes. Measured {{ specs.measured_on }}.
-
-[Benchmark script](https://github.com/dotenvx/dotenvx.github.io/blob/main/scripts/benchmark-cli-specs.py) · [CLI binary]({{ specs.download_url }}) · [Encryption format]({{ '/docs/encrypted-env-file/' | relative_url }})
-
-</details>
 
 </div>
 
@@ -263,6 +235,36 @@ You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#cus
 
 Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
 {: .design-paragraph}
+
+## Technical Specs
+
+{% assign specs = site.data.technical_specs %}
+{% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
+{% assign sdk_languages = sdk_page.sdk_languages | where_exp: 'language', 'language.slug != "nextjs"' %}
+
+<table class="main-data-table home-tech-specs">
+  <thead><tr><th scope="col">Spec</th><th scope="col">Value</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">File size</th><td>{{ specs.binary_bytes | divided_by: 1000000.0 | round: 2 }} MB</td></tr>
+    <tr><th scope="row">Load · {{ specs.variables }} keys</th><td>{{ specs.encrypted_run_median_ms | round: 1 }} ms</td></tr>
+    <tr><th scope="row">Overhead</th><td>{{ specs.added_median_ms | round: 1 }} ms</td></tr>
+    <tr><th scope="row">SDK languages</th><td><a href="{{ '/docs/sdk/' | relative_url }}">{{ sdk_languages.size }}</a></td></tr>
+    <tr><th scope="row">Cipher</th><td>AES-256-GCM</td></tr>
+    <tr><th scope="row">Curve</th><td>secp256k1 · 256 bits</td></tr>
+  </tbody>
+</table>
+
+{{ specs.release }} · {{ specs.platform }}
+{: .main-table-note}
+
+<details class="home-tech-specs-method" markdown="block">
+<summary>Measurement details</summary>
+
+{{ specs.os }}, {{ specs.cpu }} (shared cloud machine). Medians of {{ specs.runs }} runs after {{ specs.warmups }} warmups; {{ specs.variables }} encrypted variables with {{ specs.value_bytes }}-byte values, local .env.keys custody, logging disabled. Load time includes CLI startup, local decryption, environment injection, and executing /usr/bin/true. Overhead subtracts the median for /usr/bin/true alone. These are warm-cache measurements; hardware and workload affect results. File size is the uncompressed executable; MB = 1,000,000 bytes. Measured {{ specs.measured_on }}.
+
+[Benchmark script](https://github.com/dotenvx/dotenvx.github.io/blob/main/scripts/benchmark-cli-specs.py) · [CLI binary]({{ specs.download_url }}) · [Encryption format]({{ '/docs/encrypted-env-file/' | relative_url }})
+
+</details>
 
 </div>
 

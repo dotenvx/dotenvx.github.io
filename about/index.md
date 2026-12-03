@@ -1,6 +1,6 @@
 ---
 title: About
-description: "From a simple .env file to secrets built for the age of agents."
+description: "We built dotenv. Now we’re securing it."
 permalink: /about/
 main_layout: two-columns
 ---

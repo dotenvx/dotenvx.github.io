@@ -49,17 +49,16 @@ $ dotenvx run -- npm start
 ```
 {: copy="dotenvx run -- npm start"}
 
-After the command completes, Armor can show a `cli/run` event like this:
+Armor can record a `cli/run` event when Dotenvx finishes preparing the environment, before your app starts. Here’s a simplified event:
 
 ```json
 {
-  "phase": "complete",
-  "options": {
-    "envFile": [".env"]
-  },
-  "exit_code": 0,
-  "team_slug": "example-team",
-  "duration_ms": 240
+  "name": "cli/run",
+  "occurred_at": "2026-12-03T00:00:00Z",
+  "outcome": "success",
+  "metadata": {
+    "phase": "complete"
+  }
 }
 ```
 {: copy="false"}

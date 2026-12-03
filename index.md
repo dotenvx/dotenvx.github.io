@@ -186,8 +186,6 @@ App listening on port 80
     <tr><th scope="row">Load 100 encrypted variables</th><td>{{ specs.encrypted_run_median_ms | round: 1 }} ms</td></tr>
     <tr><th scope="row">Added startup time</th><td>{{ specs.added_median_ms | round: 1 }} ms</td></tr>
     <tr><th scope="row">SDK languages</th><td><a href="{{ '/docs/sdk/' | relative_url }}">{{ sdk_languages.size }}</a></td></tr>
-    <tr><th scope="row">Operating systems</th><td>3 · Linux, macOS, Windows</td></tr>
-    <tr><th scope="row">Node.js / Python required by CLI</th><td>0</td></tr>
     <tr><th scope="row">Encryption</th><td>AES-256-GCM</td></tr>
     <tr><th scope="row">Key curve</th><td>secp256k1 · 256 bits</td></tr>
   </tbody>

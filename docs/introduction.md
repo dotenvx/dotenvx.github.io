@@ -15,6 +15,8 @@ redirect_from:
 
 <div markdown="block">
 
+<p><img class="main-image" src="{{ '/docs.png' | relative_url }}" alt="Dotenvx whitepaper on reducing secrets risk with cryptographic separation" width="768" height="307"></p>
+
 - [Install]({{ '/docs/install/' | relative_url }})
 - [Quickstart]({{ '/docs/quickstart/' | relative_url }})
 - [Custody]({{ '/docs/custody/' | relative_url }})

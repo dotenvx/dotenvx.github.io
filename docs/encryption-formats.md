@@ -319,6 +319,17 @@ Moving to ML-KEM requires generating a new keypair and actually re-encrypting va
 
 Previously committed ciphertext remains protected by its original algorithm.
 
+### Armor Enclaved provisioning (rc4)
+{: #mlkem768-armor-enclave}
+
+ML-KEM-768 is not limited to local .env.keys custody. Support for the Armor **Enclaved** provisioning flow is targeted for the CLI and Node **3.0.0-rc4** releases; these client changes are not included in **3.0.0-rc3**.
+
+In this flow, the client sends the selected algorithm to Armor when requesting a keypair for the chosen platform. It checks the returned public key’s declared algorithm and rejects a different algorithm with `ALGORITHM_MISMATCH` before encrypting the file.
+
+Enclaved provisioning places the private key in the selected platform’s secret store and returns the public key for local encryption. The running app then decrypts locally using its platform-provided private key. This is distinct from Armor’s server-side decryption feature and does not imply that every remote or native custody path supports new ML-KEM keys.
+
+See [ML-KEM-768 with Armor](/docs/custody/armor/#mlkem768-enclaved-keys) and the [Heroku Enclaved walkthrough](/docs/custody/armor/heroku/#mlkem768-enclaved-keys). Existing secp256k1 flows and the requirement to re-encrypt when changing algorithms remain unchanged.
+
 ### Open decisions
 {: #mlkem768-open-decisions}
 

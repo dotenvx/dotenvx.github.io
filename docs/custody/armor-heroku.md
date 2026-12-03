@@ -220,6 +220,20 @@ $ dotenvx encrypt -f .env.production
 
 Choose **Armor**, then **Enclaved**, select the Heroku connection and the exact app, and use DOTENV_PRIVATE_KEY_PRODUCTION as the key name. The provisioner generates a new keypair, writes the private key into that app's config vars, and returns the public key used to encrypt the file. Do not reuse an Armored ciphertext file with a different new key. Commit the resulting encrypted file and rebuild the image.
 
+### ML-KEM-768 Enclaved Keys
+{: #mlkem768-enclaved-keys}
+
+ML-KEM-768 Enclaved provisioning is targeted for CLI and Node **3.0.0-rc4**. These changes are not in rc3. For a fresh plaintext .env.production, replace the encryption command above with:
+
+```console
+$ dotenvx encrypt -f .env.production --algo mlkem768
+```
+{: copy="dotenvx encrypt -f .env.production --algo mlkem768"}
+
+Make the same **Armor → Enclaved → Heroku** selections. The client sends the requested algorithm to Armor and rejects a returned key with a different algorithm using `ALGORITHM_MISMATCH`. The new private key is provisioned into the selected app’s config vars; it is not restricted to a local .env.keys file. This does not change the local decryption and startup behavior described below.
+
+### Run with the provisioned key
+
 Replace start.sh with this entrypoint for the Enclaved app:
 
 ```shell

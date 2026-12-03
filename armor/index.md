@@ -13,6 +13,8 @@ main_layout: columns
 
 > Hardened Dotenvx–off-device keys, controls for teams and agents.
 
+<p><img class="main-image" src="{{ '/dotenvx-armor-banner.png' | relative_url }}" alt="Armored Keys" width="1960" height="520"></p>
+
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
 ## How Armor Works

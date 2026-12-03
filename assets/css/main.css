@@ -236,12 +236,19 @@ body:not(.main-has-subnav) > .main-header {
   .main-section-columns > div:nth-child(2) { grid-area: design; }
   .main-section-columns > div:nth-child(3) { grid-area: custody; }
   .main-section-columns > div { position: relative; }
-  .main-section-columns > div:nth-child(even)::before {
+  .main-section-columns > div:nth-child(even)::before,
+  .main-section-columns--home > div:nth-child(3)::before {
     content: "";
     position: absolute;
     inset-block: 0;
     inset-inline-start: calc(var(--main-column-gap) / -2);
     border-inline-start: 1px solid var(--line);
+  }
+}
+
+@media screen and (min-width: 1000px) and (max-width: 1535px) {
+  .main-section-columns--home {
+    grid-template-areas: "usage design" "usage custody";
   }
 }
 

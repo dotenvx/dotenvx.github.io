@@ -148,7 +148,7 @@ App listening on port 80
 
 
 
-<div class="main-section-columns" markdown="block">
+<div class="main-section-columns main-section-columns--home" markdown="block">
 
 <div markdown="block">
 

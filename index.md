@@ -236,7 +236,7 @@ You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#cus
 Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
 {: .design-paragraph}
 
-## Technical Specs
+## Performance
 
 {% assign specs = site.data.technical_specs %}
 {% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}

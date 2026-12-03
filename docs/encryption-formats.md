@@ -212,20 +212,31 @@ For environment-specific files, use the corresponding suffix on the key variable
 ## ML-KEM-768 — proposed
 {: #mlkem768-proposed}
 
-**Upcoming proposal.** This section describes a planned post-quantum suite, not a final wire-format specification. Key and payload encoding, key identifier derivation and length, and authentication of envelope metadata remain open decisions.
+**Upcoming proposal.** This section records the agreed envelope, encoding, key identifier, cryptography, and CLI-selection decisions for a planned post-quantum suite. It is not a statement of currently available support. Envelope-header authentication through additional authenticated data (AAD) remains an open design decision.
 
-Dotenvx’s upcoming post-quantum encryption suite uses **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**.
+Dotenvx’s upcoming post-quantum encryption suite uses `ecies-post-quantum`: **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**, with a 16-byte nonce and a 16-byte authentication tag.
 
 It is a standalone post-quantum suite. It does not combine ML-KEM with secp256k1.
 
 The proposed envelope identifies the format version and algorithms explicitly:
 
 ```text
-DOTENV-PUBLIC-KEY-3-MLKEM768-<public-key>
-DOTENV-PRIVATE-KEY-3-MLKEM768-<private-key>
-DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<payload>
+DOTENV-PUBLIC-KEY-3-MLKEM768-<base64-public-key>
+DOTENV-PRIVATE-KEY-3-MLKEM768-<base64-seed>
+DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<base64-payload>
 ```
 {: copy="false"}
+
+### Encoding
+{: #mlkem768-encoding}
+
+All three ML-KEM envelope payloads use **canonical standard Base64 (RFC 4648)**: the `A–Z`, `a–z`, `0–9`, `+`, and `/` alphabet, required `=` padding where applicable, and no whitespace. This is not Base64url. Canonical encoding uses zero-valued unused pad bits.
+
+| Envelope | Bytes encoded as Base64 |
+| --- | --- |
+| Public key | The complete 1,184-byte ML-KEM-768 encapsulation key. |
+| Private key | The 64-byte seed, not the 2,400-byte expanded private key. |
+| Ciphertext | The library’s complete binary payload, unchanged. |
 
 ### Public and private keys
 {: #mlkem768-keys}
@@ -234,11 +245,11 @@ The public key contains the ML-KEM-768 encapsulation key. It can be shared and c
 
 The private-key envelope stores a **64-byte seed**. Dotenvx deterministically expands this seed into the full ML-KEM private key when loading it. The seed is sufficient to decrypt and must be protected as private-key material.
 
-There is no `-SEED` suffix: the seed representation is defined by this proposed envelope format. The exact text encoding of the key material is still to be frozen.
+There is no `-SEED` suffix: the format specification defines the seed representation. The private-key payload is the canonical Base64 encoding of the seed.
 
 ```dotenv
 # .env
-DOTENV_PUBLIC_KEY="DOTENV-PUBLIC-KEY-3-MLKEM768-<public-key>"
+DOTENV_PUBLIC_KEY="DOTENV-PUBLIC-KEY-3-MLKEM768-<base64-public-key>"
 ```
 {: copy="false"}
 
@@ -246,16 +257,25 @@ Stored separately, for example in .env.keys:
 
 ```dotenv
 # .env.keys
-DOTENV_PRIVATE_KEY="DOTENV-PRIVATE-KEY-3-MLKEM768-<private-key>"
+DOTENV_PRIVATE_KEY="DOTENV-PRIVATE-KEY-3-MLKEM768-<base64-seed>"
 ```
 {: copy="false"}
+
+### Recipient key identifier
+{: #mlkem768-kid}
+
+`<kid>` is the **first 10 characters of the canonical Base64 public-key payload**. Exclude the `DOTENV-PUBLIC-KEY-3-MLKEM768-` envelope prefix and any custody hints before selecting those characters.
+
+Preserve case: Base64 key identifiers are **case-sensitive**. The identifier is not a hash of the public key, and it is not extended to 32 characters.
+
+The KID is a recipient lookup hint, not a unique identity or an authentication check. Matching a KID does not establish that a key is the correct recipient key; authenticated decryption must still succeed.
 
 ### Encrypted values
 {: #mlkem768-values}
 
-Each encryption produces a fresh ML-KEM encapsulation and shared secret. The proposed construction uses that 32-byte shared secret directly as the AES-256-GCM key.
+Each encryption produces a fresh ML-KEM encapsulation and shared secret. The selected `ecies-post-quantum` construction uses that 32-byte shared secret directly as the AES-256-GCM key.
 
-The proposed payload contains:
+Base64-encode the library’s payload unchanged. Its binary layout is:
 
 ```text
 ML-KEM encapsulation ciphertext
@@ -268,43 +288,52 @@ ML-KEM encapsulation ciphertext
 The AES key is not stored in the payload. The recipient’s private key recovers it through ML-KEM decapsulation.
 
 ```dotenv
-HELLO="DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<payload>"
+HELLO="DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<base64-payload>"
 ```
 {: copy="false"}
 
-`<kid>` identifies the recipient public key; its derivation and length are not yet settled. `AES256GCM` denotes AES-256-GCM with the suite’s fixed 16-byte nonce and 16-byte tag, matching the nonce and tag lengths of Dotenvx’s existing secp256k1 suite.
+`AES256GCM` denotes AES-256-GCM with the suite’s fixed 16-byte nonce and 16-byte tag, matching the nonce and tag lengths of Dotenvx’s existing secp256k1 suite. Keep the algorithm name `AES256GCM`; do not add a `16` suffix.
+
+Whether envelope metadata is authenticated through AAD is still open. The agreed payload layout does not settle that question.
 
 ### Sizes
 {: #mlkem768-sizes}
 
-| Component | Raw size |
-| --- | ---: |
-| Public key | 1,184 bytes |
-| Stored private seed | 64 bytes |
-| Expanded private key | 2,400 bytes |
-| Ciphertext overhead per value | 1,120 bytes |
+| Component | Raw size | Envelope representation |
+| --- | ---: | --- |
+| Public key | 1,184 bytes | 1,580 Base64 characters, including one `=`. |
+| Stored private seed | 64 bytes | 88 Base64 characters, including two `=` characters. |
+| Expanded private key | 2,400 bytes | Derived from the seed; not serialized in the envelope. |
+| Ciphertext overhead per value | 1,120 bytes | Included in the complete payload before Base64 encoding. |
 
 The overhead consists of a 1,088-byte ML-KEM encapsulation ciphertext, a 16-byte nonce, and a 16-byte authentication tag.
 
-Encrypting `World`, a five-byte UTF-8 value, produces **1,125 payload bytes**, or **1,500 Base64 characters** if encoded with padded Base64, before the envelope prefix and key identifier. The final payload encoding remains an open decision.
+Encrypting `World`, a five-byte UTF-8 value, produces **1,125 payload bytes**, or **1,500 Base64 characters**, before the envelope prefix and key identifier. That payload needs no padding because its byte length is divisible by three.
 
 ### Compatibility and migration
 {: #mlkem768-migration}
 
-The existing secp256k1 envelopes retain their meaning. Moving to ML-KEM requires generating a new keypair and re-encrypting values; changing an envelope prefix alone does not convert existing encryption.
+The existing secp256k1 envelopes retain their meaning and encoding: private key hexadecimal, public key hexadecimal, and ciphertext payload Base64. Their existing KID rule remains unchanged. In particular, the [format 3 secp256k1 KID](#format-3-ciphertext) remains the first 10 hexadecimal characters of the compressed public key, with its existing case-insensitive comparison. The ML-KEM suite instead uses Base64 for all three payloads and case-sensitive Base64 KIDs.
+
+Moving to ML-KEM requires generating a new keypair and actually re-encrypting values; changing an envelope prefix alone does not convert existing encryption.
 
 Previously committed ciphertext remains protected by its original algorithm.
 
 ### Open decisions
 {: #mlkem768-open-decisions}
 
-Before publishing a final wire-format specification, the following details need to be frozen:
+Encoding, KID derivation and length, payload layout, algorithm names, and the CLI-selection flag above are agreed decisions within this proposed/upcoming format.
 
-- Key and payload encoding.
-- Key identifier derivation and length.
-- Whether envelope metadata is authenticated as additional authenticated data (AAD).
+**Remaining open question:** whether envelope-header metadata is authenticated as additional authenticated data (AAD), and, if so, which bytes are included. Do not assume either that the headers are authenticated or that they are excluded.
 
 ### Proposed CLI selection
 {: #mlkem768-cli}
 
-The starting proposal is `--algorithm mlkem768`, separate from `--format 3`: the algorithm selects the cryptography, while the format selects its representation. Encryption would then follow the public key’s declared algorithm. This flag design is under discussion, not a documented available CLI option.
+The agreed algorithm-selection flag is **`--algo`**. The proposed key-generation usage is:
+
+```text
+dotenvx keypair --algo mlkem768
+```
+{: copy="false"}
+
+Keep algorithm selection separate from envelope-format selection: `--algo mlkem768` selects the cryptography, while `--format 3` selects its representation. Encryption would then follow the public key’s declared algorithm. The flag choice is agreed for this proposal; the example does not claim currently available CLI support.

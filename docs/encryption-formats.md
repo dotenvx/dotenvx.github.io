@@ -1,12 +1,14 @@
 ---
 title: Encryption Formats
-description: "Complete specifications for Dotenvx Classic and 3 private keys, public keys, and ciphertext."
+description: "Specifications for Dotenvx Classic and 3 keys and ciphertext, plus the proposed upcoming ML-KEM-768 suite."
 permalink: /docs/encryption-formats/
 ---
 
 Dotenvx has two supported encryption formats: [Classic](#classic) and [3](#3). Each defines a private key, a public key, and a ciphertext envelope. Both use secp256k1 ECIES with HKDF-SHA256 and AES-256-GCM. Format 3 adds explicit version and algorithm identifiers and a recipient key identifier; its binary encryption payload is the same as Classic.
 
 This reference describes the formats implemented by Dotenvx 3. For file usage, see [.env (encrypted)](/docs/encrypted-env-file/) and [.env.keys](/docs/env-keys-file/).
+
+The upcoming [ML-KEM-768 suite](#mlkem768-proposed) is documented separately below as a proposal. Its wire format is not final.
 
 ## Classic
 {: #classic}
@@ -206,3 +208,103 @@ A missing private key, an invalid scalar or point, malformed Base64 or payload, 
 The encryption format describes the serialized key and ciphertext values. The surrounding file remains the ordinary [.env format](/docs/env-file/). Store the public key in `DOTENV_PUBLIC_KEY`, ciphertext in each encrypted variable's value, and the private key separately as `DOTENV_PRIVATE_KEY`, for example in [.env.keys](/docs/env-keys-file/).
 
 For environment-specific files, use the corresponding suffix on the key variable names: `.env.production` uses `DOTENV_PUBLIC_KEY_PRODUCTION` and `DOTENV_PRIVATE_KEY_PRODUCTION`. These variable names and file conventions do not change the serialized encryption format.
+
+## ML-KEM-768 — proposed
+{: #mlkem768-proposed}
+
+**Upcoming proposal.** This section describes a planned post-quantum suite, not a final wire-format specification. Key and payload encoding, key identifier derivation and length, and authentication of envelope metadata remain open decisions.
+
+Dotenvx’s upcoming post-quantum encryption suite uses **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**.
+
+It is a standalone post-quantum suite. It does not combine ML-KEM with secp256k1.
+
+The proposed envelope identifies the format version and algorithms explicitly:
+
+```text
+DOTENV-PUBLIC-KEY-3-MLKEM768-<public-key>
+DOTENV-PRIVATE-KEY-3-MLKEM768-<private-key>
+DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<payload>
+```
+{: copy="false"}
+
+### Public and private keys
+{: #mlkem768-keys}
+
+The public key contains the ML-KEM-768 encapsulation key. It can be shared and committed alongside encrypted environment variables.
+
+The private-key envelope stores a **64-byte seed**. Dotenvx deterministically expands this seed into the full ML-KEM private key when loading it. The seed is sufficient to decrypt and must be protected as private-key material.
+
+There is no `-SEED` suffix: the seed representation is defined by this proposed envelope format. The exact text encoding of the key material is still to be frozen.
+
+```dotenv
+# .env
+DOTENV_PUBLIC_KEY="DOTENV-PUBLIC-KEY-3-MLKEM768-<public-key>"
+```
+{: copy="false"}
+
+Stored separately, for example in .env.keys:
+
+```dotenv
+# .env.keys
+DOTENV_PRIVATE_KEY="DOTENV-PRIVATE-KEY-3-MLKEM768-<private-key>"
+```
+{: copy="false"}
+
+### Encrypted values
+{: #mlkem768-values}
+
+Each encryption produces a fresh ML-KEM encapsulation and shared secret. The proposed construction uses that 32-byte shared secret directly as the AES-256-GCM key.
+
+The proposed payload contains:
+
+```text
+ML-KEM encapsulation ciphertext
+  || 16-byte nonce
+  || 16-byte authentication tag
+  || encrypted value
+```
+{: copy="false"}
+
+The AES key is not stored in the payload. The recipient’s private key recovers it through ML-KEM decapsulation.
+
+```dotenv
+HELLO="DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<payload>"
+```
+{: copy="false"}
+
+`<kid>` identifies the recipient public key; its derivation and length are not yet settled. `AES256GCM` denotes AES-256-GCM with the suite’s fixed 16-byte nonce and 16-byte tag, matching the nonce and tag lengths of Dotenvx’s existing secp256k1 suite.
+
+### Sizes
+{: #mlkem768-sizes}
+
+| Component | Raw size |
+| --- | ---: |
+| Public key | 1,184 bytes |
+| Stored private seed | 64 bytes |
+| Expanded private key | 2,400 bytes |
+| Ciphertext overhead per value | 1,120 bytes |
+
+The overhead consists of a 1,088-byte ML-KEM encapsulation ciphertext, a 16-byte nonce, and a 16-byte authentication tag.
+
+Encrypting `World`, a five-byte UTF-8 value, produces **1,125 payload bytes**, or **1,500 Base64 characters** if encoded with padded Base64, before the envelope prefix and key identifier. The final payload encoding remains an open decision.
+
+### Compatibility and migration
+{: #mlkem768-migration}
+
+The existing secp256k1 envelopes retain their meaning. Moving to ML-KEM requires generating a new keypair and re-encrypting values; changing an envelope prefix alone does not convert existing encryption.
+
+Previously committed ciphertext remains protected by its original algorithm.
+
+### Open decisions
+{: #mlkem768-open-decisions}
+
+Before publishing a final wire-format specification, the following details need to be frozen:
+
+- Key and payload encoding.
+- Key identifier derivation and length.
+- Whether envelope metadata is authenticated as additional authenticated data (AAD).
+
+### Proposed CLI selection
+{: #mlkem768-cli}
+
+The starting proposal is `--algorithm mlkem768`, separate from `--format 3`: the algorithm selects the cryptography, while the format selects its representation. Encryption would then follow the public key’s declared algorithm. This flag design is under discussion, not a documented available CLI option.

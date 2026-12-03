@@ -173,6 +173,38 @@ App listening on port 80
 
 {{ home_usage_section | strip }}
 
+## Technical Specs
+
+{% assign specs = site.data.technical_specs %}
+{% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
+{% assign sdk_languages = sdk_page.sdk_languages | where_exp: 'language', 'language.slug != "nextjs"' %}
+
+<table class="main-data-table home-tech-specs">
+  <thead><tr><th scope="col">Specification</th><th scope="col">Value</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Binary · Linux x64</th><td>{{ specs.binary_bytes | divided_by: 1000000.0 | round: 2 }} MB</td></tr>
+    <tr><th scope="row">Load 100 encrypted variables</th><td>{{ specs.encrypted_run_median_ms | round: 1 }} ms</td></tr>
+    <tr><th scope="row">Added startup time</th><td>{{ specs.added_median_ms | round: 1 }} ms</td></tr>
+    <tr><th scope="row">SDK languages</th><td><a href="{{ '/docs/sdk/' | relative_url }}">{{ sdk_languages.size }}</a></td></tr>
+    <tr><th scope="row">Operating systems</th><td>3 · Linux, macOS, Windows</td></tr>
+    <tr><th scope="row">Node.js / Python required by CLI</th><td>0</td></tr>
+    <tr><th scope="row">Encryption</th><td>AES-256-GCM</td></tr>
+    <tr><th scope="row">Key curve</th><td>secp256k1 · 256 bits</td></tr>
+  </tbody>
+</table>
+
+CLI {{ specs.release }} · Linux x64. MB = 1,000,000 bytes. Timings are medians from a shared cloud machine.
+{: .main-table-note}
+
+<details class="home-tech-specs-method" markdown="block">
+<summary>Measurement details</summary>
+
+{{ specs.os }}, {{ specs.cpu }}. {{ specs.runs }} runs after {{ specs.warmups }} warmups; 100 encrypted variables with 32-byte values, local .env.keys custody, logging disabled. Load time includes CLI startup, local decryption, environment injection, and executing /usr/bin/true. Added startup time subtracts the median for /usr/bin/true alone. These are warm-cache measurements; hardware and workload affect results. Measured {{ specs.measured_on }}.
+
+[Benchmark script](https://github.com/dotenvx/dotenvx.github.io/blob/main/scripts/benchmark-cli-specs.py) · [CLI binary]({{ specs.download_url }}) · [Encryption format]({{ '/docs/encrypted-env-file/' | relative_url }})
+
+</details>
+
 </div>
 
 <div markdown="block" id="what-if-your-repo-is-breached">

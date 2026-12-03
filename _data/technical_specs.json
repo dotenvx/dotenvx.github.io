@@ -1,0 +1,17 @@
+{
+  "release": "3.0.0-rc2",
+  "binary_bytes": 9482832,
+  "baseline_median_ms": 0.6395105000000001,
+  "encrypted_run_median_ms": 18.2081045,
+  "added_median_ms": 17.568594,
+  "encrypted_run_p95_ms": 19.702714,
+  "runs": 200,
+  "warmups": 20,
+  "variables": 100,
+  "value_bytes": 32,
+  "platform": "Linux x64",
+  "os": "Debian 13",
+  "cpu": "AMD EPYC 9V74",
+  "measured_on": "2026-12-02",
+  "download_url": "https://install.dotenvx.com/install/releases/download/v3.0.0-rc2/dotenvx-3.0.0-rc2-linux-x86_64.tar.gz"
+}

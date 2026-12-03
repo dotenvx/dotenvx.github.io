@@ -219,7 +219,8 @@ body:not(.main-has-subnav) > .main-header {
 }
 
 /* Keep related prose and indexes together using the shared column breakpoints. */
-.main-section-columns { display: grid; gap: 32px; }
+.main-section-columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.main-section-columns > div { min-width: 0; }
 .main-section-columns > div > :first-child { margin-top: 0; }
 .main-section-columns > div > :last-child { margin-bottom: 0; }
 .main-column-content:has(> .main-section-columns) { column-count: auto; }

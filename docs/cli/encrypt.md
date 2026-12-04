@@ -23,6 +23,8 @@ options:
   href: "/docs/cli/encrypt-token/"
 - title: encrypt --with
   href: "/docs/cli/encrypt-with/"
+- title: encrypt --algo
+  href: "/docs/cli/encrypt/#algo"
 - title: encrypt --stdout
   href: "/docs/cli/encrypt-stdout/"
 - title: encrypt --no-create
@@ -109,6 +111,21 @@ mkdir recipient
 echo 'HELLO=second' > recipient/.env
 dotenvx encrypt -f recipient/.env --with \"$(dotenvx keypair DOTENV_PUBLIC_KEY)\"
 dotenvx get HELLO -f recipient/.env -fk .env.keys"}
+
+## `--algo`
+{: #algo}
+
+Requires Dotenvx 3.0
+{: .main-meta}
+
+Use `--algo mlkem768` to encrypt a fresh plaintext `.env` with experimental post-quantum encryption. New files default to `secp256k1`. This flag does not convert an already encrypted file.
+
+```sh
+echo 'HELLO=World' > .env
+dotenvx encrypt --algo mlkem768
+dotenvx get HELLO --strict --quiet
+# World
+```
 
 ## `--format`
 

@@ -90,23 +90,6 @@ Give teammates, agents, and workloads permission to decrypt without handing out 
 Require approval before a protected key is released, audit who requested it and when, and revoke future access when a teammate leaves or a workload is retired.
 {: .design-paragraph}
 
----
-
-## Security controls
-
-- **Key custody.** Move private keys off developer devices and into Armor.
-- **Team access.** Grant and revoke access for teammates and agents. Business adds rules for individual keys and secrets.
-- **Human approvals.** Require approval with Guard before a protected key can be used.
-- **Audit logs.** Inspect key-access requests, the credentials used, and their outcomes.
-- **API access.** Manage key access, Guard settings, and audit queries through the [Armor API]({{ '/docs/api/' | relative_url }}).
-- **Deployment options.** Use Armored Keys or provision Enclaved Keys into your platform’s secret store.
-
-### Investigate access
-
-An Armored key request produces a key-access event. Review when it happened, which key was requested, and whether access succeeded. For automation, the token prefix identifies the credential used.
-
-[Audit API reference →]({{ '/docs/api/' | relative_url }}#logs)
-
 </div>
 
 <div markdown="block">

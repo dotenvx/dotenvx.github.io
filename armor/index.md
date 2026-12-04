@@ -79,7 +79,7 @@ Here’s the corresponding `cli/run` event, simplified:
 
 <div markdown="block">
 
-## Keys Off-Device
+## Access, Not Possession
 
 Managed key custody, with access you control.
 {: .main-meta}

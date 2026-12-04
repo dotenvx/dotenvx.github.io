@@ -17,6 +17,9 @@ main_layout: columns
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
+Starting at $5
+{: .main-meta}
+
 ## How Armor Works
 
 ### Harden

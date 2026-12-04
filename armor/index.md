@@ -75,8 +75,6 @@ Here’s the corresponding `cli/run` event, simplified:
 ```
 {: copy="false"}
 
-[Full Armor custody guide →]({{ '/docs/custody/armor/' | relative_url }})
-
 </div>
 
 <div markdown="block">

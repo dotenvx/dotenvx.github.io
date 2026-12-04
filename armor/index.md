@@ -51,7 +51,7 @@ $ dotenvx run -- npm start
 ```
 {: copy="dotenvx run -- npm start"}
 
-Armor can record a `cli/run` event when Dotenvx finishes preparing the environment, before your app starts. Here’s a simplified event:
+Here’s a simplified event:
 
 ```json
 {

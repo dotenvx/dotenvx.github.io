@@ -90,25 +90,6 @@ Give teammates, agents, and workloads permission to decrypt without handing out 
 Require approval before a protected key is released, audit who requested it and when, and revoke future access when a teammate leaves or a workload is retired.
 {: .design-paragraph}
 
-</div>
-
-<div markdown="block">
-
-## Approve access.
-
-Enable Guard on a protected key to require human approval when it is requested. Review the command, device, and location before deciding.
-
-An example request:
-
-| Grant this decryption? | |
-| --- | --- |
-| Command | `dotenvx run -- npm start` |
-| Location | San Francisco, California |
-| Device | macOS |
-| Decision | Approve or deny |
-
-Guard puts an approval step between a request and access to the key. The app receives its configuration after authorized retrieval and decryption.
-
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Footer Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
 </div>

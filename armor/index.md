@@ -34,7 +34,7 @@ $ dotenvx encrypt
 
 ### Grant
 
-Grant decryption, not possession. Dotenvx retrieves private keys only when an authorized workflow needs them and uses them in memory. Developers, workloads, and agents can decrypt without keeping long-lived private keys on disk.
+Grant decryption, not possession. Dotenvx retrieves private keys only when an authorized user, agent, or workflow needs them. Decrypt without keeping long-lived private keys on disk.
 
 ```console
 $ dotenvx armor invite --email teammate@example.com

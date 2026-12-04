@@ -109,32 +109,6 @@ An example request:
 
 Guard puts an approval step between a request and access to the key. The app receives its configuration after authorized retrieval and decryption.
 
-## Questions before you buy
-
-### Is Armor a paid addition to Dotenvx?
-
-Yes. Dotenvx is free and open source. Add Armor for managed key custody, approvals, team access, and audit history.
-
-### Which plan do I need?
-
-Member includes unlimited keys, human approvals, and a 5-day trial. Business adds access rules for individual keys and secrets, automation tokens, and longer audit retention.
-
-[Compare plans →]({{ '/pricing/' | relative_url }})
-
-### Can I use it in production?
-
-Yes. An Armored workload uses an automation token to retrieve its key at startup. CI can build and publish an image containing encrypted configuration without receiving that private key. Automation tokens require Business.
-
-You can also provision an Enclaved Key into your platform’s secret store. Local decryption uses the platform-held key and does not produce a per-startup Armor approval or key-access event.
-
-[Deploy Armor on AWS ECS →]({{ '/docs/custody/armor/aws-ecs/' | relative_url }})
-
-### What happens if Armor is unavailable?
-
-An already-running app keeps its loaded environment. A new Armored process needs Armor to retrieve its key. With no other key source, `--strict` stops startup if retrieval fails. Plan Guard approval timing alongside deployments and restarts.
-
-Revoking access prevents future authorized retrievals. It does not erase keys copied earlier or secrets already loaded into a running process.
-
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Footer Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
 
 </div>

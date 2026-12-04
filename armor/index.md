@@ -43,6 +43,11 @@ $ dotenvx armor invite --email teammate@example.com
 
 ### Audit
 
+<style>
+.main pre.armor-audit-failure > code { color: light-dark(#b42318, #ff7b72); }
+.main pre.armor-audit-failure > code::first-line { color: var(--brand-ink); }
+</style>
+
 Armor records each key access request in an audit trail: who or what requested the key, when, and whether access succeeded.
 
 If Dotenvx can’t retrieve the key from Armor, strict mode stops the app before it starts.
@@ -51,7 +56,7 @@ If Dotenvx can’t retrieve the key from Armor, strict mode stops the app before
 $ dotenvx run --strict -- npm start
 ☠ [DECRYPTION_FAILED] could not decrypt DATABASE_URL. fix: [https://github.com/dotenvx/dotenvx/issues/757]
 ```
-{: copy="dotenvx run --strict -- npm start"}
+{: .armor-audit-failure copy="dotenvx run --strict -- npm start"}
 
 Here’s the corresponding `cli/run` event, simplified:
 
@@ -61,7 +66,7 @@ Here’s the corresponding `cli/run` event, simplified:
   "occurred_at": "2026-12-04T02:25:44Z",
   "outcome": "unsuccessful",
   "metadata": {
-    "phase": "complete"
+    ...
   }
 }
 ```

@@ -90,8 +90,6 @@ Give teammates, agents, and workloads permission to decrypt without handing out 
 Require approval before a protected key is released, audit who requested it and when, and revoke future access when a teammate leaves or a workload is retired.
 {: .design-paragraph}
 
-[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Footer Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
-
 </div>
 
 </div>

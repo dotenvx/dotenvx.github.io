@@ -84,10 +84,10 @@ Here’s the corresponding `cli/run` event, simplified:
 Managed key custody, with access you control.
 {: .main-meta}
 
-Dotenvx encrypts your .env values locally. The encrypted file and its public key stay with your code. Armor stores the matching private key separately, off developer devices.
+Give teammates, agents, and workloads permission to decrypt without handing out private key files. Your encrypted `.env` stays with your code. Armor holds the private key off-device.
 {: .design-paragraph}
 
-At startup, Dotenvx authenticates to Armor. If the request is authorized, it retrieves the private key and decrypts the file locally, in memory. Armor can require approval before releasing the key, logs each request, and lets you revoke future access.
+Require approval before a protected key is released, audit who requested it and when, and revoke future access when a teammate leaves or a workload is retired.
 {: .design-paragraph}
 
 ---

@@ -45,19 +45,21 @@ $ dotenvx armor invite --email teammate@example.com
 
 Armor records each key access request in an audit trail: who or what requested the key, when, and whether access succeeded.
 
-```console
-$ dotenvx run -- npm start
-⟐ injected env (3) from .env (031 F20) via Armor ⛨
-```
-{: copy="dotenvx run -- npm start"}
+If Dotenvx can’t retrieve the key from Armor, strict mode stops the app before it starts.
 
-Here’s a simplified event:
+```console
+$ dotenvx run --strict -- npm start
+☠ [DECRYPTION_FAILED] could not decrypt DATABASE_URL. fix: [https://github.com/dotenvx/dotenvx/issues/757]
+```
+{: copy="dotenvx run --strict -- npm start"}
+
+Here’s the corresponding `cli/run` event, simplified:
 
 ```json
 {
   "name": "cli/run",
-  "occurred_at": "2026-12-03T00:00:00Z",
-  "outcome": "success",
+  "occurred_at": "2026-12-04T02:25:44Z",
+  "outcome": "unsuccessful",
   "metadata": {
     "phase": "complete"
   }

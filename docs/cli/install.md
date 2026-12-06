@@ -30,12 +30,12 @@ global_options: true
 
 Use [--add](/docs/cli/install-add/) or [--remove](/docs/cli/install-remove/) to change features while preserving your current version and other installed features.
 
-Add Armor:
+Add 1Password:
 
 ```console
-$ dotenvx install --add armor
+$ dotenvx install --add 1password
 ```
-{: copy="dotenvx install --add armor"}
+{: copy="dotenvx install --add 1password"}
 
 Remove Armor:
 

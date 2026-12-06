@@ -627,7 +627,7 @@ body.overflow-hidden { overflow: hidden; }
 .main-pricing-plans > section > :last-child { margin-bottom: 0; }
 
 @media screen and (min-width: 800px) {
-  .main-pricing-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .main-pricing-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .main-pricing-comparison {

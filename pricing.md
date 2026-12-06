@@ -9,22 +9,6 @@ main_layout: wide
 Dotenvx is free. Add [Armor]({{ '/armor/' | relative_url }}) for off-device keys, access controls, and audit logs.
 
 <div class="main-pricing-plans" markdown="block">
-<section aria-labelledby="plan-user" markdown="block">
-
-## User
-{: #plan-user}
-
-**$0**
-
-Manage your own keys.
-
-- Encrypted `.env` files
-- CLI and SDKs
-- Local or password-manager key custody
-
-[Get started]({{ '/docs/quickstart/' | relative_url }})
-
-</section>
 <section aria-labelledby="plan-member" markdown="block">
 
 ## Member

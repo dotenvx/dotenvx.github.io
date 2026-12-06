@@ -48,7 +48,7 @@ For a custom installation, choose a [version](/docs/cli/install-version/) or [de
 
 ## --add
 
-Add a control to the current build. To add several controls, repeat --add or pass comma-separated feature IDs.
+Add a control to the current installation. To add several controls, repeat --add or pass comma-separated feature IDs.
 
 ```console
 $ dotenvx install --add 1password
@@ -57,7 +57,7 @@ $ dotenvx install --add 1password
 
 ## --remove
 
-Remove a feature from the current build. This example keeps the other features and the current version.
+Remove a feature from the current installation. This example keeps the other features and the current version.
 
 ```console
 $ dotenvx install --remove telemetry
@@ -66,7 +66,7 @@ $ dotenvx install --remove telemetry
 
 ## Add and remove controls together
 
-Use both flags in one request. This adds 1Password and removes telemetry from the resulting build.
+Use both flags in one request. This adds 1Password and removes telemetry from the resulting installation.
 
 ```console
 $ dotenvx install --add 1password --remove telemetry
@@ -96,22 +96,22 @@ $ dotenvx install --directory ./bin
 Choose the target operating system. When the target differs from your host, supply a separate destination directory.
 
 ```console
-$ dotenvx install --os linux --directory ./build/linux
+$ dotenvx install --os linux --directory ./bin/linux
 ```
-{: copy="dotenvx install --os linux --directory ./build/linux"}
+{: copy="dotenvx install --os linux --directory ./bin/linux"}
 
 ## --arch
 
-Choose the target architecture. Specify the operating system as well when preparing a build for a particular machine.
+Choose the target architecture. Specify the operating system as well when preparing an installation for a particular machine.
 
 ```console
-$ dotenvx install --os darwin --arch arm64 --directory ./build/darwin-arm64
+$ dotenvx install --os darwin --arch arm64 --directory ./bin/darwin-arm64
 ```
-{: copy="dotenvx install --os darwin --arch arm64 --directory ./build/darwin-arm64"}
+{: copy="dotenvx install --os darwin --arch arm64 --directory ./bin/darwin-arm64"}
 
 ## --id
 
-Resume an existing install request. Replace ins_YOUR_REQUEST_ID with its ID. The request already specifies the build, version, and platform.
+Resume an existing install request. Replace ins_YOUR_REQUEST_ID with its ID. The request already specifies the features, version, and platform.
 
 ```console
 $ dotenvx install --id ins_YOUR_REQUEST_ID --directory ./bin

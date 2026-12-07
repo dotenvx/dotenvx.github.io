@@ -29,17 +29,14 @@ Free. Open source. 25M installs a week.
 
 ## More
 
-**Dotenvx Backup** · $1  
-Lose your laptop, not your secrets. Your keys, backed up where only you can read them.  
-`dotenvx backup`
-
-**Dotenvx Custom**  
-Take only what you need. Built from primitives, built into your software.  
-`dotenvx custom --add 1password`
-
-**Dotenvx Armor**  
-Keys stay off laptops, and access ends when someone leaves. Heavy metal security for teams.  
-`dotenvx armor up`
+<table class="main-data-table">
+  <thead><tr><th scope="col">Product</th><th scope="col">Price</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Dotenvx Backup</th><td>$1</td></tr>
+    <tr><th scope="row">Dotenvx Custom</th><td>$10</td></tr>
+    <tr><th scope="row">Dotenvx Armor ⛨</th><td>$10</td></tr>
+  </tbody>
+</table>
 
 ---
 

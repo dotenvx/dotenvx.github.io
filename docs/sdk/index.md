@@ -10,20 +10,27 @@ redirect_from:
 sdk_languages:
   - label: Node.js
     slug: nodejs
+    registry_url: "https://www.npmjs.com/package/@dotenvx/dotenvx"
   - label: Next.js
     slug: nextjs
+    registry_url: "https://www.npmjs.com/package/@dotenvx/next-env"
     main_only: true
   - label: Python
     slug: python
+    registry_url: "https://pypi.org/project/python-dotenvx/"
   - label: Ruby
     slug: ruby
+    registry_url: "https://rubygems.org/gems/dotenvx"
   - label: Go
     slug: go
+    registry_url: "https://pkg.go.dev/github.com/dotenvx/dotenvx-go"
     main_only: true
   - label: Rust
     slug: rust
+    registry_url: "https://crates.io/crates/dotenvx-official"
   - label: PHP
     slug: php
+    registry_url: "https://packagist.org/packages/dotenvx/phpdotenvx"
     main_only: true
 ---
 

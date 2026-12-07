@@ -11,9 +11,11 @@ $ {{ cli.command }}
 {: #language-sdks}
 
 {% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
-{% include main-sdk-list.md languages=sdk_page.sdk_languages base="/docs/install/" %}
+{% include main-sdk-list.md languages=sdk_page.sdk_languages registry=true %}
 
 ## More ways to install
 {: #system-packages}
 
 - [Windows]({{ '/docs/install/windows/' | relative_url }})
+- [Homebrew](https://github.com/dotenvx/homebrew-brew)
+- [Docker](https://hub.docker.com/r/dotenv/dotenvx)

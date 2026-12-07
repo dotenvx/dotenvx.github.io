@@ -12,11 +12,11 @@ secrets_artifact: true
 
 You can manage the production private key yourself if your team's security model allows permanent copies on developer machines outside your deployment platform. Anyone who obtains a copy can decrypt your production secrets.
 
-Store the key locally and add it to your deployment environment instead of using Armor Enclaves.
+Store the key locally and add it to your deployment environment instead of using Armor.
 
 ## Encrypt for production
 
-Encrypt it. When prompted, choose **Classic (.env.keys)**.
+Encrypt it.
 
 ```console
 $ npx dotenvx encrypt -f .env.production

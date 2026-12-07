@@ -38,10 +38,6 @@ HELLO=""
 ```
 {: copy="false"}
 
-Requires the genexample build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-Core 3.0.0-rc2 requires the genexample feature even to display command help. The worked examples below use Dotenvx 2.38.2.
-
 ## Generate a template
 
 Run in an empty directory. Inspect the generated file to see the variable name with an empty value.
@@ -83,4 +79,4 @@ $ cat .env.example
 dotenvx genexample -f .env .env.production
 cat .env.example"}
 
-In 2.38.2, generating into an existing .env.example preserves existing assignments and their values, and appends missing names with empty values. Review existing template values before committing the file.
+Generating into an existing .env.example preserves existing assignments and their values, and appends missing names with empty values. Review existing template values before committing the file.

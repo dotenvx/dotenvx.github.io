@@ -45,7 +45,7 @@ Public variables are included at build time. Update your build script:
 ```
 {: label="package.json"}
 
-Give your build environment access to the production key. With an Enclaved Key, select the resource that runs the build when encrypting. Then run npm run build there.
+Give your build environment access to the production key. With an Armored Key, set DOTENVX_ARMOR_TOKEN there. Then run npm run build there.
 
 Changing a public value requires a new build. The main guide's start script continues to load server secrets at runtime.
 

@@ -48,11 +48,11 @@ HELLO="Secret"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody env-keys"}
 
-When prompted, choose **Classic (.env.keys)** and store the private key in .env.keys. Your .env contains encrypted values; .env.keys unlocks them.
+The --custody env-keys flag stores the private key in .env.keys. Your .env contains encrypted values; .env.keys unlocks them.
 
 ## Commit
 
@@ -152,13 +152,6 @@ $ docker compose --env-file .env.keys down
 
 ## Share
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ dotenvx install --add armor
-```
-{: copy="dotenvx install --add armor"}
-
 Share access with Dotenvx Armor ⛨
 
 Log in, armor your development key, and invite your teammate:
@@ -203,14 +196,14 @@ Create .env.production:
 HELLO="Production"
 ```
 
-Encrypt it with an Enclaved Key ◊:
+Encrypt it with an Armored Key ⛨:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dotenvx encrypt -f .env.production --custody armor"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your supported deployment service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name. Choose the resource running your container. For a self-managed Compose host without a supported connection, use the private-key alternative below.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor.
 
 Update the Dockerfile's COPY instruction:
 
@@ -228,10 +221,10 @@ services:
     image: hello-compose:production
     environment:
       DOTENV_FILE: .env.production
-      DOTENV_PRIVATE_KEY_PRODUCTION: ${DOTENV_PRIVATE_KEY_PRODUCTION:?Set DOTENV_PRIVATE_KEY_PRODUCTION}
+      DOTENVX_ARMOR_TOKEN: ${DOTENVX_ARMOR_TOKEN:?Set DOTENVX_ARMOR_TOKEN}
 ```
 
-Use this file on its own, rather than merging it with the development file. It needs only the production key.
+Use this file on its own, rather than merging it with the development file. It needs only the Armor token.
 
 Commit the encrypted file and application setup:
 
@@ -253,7 +246,7 @@ $ docker build -t hello-compose:production .
 
 For another host, publish this image to your registry and replace image in compose.production.yaml with that registry reference. Pin your base image and Dotenvx version or digest for repeatable releases.
 
-Make DOTENV_PRIVATE_KEY_PRODUCTION available to the process running Compose through your deployment platform's secret settings. A secret available only to the image builder will not reach the running app.
+Make DOTENVX_ARMOR_TOKEN available to the process running Compose through your deployment platform's secret settings. A secret available only to the image builder will not reach the running app.
 
 Start the service:
 
@@ -263,9 +256,9 @@ app-1  | Hello Production
 ```
 {: copy="docker compose -f compose.production.yaml up"}
 
-Compose passes the key to the container. DOTENV_FILE selects .env.production, and Dotenvx decrypts it at startup. Keep .env.keys off the image.
+Compose passes the Armor token to the container. DOTENV_FILE selects .env.production, and Dotenvx decrypts it at startup. Keep .env.keys off the image.
 
-For your own long-running server, use up -d. To remove the demo container and network, run docker compose -f compose.production.yaml down while the key is still available to Compose.
+For your own long-running server, use up -d. To remove the demo container and network, run docker compose -f compose.production.yaml down while the token is still available to Compose.
 
 [**Deploy with a private key** Alternative →](/docs/docker-compose/deploy-private-key/){: .side-path}
 
@@ -273,4 +266,4 @@ For your own long-running server, use up -d. To remove the demo container and ne
 
 ## Conclusion
 
-Your encrypted configuration travels with your image. Compose supplies the runtime key, and Dotenvx decrypts before your service starts.
+Your encrypted configuration travels with your image. Compose supplies the Armor token, and Dotenvx decrypts before your service starts.

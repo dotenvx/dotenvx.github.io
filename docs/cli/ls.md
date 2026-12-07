@@ -71,10 +71,6 @@ $ dotenvx ls --json > dotenv-files.json
 ```
 {: copy="dotenvx ls --json > dotenv-files.json"}
 
-Requires the ls build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-Core 3.0.0-rc2 requires the ls feature even to display command help. The worked examples below use Dotenvx 2.38.2.
-
 ## Search a directory
 
 Start in an empty directory. Pass the project directory to search its subdirectories. The listing shows paths.
@@ -99,7 +95,7 @@ $ dotenvx ls demo -f '.env.production'
 
 ## Exclude a filename (-ef)
 
-Exclude local overrides from the listing. The long spelling in 2.38.2 help is --exclude-env-file.
+Exclude local overrides from the listing.
 
 ```console
 $ dotenvx ls demo -ef '.env.local'

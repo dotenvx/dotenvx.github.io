@@ -21,8 +21,6 @@ $ dotenvx bitwarden up
 
 Requires the bitwarden build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
 
-The short flags below are available in Dotenvx 2.38.2. Its help spells the local key-file option --env-keys-file.
-
 ## --file (-f)
 
 Move the private key for a specific encrypted env file from the local key file into Bitwarden. This example selects the key for .env.staging.

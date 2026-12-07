@@ -75,12 +75,12 @@ $ dotenvx install --add 1password --remove telemetry
 
 ## --version
 
-Pin the version to install. Here RC2 is written to a separate directory.
+Pin the version to install. Here 3.0.0 is written to a separate directory.
 
 ```console
-$ dotenvx install --version 3.0.0-rc2 --directory ./bin
+$ dotenvx install --version 3.0.0 --directory ./bin
 ```
-{: copy="dotenvx install --version 3.0.0-rc2 --directory ./bin"}
+{: copy="dotenvx install --version 3.0.0 --directory ./bin"}
 
 ## --directory
 

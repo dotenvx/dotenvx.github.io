@@ -10,13 +10,13 @@ side_path_kind: Alternative
 secrets_artifact: true
 ---
 
-For a self-managed Compose host, encrypt .env.production and choose **Classic (.env.keys)**, storing the key in .env.keys:
+For a self-managed Compose host, encrypt .env.production and store the key in .env.keys:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody env-keys
 $ dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production
+{: copy="dotenvx encrypt -f .env.production --custody env-keys
 dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
 
 Set DOTENV_PRIVATE_KEY_PRODUCTION to the returned value in the environment running Compose. The production Compose file passes it to the container and selects .env.production.

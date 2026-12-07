@@ -20,7 +20,7 @@ For a static site, decrypt your production file while generating pages:
 ```
 {: label="package.json"}
 
-Make DOTENV_PRIVATE_KEY_PRODUCTION available to the build job. An Enclaved Key assigned only to your server does not automatically give that job access.
+Make DOTENV_PRIVATE_KEY_PRODUCTION available to the build job. With an Armored Key, set DOTENVX_ARMOR_TOKEN in the build job instead.
 
 ```console
 $ npm run generate

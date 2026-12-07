@@ -55,11 +55,11 @@ HELLO="Secret"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody env-keys"}
 
-When prompted, choose **Classic (.env.keys)** and store the key in .env.keys. The Rust SDK will read that file.
+The --custody env-keys flag stores the key in .env.keys. The Rust SDK will read that file.
 
 The value becomes ciphertext:
 
@@ -148,7 +148,7 @@ HELLO="Production"
 ```
 {: copy="HELLO=\"Production\""}
 
-Encrypt it. Choose **Classic (.env.keys)** and store the key in .env.keys:
+Encrypt it:
 
 ```console
 $ dotenvx encrypt -f .env.production

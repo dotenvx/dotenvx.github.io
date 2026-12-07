@@ -38,16 +38,16 @@ HELLO="Trek"
 HELLO="Scrutiny"
 ```
 
-Encrypt each file. Choose **Classic (.env.keys)** and store the keys in .env.keys:
+Encrypt each file. Store their keys in .env.keys:
 
 ```console
-$ dotenvx encrypt -f .env.keeper
-$ dotenvx encrypt -f .env.trek
-$ dotenvx encrypt -f .env.scrutiny
+$ dotenvx encrypt -f .env.keeper --custody env-keys
+$ dotenvx encrypt -f .env.trek --custody env-keys
+$ dotenvx encrypt -f .env.scrutiny --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.keeper
-dotenvx encrypt -f .env.trek
-dotenvx encrypt -f .env.scrutiny"}
+{: copy="dotenvx encrypt -f .env.keeper --custody env-keys
+dotenvx encrypt -f .env.trek --custody env-keys
+dotenvx encrypt -f .env.scrutiny --custody env-keys"}
 
 If your files are already encrypted, use them and their existing keys. Keep .env.keys* in .gitignore and commit only the encrypted configuration files.
 

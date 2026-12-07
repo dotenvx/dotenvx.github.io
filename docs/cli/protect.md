@@ -65,9 +65,7 @@ Under the hood, this uses a Git filter to check env files before they're staged,
 {% endcapture %}
 {% include components/design-list.html title="FAQ" items=protect_faq_items %}
 
-Requires the protect build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-Core 3.0.0-rc2 requires the protect feature even to display command help. The examples below were tested with Dotenvx 2.38.2. Its interactive setup offers separate protections for plaintext env files and private-key files. In a noninteractive shell it enables the plaintext filter only.
+Its interactive setup offers separate protections for plaintext env files and private-key files. In a noninteractive shell it enables the plaintext filter only.
 
 ## Check Git staging
 

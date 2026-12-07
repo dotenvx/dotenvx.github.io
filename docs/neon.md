@@ -111,11 +111,11 @@ redacted = false
 Encrypt it.
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dotenvx encrypt -f .env.production --custody env-keys"}
 
-Choose **Classic (.env.keys)** when prompted. The connection strings and keys are now encrypted, and you have a `.env.keys` file. Ciphertext below is abbreviated. The branch name and service URLs stay readable, so pull requests show which branch a file points to.
+The connection strings and keys are now encrypted, and you have a `.env.keys` file. Ciphertext below is abbreviated. The branch name and service URLs stay readable, so pull requests show which branch a file points to.
 
 ```dotenv
 #/-------------------[DOTENV_PUBLIC_KEY]--------------------/
@@ -146,11 +146,11 @@ Every Neon branch has its own connection strings, Auth URLs and storage keys. Cr
 ```console
 $ neon branches create --name preview
 $ neon env pull --branch preview --file .env.preview
-$ dotenvx encrypt -f .env.preview
+$ dotenvx encrypt -f .env.preview --custody env-keys
 ```
 {: copy="neon branches create --name preview
 neon env pull --branch preview --file .env.preview
-dotenvx encrypt -f .env.preview"}
+dotenvx encrypt -f .env.preview --custody env-keys"}
 
 Each file gets its own key pair, so a preview key cannot decrypt production.
 

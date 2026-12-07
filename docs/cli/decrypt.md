@@ -35,7 +35,7 @@ $ dotenvx decrypt
 
 Use [Dotenv.toml storage policy](/docs/dotenv-toml/) to select which values remain encrypted or plaintext.
 
-Run each example in its own empty directory with a POSIX shell. Use Classic custody when prompted. The examples use dummy values and keep the private key in a local key file.
+Run each example in its own empty directory with a POSIX shell. The examples use dummy values and pass `--custody env-keys` to keep the private key in a local key file.
 
 ## Decrypt in place
 
@@ -43,13 +43,13 @@ Decrypt values in the default `.env` file with the matching private key. This wr
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx decrypt
 $ grep '^HELLO=' .env
 HELLO=World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx decrypt
 grep '^HELLO=' .env"}
 
@@ -93,7 +93,7 @@ Write the decrypted document to stdout and keep the input encrypted. Redirecting
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx decrypt --stdout > readable.env
 $ grep '^HELLO=' readable.env
 HELLO=World
@@ -101,7 +101,7 @@ $ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
 HELLO is encrypted
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx decrypt --stdout > readable.env
 grep '^HELLO=' readable.env
 grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'"}
@@ -112,7 +112,7 @@ To make only PORT readable on disk, change its storage policy to plaintext and r
 
 ```console
 $ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ printf '%s\n' '[env.HELLO]' 'storage = "encrypted"' '[env.PORT]' 'storage = "plaintext"' > Dotenv.toml
 $ dotenvx decrypt
 $ grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
@@ -121,7 +121,7 @@ $ grep '^PORT=' .env
 PORT=3000
 ```
 {: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 printf '%s\n' '[env.HELLO]' 'storage = \"encrypted\"' '[env.PORT]' 'storage = \"plaintext\"' > Dotenv.toml
 dotenvx decrypt
 grep -q '^HELLO=.*DOTENV-CIPHERTEXT-' .env && echo 'HELLO is encrypted'
@@ -129,7 +129,7 @@ grep '^PORT=' .env"}
 
 ## `--token` (Armor)
 
-The [Armor token option](/docs/cli/decrypt-token/) is for builds that support armored keys. Core 3.0.0-rc2 rejects this flag. The linked guide uses the token already provided by your deployment environment.
+The [Armor token option](/docs/cli/decrypt-token/) supplies a token for armored keys. The linked guide uses the token already provided by your deployment environment.
 
 ```console
 $ dotenvx decrypt --token "$DOTENVX_ARMOR_TOKEN"
@@ -142,13 +142,13 @@ Suppress informational diagnostics. Check the resulting assignment after the com
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx --quiet decrypt
 $ grep '^HELLO=' .env
 HELLO=World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx --quiet decrypt
 grep '^HELLO=' .env"}
 
@@ -158,13 +158,13 @@ Show loading details on stderr. Check the resulting assignment after the command
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx --verbose decrypt
 $ grep '^HELLO=' .env
 HELLO=World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx --verbose decrypt
 grep '^HELLO=' .env"}
 
@@ -174,13 +174,13 @@ Show diagnostic details on stderr. Check the resulting assignment after the comm
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx --debug decrypt
 $ grep '^HELLO=' .env
 HELLO=World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx --debug decrypt
 grep '^HELLO=' .env"}
 
@@ -190,13 +190,13 @@ Choose `error`, `warn`, `info`, `verbose`, or `debug`. With `warn`, successful o
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ dotenvx --log-level warn decrypt
 $ grep '^HELLO=' .env
 HELLO=World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 dotenvx --log-level warn decrypt
 grep '^HELLO=' .env"}
 

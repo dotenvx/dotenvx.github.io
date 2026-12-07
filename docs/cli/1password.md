@@ -11,10 +11,6 @@ options:
   href: "/docs/cli/1password-up/"
 - title: 1password down
   href: "/docs/cli/1password-down/"
-- title: 1password push
-  href: "/docs/cli/1password-push/"
-- title: 1password pull
-  href: "/docs/cli/1password-pull/"
 - title: 1password list
   href: "/docs/cli/1password/list/"
 - title: 1password show

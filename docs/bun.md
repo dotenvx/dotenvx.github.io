@@ -126,13 +126,6 @@ Visit [http://localhost:3000](http://localhost:3000) to see Hello Secret.
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ bunx --bun dotenvx install --add armor
-```
-{: copy="bunx --bun dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -180,14 +173,14 @@ HELLO="Production"
 ```
 {: copy="HELLO=\"Production\""}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ bunx --bun dotenvx encrypt -f .env.production
+$ bunx --bun dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="bunx --bun dotenvx encrypt -f .env.production"}
+{: copy="bunx --bun dotenvx encrypt -f .env.production --custody armor"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your deployment service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
 
 Commit .env.production.
 
@@ -214,7 +207,7 @@ $ bun run start
 ```
 {: copy="bun run start"}
 
-Dotenvx loads and decrypts .env.production with your Enclaved Key ◊
+Dotenvx loads and decrypts .env.production with your Armored Key ⛨
 
 Open your deployed app's URL to see Hello Production.
 
@@ -224,4 +217,4 @@ Open your deployed app's URL to see Hello Production.
 
 ## Conclusion
 
-You've encrypted your secrets, shared access with Armor, and loaded production secrets in Bun with an Enclaved Key. Your secrets now travel with your code.
+You've encrypted your secrets, shared access with Armor, and loaded production secrets in Bun with an Armored Key. Your secrets now travel with your code.

@@ -40,9 +40,9 @@ EXPO_PUBLIC_HELLO="Secret"
 Encrypt it with a single command.
 
 ```console
-$ npx dotenvx encrypt
+$ npx dotenvx encrypt --custody env-keys
 ```
-{: copy="npx dotenvx encrypt" package-manager="npm"}
+{: copy="npx dotenvx encrypt --custody env-keys" package-manager="npm"}
 
 The values become ciphertext and only your private key can unlock them.
 
@@ -118,13 +118,6 @@ Open the app in Expo Go or your development build to see Hello Secret. Restart t
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -172,11 +165,11 @@ EXPO_PUBLIC_HELLO="Production"
 Encrypt it:
 
 ```console
-$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx encrypt -f .env.production --custody env-keys
 ```
-{: copy="npx dotenvx encrypt -f .env.production" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.production --custody env-keys" package-manager="npm"}
 
-For a local export, choose **Classic (.env.keys)** when prompted and store the key in .env.keys. Keep .env.keys out of git.
+For a local export, store the key in .env.keys. Keep .env.keys out of git.
 
 Commit the encrypted file:
 

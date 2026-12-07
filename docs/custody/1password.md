@@ -34,12 +34,12 @@ Sign in on each machine that needs access.
 ## Encrypt
 {: #store}
 
-From the project directory containing your .env file, encrypt and choose **more**, then **1Password** when prompted.
+From the project directory containing your .env file, encrypt with `--custody 1password`.
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody 1password
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody 1password"}
 
 Dotenvx encrypts your .env file and stores the private key in 1Password. Commit the encrypted .env file with your code.
 

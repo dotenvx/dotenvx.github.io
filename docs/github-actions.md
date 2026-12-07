@@ -5,7 +5,7 @@ description: "Encrypt a .env file for GitHub Actions and inject its secrets into
 icon: github-actions
 permalink: /docs/github-actions/
 markdown_url: /docs/github-actions.md
-agent_prompt: Set up Dotenvx with GitHub Actions using an Enclaved Key for me.
+agent_prompt: Set up Dotenvx with GitHub Actions using an Armored Key for me.
 redirect_from:
   - /docs/cis/github-actions
   - /docs/cis/github-actions/
@@ -15,9 +15,9 @@ redirect_from:
 
 ## Prerequisites
 
-Start with a GitHub repository and access to configure its Actions secrets. Open a terminal at the repository root to prepare the encrypted CI environment file.
+Start with a GitHub repository, access to configure its Actions secrets, and an Armor team with an automation token. Open a terminal at the repository root to prepare the encrypted CI environment file.
 
-The workflow runs remotely in GitHub Actions using an Enclaved Key. The setup commands below use npm.
+The workflow runs remotely in GitHub Actions using an Armored Key. The setup commands below use npm.
 
 ## Install
 
@@ -40,28 +40,23 @@ HELLO="CI"
 ```
 {: copy="HELLO=\"CI\""}
 
-Install the [Armor feature](/docs/cli/install-add/), then log in to Dotenvx.
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
+Log in to Dotenvx.
 
 ```console
 $ npx dotenvx login
 ```
 {: copy="npx dotenvx login" package-manager="npm"}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.ci
+$ npx dotenvx encrypt -f .env.ci --custody armor
 ```
-{: copy="npx dotenvx encrypt -f .env.ci" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.ci --custody armor" package-manager="npm"}
 
-When prompted, choose **Armor**, then **Enclaved**, select **GitHub Actions**, and choose the connection and repository for your workflow. Use DOTENV_PRIVATE_KEY_CI as the private key name.
+Dotenvx stores the private key in Armor. Create an automation token for your CI team in Armor and add it to your repository's Actions secrets as DOTENVX_ARMOR_TOKEN.
 
-Your .env.ci values are now encrypted. The Enclaved Key is configured for GitHub Actions so the remote runner can decrypt them.
+Your .env.ci values are now encrypted. The runner uses DOTENVX_ARMOR_TOKEN to get the private key from Armor.
 
 ## Commit
 
@@ -76,7 +71,7 @@ git commit -m \"encrypt .env.ci\""}
 
 ## Run
 
-Create .github/workflows/ci.yml. This workflow checks out your encrypted .env.ci file, installs Dotenvx, and uses DOTENV_PRIVATE_KEY_CI from GitHub Actions secrets to decrypt it on the runner.
+Create .github/workflows/ci.yml. This workflow checks out your encrypted .env.ci file, installs Dotenvx, and uses DOTENVX_ARMOR_TOKEN from GitHub Actions secrets to get the private key from Armor on the runner.
 
 {% raw %}
 ```yaml
@@ -102,7 +97,7 @@ jobs:
           npx dotenvx run -f .env.ci --strict --
           node -e "require('node:assert/strict').equal(process.env.HELLO, 'CI'); console.log('CI secrets loaded')"
         env:
-          DOTENV_PRIVATE_KEY_CI: ${{ secrets.DOTENV_PRIVATE_KEY_CI }}
+          DOTENVX_ARMOR_TOKEN: ${{ secrets.DOTENVX_ARMOR_TOKEN }}
 ```
 {% endraw %}
 {: label=".github/workflows/ci.yml" package-manager="npm"}
@@ -128,4 +123,4 @@ The check confirms that the remote runner received the decrypted HELLO value. Re
 
 ## Conclusion
 
-You've encrypted your CI secrets, committed them with your code, and loaded them on a GitHub Actions runner with an Enclaved Key. Your encrypted .env.ci file travels with your repository, ready for your workflow's tests and builds.
+You've encrypted your CI secrets, committed them with your code, and loaded them on a GitHub Actions runner with an Armored Key. Your encrypted .env.ci file travels with your repository, ready for your workflow's tests and builds.

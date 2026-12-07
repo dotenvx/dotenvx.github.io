@@ -110,13 +110,6 @@ Visit [http://localhost:5173](http://localhost:5173) to see Hello Secret. Restar
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -161,14 +154,14 @@ VITE_HELLO="Production"
 ```
 {: copy="VITE_HELLO=\"Production\""}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="npx dotenvx encrypt -f .env.production" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.production --custody armor" package-manager="npm"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your build service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name. The key must be available to the build job.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your build environment. The token must be available to the build job.
 
 Commit the encrypted file:
 

@@ -137,13 +137,6 @@ Visit [http://localhost:3000/api/hello](http://localhost:3000/api/hello) to see 
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ dotenvx install --add armor
-```
-{: copy="dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -190,14 +183,14 @@ HELLO="Production"
 ```
 {: copy="HELLO=\"Production\""}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dotenvx encrypt -f .env.production --custody armor"}
 
-When prompted, choose **Armor**, then **Enclaved**. Select **Vercel**, your connection and project, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your Vercel project's environment variables.
 
 Commit .env.production.
 
@@ -217,14 +210,14 @@ $ npx vercel --prod
 {: copy="npm install vercel --save-dev
 npx vercel --prod" package-manager="npm"}
 
-Vercel loads and decrypts .env.production with your Enclaved Key ◊
+Vercel loads and decrypts .env.production with your Armored Key ⛨
 
 Visit [https://your-app.vercel.app/api/hello](https://your-app.vercel.app/api/hello) to see Hello Production.
 
 {% include components/design-browser.html url="https://your-app.vercel.app/api/hello" text="Hello Production" %}
 
-[**Not using Armor Enclaves?** Alternative →](/docs/nextjs/deploy-private-key/){: .side-path}
+[**Not using Armor?** Alternative →](/docs/nextjs/deploy-private-key/){: .side-path}
 
 ## Conclusion
 
-You've encrypted your secrets, shared access with Armor, and deployed to Vercel with Armor Enclaves.
+You've encrypted your secrets, shared access with Armor, and deployed to Vercel with Armor.

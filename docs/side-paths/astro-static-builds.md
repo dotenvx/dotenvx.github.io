@@ -28,7 +28,7 @@ The main guide's index.astro example also works here. Its frontmatter runs at bu
 
 ## Load secrets for the build
 
-Follow [Production](/docs/astro/#production) to create and encrypt .env.production. For an Enclaved Key, select the service and resource that runs your build.
+Follow [Production](/docs/astro/#production) to create and encrypt .env.production. With an Armored Key, set DOTENVX_ARMOR_TOKEN where your build runs.
 
 Use these scripts, keeping your other scripts and removing the Node server start script:
 

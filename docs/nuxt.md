@@ -137,13 +137,6 @@ Visit [http://localhost:3000](http://localhost:3000) to see Hello Secret.
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -190,14 +183,14 @@ NUXT_HELLO="Production"
 ```
 {: copy="NUXT_HELLO=\"Production\""}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="npx dotenvx encrypt -f .env.production" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.production --custody armor" package-manager="npm"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your deployment service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
 
 Commit .env.production.
 
@@ -219,7 +212,7 @@ npm run build" package-manager="npm"}
 
 This server-rendered example only needs its secret at runtime, so the build script does not decrypt it.
 
-Deploy .output, package.json, the dependencies needed to run Dotenvx, and the encrypted .env.production file to the selected resource. Keep .env.production at the project root and .env.keys on your local machine.
+Deploy .output, package.json, the dependencies needed to run Dotenvx, and the encrypted .env.production file to your server. Keep .env.production at the project root and .env.keys on your local machine.
 
 Set NODE_ENV to production and PORT to the port your host expects (3000 by default). From the project root, run:
 
@@ -228,7 +221,7 @@ $ npm start
 ```
 {: copy="npm start" package-manager="npm"}
 
-Dotenvx loads and decrypts .env.production with your Enclaved Key ◊
+Dotenvx loads and decrypts .env.production with your Armored Key ⛨
 
 Open your deployed app's URL to see Hello Production.
 
@@ -242,4 +235,4 @@ For serverless or edge deployments, follow your platform’s [Nuxt deployment pr
 
 ## Conclusion
 
-You've encrypted your secrets, shared access with Armor, and loaded production secrets in Nuxt with an Enclaved Key. Your secrets now travel with your code.
+You've encrypted your secrets, shared access with Armor, and loaded production secrets in Nuxt with an Armored Key. Your secrets now travel with your code.

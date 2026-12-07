@@ -92,13 +92,6 @@ Dotenvx loads and decrypts .env before your code reads process.env.
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console
@@ -142,14 +135,14 @@ HELLO="Production"
 ```
 {: copy="HELLO=\"Production\""}
 
-Encrypt it with an Enclaved Key ◊
+Encrypt it with an Armored Key ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="npx dotenvx encrypt -f .env.production" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.production --custody armor" package-manager="npm"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your deployment service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
 
 Commit .env.production.
 
@@ -160,7 +153,7 @@ $ git commit -m "encrypt .env.production"
 {: copy="git add -f .env.production
 git commit -m \"encrypt .env.production\""}
 
-Deploy your code and encrypted .env.production file to the selected resource. Install your dependencies there:
+Deploy your code and encrypted .env.production file to your server. Install your dependencies there:
 
 ```console
 $ npm install
@@ -177,10 +170,10 @@ Hello Production
 ```
 {: copy="node index.js"}
 
-Dotenvx loads and decrypts .env.production with your Enclaved Key ◊
+Dotenvx loads and decrypts .env.production with your Armored Key ⛨
 
-[**Not using Armor Enclaves?** Alternative →](/docs/nodejs/deploy-private-key/){: .side-path}
+[**Not using Armor?** Alternative →](/docs/nodejs/deploy-private-key/){: .side-path}
 
 ## Conclusion
 
-You've encrypted your secrets, shared access with Armor, and loaded production secrets with Armor Enclaves.
+You've encrypted your secrets, shared access with Armor, and loaded production secrets with Armor.

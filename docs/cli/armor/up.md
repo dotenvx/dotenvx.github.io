@@ -37,10 +37,6 @@ $ dotenvx armor up
 ```
 {: copy="dotenvx armor up"}
 
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-The examples below use the command syntax from Dotenvx 2.38.2 help. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
-
 ## --file (-f)
 
 Move the matching local private key into Armor for a particular env file. This example selects the production env file.

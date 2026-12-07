@@ -119,13 +119,6 @@ Visit [http://localhost:8787](http://localhost:8787) to see Hello Secret.
 
 Have teammates? Share access with Dotenvx Armor ⛨
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ npx dotenvx install --add armor
-```
-{: copy="npx dotenvx install --add armor"}
-
 Log in to Dotenvx.
 
 ```console

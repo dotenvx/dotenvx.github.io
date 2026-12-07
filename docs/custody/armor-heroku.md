@@ -9,7 +9,7 @@ eyebrow_href: /docs/custody/armor/
 
 Deploy a Node.js service to Heroku with an encrypted .env.production in its image and its private key in Armor. CI builds and releases the image; the running dyno authenticates to Armor before starting the app.
 
-This guide uses an **Armored Key** first, then explains the **Enclaved Key** alternative on the same platform. The availability and audit behavior differs. See [Verification before production](#verification-before-production) for the checks that still need a live deployment.
+This guide uses an **Armored Key**. See [Verification before production](#verification-before-production) for the checks that still need a live deployment.
 
 ## What runs where
 
@@ -27,15 +27,13 @@ Automation tokens require [Business](/pricing/). An operator who verifies audit 
 
 ## 1. Install and prepare the production key
 
-On your workstation, install Dotenvx and add Armor:
+On your workstation, install Dotenvx and sign in:
 
 ```console
 $ curl -sfS https://dotenvx.sh | sh
-$ dotenvx install --add armor
 $ dotenvx armor login
 ```
 {: copy="curl -sfS https://dotenvx.sh | sh
-dotenvx install --add armor
 dotenvx armor login"}
 
 Create a separate .env.production. This demonstration value is a startup check, not a real credential:
@@ -44,13 +42,13 @@ Create a separate .env.production. This demonstration value is a startup check, 
 DEPLOYMENT_CHECK="armor-production-ready"
 ```
 
-Encrypt the file, choosing **Classic (.env.keys)** when prompted. Then move that production key into your dedicated Armor team. Replace YOUR_PRODUCTION_TEAM with its slug:
+Encrypt the file with its key in .env.keys. Then move that production key into your dedicated Armor team. Replace YOUR_PRODUCTION_TEAM with its slug:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody env-keys
 $ dotenvx armor up -f .env.production --team YOUR_PRODUCTION_TEAM
 ```
-{: copy="dotenvx encrypt -f .env.production
+{: copy="dotenvx encrypt -f .env.production --custody env-keys
 dotenvx armor up -f .env.production --team YOUR_PRODUCTION_TEAM"}
 
 Armor up removes the local key after the upload succeeds. Keep any remaining .env.keys files out of Git. Moving custody does not invalidate copies of the private key made earlier.
@@ -98,8 +96,7 @@ FROM node:22-bookworm-slim
 RUN apt-get update \
   && apt-get install -y --no-install-recommends curl ca-certificates \
   && rm -rf /var/lib/apt/lists/* \
-  && curl -sfS https://dotenvx.sh | sh \
-  && dotenvx install --add armor
+  && curl -sfS https://dotenvx.sh | sh
 
 WORKDIR /app
 COPY server.cjs start.sh .env.production ./
@@ -207,57 +204,8 @@ Test a blocked connection to Armor in a separate staging app: an existing instan
 
 Do not disable Armor as an outage workaround for an Armored-only deployment: it cannot supply the missing private key. If you intentionally add a local or platform key as a fallback, document that it changes both the availability dependency and which starts Armor can audit.
 
-## Alternative: Enclaved Keys on Heroku
-
-An Enclaved Key provisioned into Heroku config vars changes where the private key is retained. Armor orchestrates provisioning and keeps the public key; Heroku holds the private key and injects it into the app. This is not the same as Armor's server-side decryption feature.
-
-Use a separate staging app to try it. In Armor, connect Heroku with permission to update that app's config vars. Create a fresh plaintext .env.production for that app and run:
-
-```console
-$ dotenvx encrypt -f .env.production
-```
-{: copy="dotenvx encrypt -f .env.production"}
-
-Choose **Armor**, then **Enclaved**, select the Heroku connection and the exact app, and use DOTENV_PRIVATE_KEY_PRODUCTION as the key name. The provisioner generates a new keypair, writes the private key into that app's config vars, and returns the public key used to encrypt the file. Do not reuse an Armored ciphertext file with a different new key. Commit the resulting encrypted file and rebuild the image.
-
-### ML-KEM-768 Enclaved Keys
-{: #mlkem768-enclaved-keys}
-
-ML-KEM-768 Enclaved provisioning is targeted for CLI and Node **3.0.0-rc4**. These changes are not in rc3. For a fresh plaintext .env.production, replace the encryption command above with:
-
-```console
-$ dotenvx encrypt -f .env.production --algo mlkem768
-```
-{: copy="dotenvx encrypt -f .env.production --algo mlkem768"}
-
-Make the same **Armor → Enclaved → Heroku** selections. The client sends the requested algorithm to Armor and rejects a returned key with a different algorithm using `ALGORITHM_MISMATCH`. The new private key is provisioned into the selected app’s config vars; it is not restricted to a local .env.keys file. This does not change the local decryption and startup behavior described below.
-
-### Run with the provisioned key
-
-Replace start.sh with this entrypoint for the Enclaved app:
-
-```shell
-#!/bin/sh
-set -eu
-: "${DOTENV_PRIVATE_KEY_PRODUCTION:?Provision the Heroku Enclaved Key}"
-export DOTENVX_NO_ARMOR=true
-exec dotenvx run --strict -f .env.production -- node server.cjs
-```
-
-The startup explicitly uses the provisioned local key. It needs no Armor token or network request to Armor. With Heroku and its config vars available, a new dyno can start during an Armor outage. Provisioning or changing custody still needs Armor and the Heroku connection.
-
-| Behavior | Armored Key | Heroku Enclaved Key |
-| --- | --- | --- |
-| Retained private key | Armor | Heroku app config vars |
-| Startup credential | Team automation token | Platform-injected private key |
-| Armor needed for each new startup | Yes | No, with the entrypoint above |
-| Per-startup Armor audit event | keypair/access | None; decryption happens locally |
-| Per-startup Armor approval | Applies if configured | Not on this local decryption path |
-
-Heroku app/config permissions govern who can obtain the Enclaved private key. This is a platform secret, not a claim of hardware isolation or a non-exportable key. Use Heroku's audit capabilities for platform configuration access; they are not a record of every local decryption. Revoking an Armor token does not revoke a key already provisioned into Heroku.
-
 ## Verification before production
 
-Key lookup, --strict error handling, team-token authorization, audit fields, and Heroku Enclaved provisioning were checked against the current client and server implementation. Heroku's container build, release, and runtime environment behavior was checked against its [container docs](https://devcenter.heroku.com/articles/container-registry-and-runtime) and [config-var docs](https://devcenter.heroku.com/articles/config-vars).
+Key lookup, --strict error handling, team-token authorization, and audit fields were checked against the current client and server implementation. Heroku's container build, release, and runtime environment behavior was checked against its [container docs](https://devcenter.heroku.com/articles/container-registry-and-runtime) and [config-var docs](https://devcenter.heroku.com/articles/config-vars).
 
-**Still needs a live deployment check:** the complete installer/add-on flow under Heroku's runtime user, successful startup and matching audit delivery, startup timing with your Guard policy, token revocation, a blocked-Armor restart, and an Enclaved restart with Armor blocked. Run these in staging before relying on the behavior in production. No live Heroku deployment was used to validate this guide.
+**Still needs a live deployment check:** the complete installer/add-on flow under Heroku's runtime user, successful startup and matching audit delivery, startup timing with your Guard policy, token revocation, and a blocked-Armor restart. Run these in staging before relying on the behavior in production. No live Heroku deployment was used to validate this guide.

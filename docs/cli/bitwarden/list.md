@@ -21,8 +21,6 @@ $ dotenvx bitwarden list
 
 Requires the bitwarden build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
 
-These examples use the syntax documented for the feature-enabled build.
-
 ## --pretty-print
 
 Indent the JSON listing to inspect the stored project keys.

@@ -35,9 +35,7 @@ CMD ["dotenvx", "run", "--", "node", "index.js"]
 ```
 {: copy="# Dockerfile"}
 
-Requires the prebuild build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-Core 3.0.0-rc2 requires the prebuild feature even to display command help. The worked examples below use Dotenvx 2.38.2.
+Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dotenvx protect --docker](/docs/cli/protect-docker/) instead.
 
 ## Check a Docker build context
 

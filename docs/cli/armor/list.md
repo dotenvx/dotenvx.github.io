@@ -21,10 +21,6 @@ $ dotenvx armor list
 ```
 {: copy="dotenvx armor list"}
 
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-These examples follow the published Armor option references. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
-
 ## --pretty-print
 
 Format the JSON for inspection.

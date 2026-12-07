@@ -23,6 +23,10 @@ options:
   href: "/docs/cli/set-key-value-encrypt/"
 - title: set --plain
   href: "/docs/cli/set-key-value-plain/"
+- title: set --custody
+  href: "/docs/cli/set/#custody"
+- title: set --algo
+  href: "/docs/cli/set/#algo"
 - title: set --no-create
   href: "/docs/cli/set-key-value-no-create/"
 - title: set KEY value
@@ -81,16 +85,16 @@ dotenvx get HELLO"}
 
 ## `--keys-file` (-fk)
 
-Choose where Classic custody stores the private key. Use the same key-file path to read the encrypted value. Choose Classic if prompted.
+Choose where `.env.keys` custody stores the private key. Use the same key-file path to read the encrypted value.
 
 ```console
 $ mkdir -p private
-$ dotenvx set HELLO World -fk private/.env.keys
+$ dotenvx set HELLO World --custody env-keys -fk private/.env.keys
 $ dotenvx get HELLO -fk private/.env.keys
 World
 ```
 {: copy="mkdir -p private
-dotenvx set HELLO World -fk private/.env.keys
+dotenvx set HELLO World --custody env-keys -fk private/.env.keys
 dotenvx get HELLO -fk private/.env.keys"}
 
 ## `--encrypt`
@@ -117,6 +121,26 @@ PORT="3000"
 ```
 {: copy="dotenvx set PORT 3000 --plain
 cat .env"}
+
+## `--custody`
+{: #custody}
+
+Choose where a new private key is stored when the file has no key yet: `keyring`, `env-keys`, `armor`, `1password`, or `bitwarden`. Without it, Dotenvx uses your OS keyring and falls back to `.env.keys`. It cannot be combined with `--plain`.
+
+```console
+$ dotenvx set HELLO World --custody env-keys
+```
+{: copy="dotenvx set HELLO World --custody env-keys"}
+
+## `--algo`
+{: #algo}
+
+Use `--algo mlkem768` to create a new ML-KEM-768 keypair for a fresh file. New files default to `secp256k1`. It cannot be combined with `--plain`.
+
+```console
+$ dotenvx set HELLO World --algo mlkem768
+```
+{: copy="dotenvx set HELLO World --algo mlkem768"}
 
 ## `--no-create`
 
@@ -169,7 +193,7 @@ dotenvx get SYMBOLS"}
 
 ## `--token` (Armor)
 
-The [Armor token option](/docs/cli/set-token/) supplies a token for a build that supports armored keys. Core 3.0.0-rc2 rejects this flag. For an Armor-enabled installation with `DOTENVX_ARMOR_TOKEN` already configured:
+The [Armor token option](/docs/cli/set-token/) supplies a token. With `DOTENVX_ARMOR_TOKEN` already configured:
 
 ```console
 $ dotenvx set HELLO World --token "$DOTENVX_ARMOR_TOKEN"

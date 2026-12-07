@@ -4,6 +4,7 @@ title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
 social_title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
 description: "Encrypt .env files, commit them safely, and load environment variables in any language or framework with Dotenvx, from the creator of dotenv."
 main_layout: single
+code_highlighting: true
 ---
 
 > Secure Dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
@@ -20,8 +21,10 @@ main_layout: single
 
 ```console
 $ dotenvx encrypt
+◈ encrypted .env (039 D06) — private key stored in Keychain
 $ git commit -am "encrypted .env"
 $ dotenvx run -- yourapp
+⟐ injected env (2) from .env (039 D06) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt
 git commit -am \"encrypted .env\"

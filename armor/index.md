@@ -27,13 +27,12 @@ Pricing is changing. Talk to us at [support@dotenvx.com](mailto:support@dotenvx.
 Harden dotenvx by moving private keys off developer devices.
 
 ```console
-$ dotenvx encrypt
-? Choose private key custody
-  ⛉ Classic (.env.keys)
-❯ ⛨ Armor (Off-device keys)
-  … more
+$ dotenvx encrypt --custody armor
+◈ encrypted .env (031 F20) — private key stored in Armor ⛨
 ```
-{: .custody-prompt copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody armor"}
+
+Already have keys? Move them with `dotenvx armor up`.
 
 ### Grant
 

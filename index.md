@@ -52,6 +52,6 @@ dotenvx run -- yourapp"}
 A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by [99.5%]({{ '/whitepaper.pdf' | relative_url }}#page=13){: target="_blank" rel="noopener"}.
 
 **Principles**  
-From the creator of dotenv. Secrets are the glue of everything you build, so they should live with your code, not in someone else's cloud.
+From the creator of dotenv. Secrets are the glue of everything you build, so they should ship with your code, not sit in your critical path.
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage bottom Install button"}

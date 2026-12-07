@@ -25,7 +25,6 @@
         Dotenvx
       </a>
       <nav class="main-nav-links" aria-label="Primary">
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% elsif main_about_section %} aria-current="location"{% endif %}>About</a>
         <a href="{{ '/docs/' | relative_url }}"{% if page.url == '/docs/' %} aria-current="page"{% elsif main_docs_section %} aria-current="location"{% endif %}>Docs</a>
         <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a>
       </nav>

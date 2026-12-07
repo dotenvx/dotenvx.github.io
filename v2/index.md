@@ -50,7 +50,7 @@ Free. Open source. 25M installs a week.
 9.48 MB · 5.4 ms cold start · AES-256-GCM · post-quantum ready
 
 **Security**  
-A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by 99.5%.
+A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by [99.5%]({{ '/whitepaper.pdf' | relative_url }}#page=13){: target="_blank" rel="noopener"}.
 
 **Principles**  
 From the creator of dotenv. Secrets are the glue of everything you build, so the tooling should be yours, not a vault you rent.

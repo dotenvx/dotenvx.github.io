@@ -100,7 +100,7 @@ That’s it! You’ve encrypted your secrets and loaded them into your app with 
 
 ---
 
-## Manage Other Environments
+## Multiple Environments
 {: #production .quickstart-production}
 
 <span id="what-about-production"></span>

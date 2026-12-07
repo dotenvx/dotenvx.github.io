@@ -21,10 +21,8 @@ code_highlighting: true
 
 ```console
 $ dotenvx encrypt
-◈ encrypted .env (039 D06) — private key stored in Keychain
 $ git commit -am "encrypted .env"
 $ dotenvx run -- yourapp
-⟐ injected env (2) from .env (039 D06) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt
 git commit -am \"encrypted .env\"

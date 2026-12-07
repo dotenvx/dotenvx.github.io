@@ -18,9 +18,9 @@ Add 1Password to your Dotenvx installation.
 {% include v3-requirement.md %}
 
 ```console
-$ dotenvx install --add 1password
+$ dotenvx custom --add 1password
 ```
-{: copy="dotenvx install --add 1password"}
+{: copy="dotenvx custom --add 1password"}
 
 Set up [1Password CLI](https://developer.1password.com/docs/cli/get-started/) (op version 2).
 

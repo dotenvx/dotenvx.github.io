@@ -19,7 +19,7 @@ $ dotenvx 1password up
 ```
 {: copy="dotenvx 1password up"}
 
-Requires the 1password build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+Requires the 1password build feature. Add it with [dotenvx custom --add](/docs/cli/custom-add/).
 
 ## --file (-f)
 

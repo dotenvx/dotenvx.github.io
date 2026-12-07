@@ -22,4 +22,4 @@ $ dotenvx 1password --help
 ```
 {: copy="dotenvx 1password --help"}
 
-Requires the 1password build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+Requires the 1password build feature. Add it with [dotenvx custom --add](/docs/cli/custom-add/).

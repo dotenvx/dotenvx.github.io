@@ -258,53 +258,53 @@
     "section_href": "/docs/cli/keypair/#--format"
   },
   {
-    "label": "install",
-    "href": "/docs/cli/install/"
+    "label": "custom",
+    "href": "/docs/cli/custom/"
   },
   {
-    "label": "install --add",
-    "href": "/docs/cli/install-add/",
-    "section_href": "/docs/cli/install/#add"
+    "label": "custom --add",
+    "href": "/docs/cli/custom-add/",
+    "section_href": "/docs/cli/custom/#add"
   },
   {
-    "label": "install --remove",
-    "href": "/docs/cli/install-remove/",
-    "section_href": "/docs/cli/install/#remove"
+    "label": "custom --remove",
+    "href": "/docs/cli/custom-remove/",
+    "section_href": "/docs/cli/custom/#remove"
   },
   {
-    "label": "install --build",
-    "href": "/docs/cli/install-build/",
-    "section_href": "/docs/cli/install/#build"
+    "label": "custom --build",
+    "href": "/docs/cli/custom-build/",
+    "section_href": "/docs/cli/custom/#build"
   },
   {
-    "label": "install --version",
-    "href": "/docs/cli/install-version/",
-    "section_href": "/docs/cli/install/#version"
+    "label": "custom --version",
+    "href": "/docs/cli/custom-version/",
+    "section_href": "/docs/cli/custom/#version"
   },
   {
-    "label": "install --directory",
-    "href": "/docs/cli/install-directory/",
-    "section_href": "/docs/cli/install/#directory"
+    "label": "custom --directory",
+    "href": "/docs/cli/custom-directory/",
+    "section_href": "/docs/cli/custom/#directory"
   },
   {
-    "label": "install --os",
-    "href": "/docs/cli/install-os/",
-    "section_href": "/docs/cli/install/#os"
+    "label": "custom --os",
+    "href": "/docs/cli/custom-os/",
+    "section_href": "/docs/cli/custom/#os"
   },
   {
-    "label": "install --arch",
-    "href": "/docs/cli/install-arch/",
-    "section_href": "/docs/cli/install/#arch"
+    "label": "custom --arch",
+    "href": "/docs/cli/custom-arch/",
+    "section_href": "/docs/cli/custom/#arch"
   },
   {
-    "label": "install --id",
-    "href": "/docs/cli/install-id/",
-    "section_href": "/docs/cli/install/#id"
+    "label": "custom --id",
+    "href": "/docs/cli/custom-id/",
+    "section_href": "/docs/cli/custom/#id"
   },
   {
-    "label": "install --hostname",
-    "href": "/docs/cli/install-hostname/",
-    "section_href": "/docs/cli/install/#hostname"
+    "label": "custom --hostname",
+    "href": "/docs/cli/custom-hostname/",
+    "section_href": "/docs/cli/custom/#hostname"
   },
   {
     "label": "update",

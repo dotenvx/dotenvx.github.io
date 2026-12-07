@@ -18,9 +18,9 @@ Add Bitwarden to your Dotenvx installation.
 {% include v3-requirement.md %}
 
 ```console
-$ dotenvx install --add bitwarden
+$ dotenvx custom --add bitwarden
 ```
-{: copy="dotenvx install --add bitwarden"}
+{: copy="dotenvx custom --add bitwarden"}
 
 Install the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
 

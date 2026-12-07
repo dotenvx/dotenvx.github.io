@@ -155,7 +155,7 @@ Choose where keys live, what the binary can do, and what agents can see. No cent
   <thead><tr><th scope="col">Need</th><th scope="col">How</th></tr></thead>
   <tbody>
     <tr><th scope="row"><a href="{{ '/docs/custody/' | relative_url }}">Key custody</a></th><td>OS keyring by default, or <a href="{{ '/docs/custody/env-keys/' | relative_url }}">.env.keys</a>, <a href="{{ '/docs/custody/1password/' | relative_url }}">1Password</a>, <a href="{{ '/docs/custody/bitwarden/' | relative_url }}">Bitwarden</a>, or <a href="{{ '/armor/' | relative_url }}">Armor</a>. <code>--custody</code></td></tr>
-    <tr><th scope="row"><a href="{{ '/docs/install/' | relative_url }}#customize-dotenvx">Custom builds</a></th><td>Strip telemetry entirely, or omit get and decrypt from production builds. <code>install --remove</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/install/' | relative_url }}#customize-dotenvx">Custom builds</a></th><td>Strip telemetry entirely, or omit get and decrypt from production builds. <code>custom --remove</code></td></tr>
     <tr><th scope="row"><a href="{{ '/docs/dotenv-toml/' | relative_url }}">Agent controls</a></th><td>Declare required variables, allowed values, and which values to redact. <code>Dotenv.toml</code></td></tr>
     <tr><th scope="row"><a href="{{ '/docs/cli/protect/' | relative_url }}">Commit protection</a></th><td>Stop unencrypted .env files from reaching Git or Docker builds. <code>protect</code></td></tr>
     <tr><th scope="row"><a href="{{ '/docs/encryption-formats/' | relative_url }}#mlkem768">Post-quantum keys</a></th><td>Experimental ML-KEM-768 encryption. <code>--algorithm mlkem768</code></td></tr>

@@ -11,7 +11,7 @@
 
 {{ command_group_heading }} More Commands
 
-Add with [`dotenvx install --add <feature>`]({{ '/docs/cli/install/#add' | relative_url }}).
+Add with [`dotenvx custom --add <feature>`]({{ '/docs/cli/custom/#add' | relative_url }}).
 
 <ul class="advanced-cli-commands">
 {% for label in site.data.optional_cli_commands %}

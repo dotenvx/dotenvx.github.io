@@ -19,7 +19,7 @@ $ dotenvx bitwarden up
 ```
 {: copy="dotenvx bitwarden up"}
 
-Requires the bitwarden build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
+Requires the bitwarden build feature. Add it with [dotenvx custom --add](/docs/cli/custom-add/).
 
 ## --file (-f)
 

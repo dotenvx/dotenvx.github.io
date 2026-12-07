@@ -34,7 +34,7 @@ dotenvx run -- yourapp"}
 
 ---
 
-## More
+## Products
 
 <style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
 

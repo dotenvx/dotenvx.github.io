@@ -26,6 +26,8 @@ dotenvx run -- yourapp"}
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage v2 Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage v2 Quickstart button"}
 
+[![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx)
+
 ---
 
 ## More

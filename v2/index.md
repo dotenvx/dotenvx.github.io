@@ -39,7 +39,6 @@ dotenvx run -- yourapp"}
 <style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
 
 <table class="main-data-table v2-prices">
-  <thead><tr><th scope="col">Product</th><th scope="col">Price</th></tr></thead>
   <tbody>
     <tr><th scope="row">Dotenvx Backup</th><td>$1/mo</td></tr>
     <tr><th scope="row">Dotenvx Custom</th><td>$10/once</td></tr>
@@ -59,3 +58,5 @@ A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by
 
 **Principles**  
 From the creator of dotenv. Secrets are the glue of everything you build, so the tooling should be yours, not a vault you rent.
+
+[Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage v2 bottom Install button"}

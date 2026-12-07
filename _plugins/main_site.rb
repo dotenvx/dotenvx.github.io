@@ -206,15 +206,10 @@ class MainSite < Jekyll::Generator
   end
 
   def redirect_preview_urls(site)
-    all_pages = site.pages + site.docs_to_write
-    # A real page (such as the /v2/ homepage draft) wins over a generated preview redirect.
-    taken = all_pages.to_h { |page| [page.url, true] }
-    pages = all_pages.select { |page| page.data['main_markdown'] && page.url != '/404.html' }
-    redirects = pages.filter_map do |page|
+    pages = (site.pages + site.docs_to_write).select { |page| page.data['main_markdown'] && page.url != '/404.html' }
+    redirects = pages.map do |page|
       path = page.url
       path = "#{path}/" if !path.end_with?('/') && File.extname(path).empty?
-      next if taken["/v2#{path}"]
-
       page.data['main_previous_url'] = "/v2#{path}"
       JekyllRedirectFrom::RedirectPage.from_paths(site, page.data.fetch('main_previous_url'), page.url)
     end

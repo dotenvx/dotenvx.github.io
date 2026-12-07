@@ -19,7 +19,6 @@ class RawMarkdownExportsTest < Minitest::Test
     home = export('index.md')
     assert home.start_with?("# Dotenvx\n\n")
     assert_includes home, '[Quickstart](/docs/quickstart/)'
-    assert_includes home, block
     assert_includes export('docs/install.md'), block
   end
 

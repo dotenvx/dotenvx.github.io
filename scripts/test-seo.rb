@@ -28,7 +28,7 @@ files.each do |file|
     errors << "#{path}: redirect canonical must be absolute" unless canonical.to_s.match?(%r{\Ahttps?://})
     next
   end
-  errors << "#{path}: expected a redirect at the former preview URL" if path.start_with?("/v2/") && path != "/v2/index.html"
+  errors << "#{path}: expected a redirect at the former preview URL" if path.start_with?("/v2/")
   errors << "#{path}: expected the public main layout" unless html.at_css("main.main")
   if html.at_css('meta[name="robots"]')&.[]("content").to_s.include?("noindex")
     noindex_urls << canonical

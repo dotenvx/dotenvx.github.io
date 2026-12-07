@@ -1,5 +1,6 @@
 ---
-title: "Secure Dotenv."
+title: "Dotenvx · Secure Dotenv (v2 draft)"
+main_title: "Dotenvx"
 seo_title: "Dotenvx · Secure Dotenv (v2 draft)"
 social_title: "Dotenvx · Secure Dotenv"
 description: "Draft Dotenvx homepage: encrypt your .env, commit it, and run your app. Free and open source, with Backup, Custom, and Armor."
@@ -9,6 +10,8 @@ noindex: true
 sitemap: false
 search: false
 ---
+
+> Secure Dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 
 ```console
 $ dotenvx encrypt

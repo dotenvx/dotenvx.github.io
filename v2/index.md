@@ -13,6 +13,8 @@ search: false
 
 > Secure Dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 
+<p><img class="main-image" src="{{ '/home.png' | relative_url }}" alt="A man holding a drink served in a pineapple" width="768" height="307"></p>
+
 ```console
 $ dotenvx encrypt
 $ git commit -am "encrypted .env"

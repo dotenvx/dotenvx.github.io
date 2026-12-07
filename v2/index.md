@@ -35,7 +35,7 @@ Free. Open source. 25M installs a week.
   <thead><tr><th scope="col">Product</th><th scope="col">Price</th></tr></thead>
   <tbody>
     <tr><th scope="row">Dotenvx Backup</th><td>$1/mo</td></tr>
-    <tr><th scope="row">Dotenvx Custom</th><td>$10</td></tr>
+    <tr><th scope="row">Dotenvx Custom</th><td>$10/once</td></tr>
     <tr><th scope="row">Dotenvx Armor ⛨</th><td>$100/mo</td></tr>
   </tbody>
 </table>

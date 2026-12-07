@@ -1,14 +1,14 @@
 ---
 seo_title: "Dotenvx · Encrypt your .env files"
-title: "Dotenvx · The secure dotenv–from the creator of dotenv"
-social_title: "Dotenvx · The secure dotenv–from the creator of dotenv"
+title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
+social_title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
 description: "Encrypt .env files, commit them safely, and load environment variables in any language or framework with Dotenvx, from the creator of dotenv."
 main_layout: columns
 ---
 
 
 {% capture home_intro %}
-The secure dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
+Secure Dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 {% endcapture %}
 
 

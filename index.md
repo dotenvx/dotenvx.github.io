@@ -52,11 +52,11 @@ $ {{ cli.command }}
 
 ```cli
 $ dotenvx encrypt
-◈ encrypted (.env)
+◈ encrypted .env (039 D06) — private key stored in Keychain
 ```
 {: label="Encrypt your .env file" copy="dotenvx encrypt"}
 
-Your .env values become ciphertext. The private key that unlocks them goes in .env.keys.
+Your .env values become ciphertext. The private key that unlocks them goes in your OS keyring: Keychain on macOS, Credential Manager on Windows, or Secret Service on Linux. Where no keyring is available, such as in CI, it goes in .env.keys instead.
 {: .design-paragraph}
 
 ### Commit
@@ -69,7 +69,7 @@ $ git commit -m "encrypt .env"
 {: label="Commit your encrypted .env file" copy='git add .env
 git commit -m "encrypt .env"'}
 
-Your encrypted .env travels with your code. Keep .env.keys out of Git. The secrets and the key that unlocks them stay separate.
+Your encrypted .env travels with your code. The private key stays in your keyring, outside Git, so the secrets and the key that unlocks them stay separate.
 {: .design-paragraph}
 
 ### Ship
@@ -77,11 +77,11 @@ Your encrypted .env travels with your code. Keep .env.keys out of Git. The secre
 
 ```cli
 $ dotenvx run -- node index.js
-⟐ injected env (2) from .env
+⟐ injected env (2) from .env (039 D06) — private key stored in Keychain
 ```
 {: label="Run your deployed app" copy="dotenvx run -- node index.js"}
 
-Locally, the key is read from .env.keys. Dotenvx decrypts your secrets and injects them into your app at runtime.
+Locally, the key is read from your keyring. Dotenvx decrypts your secrets and injects them into your app at runtime.
 {: .design-paragraph}
 
 For more details (like CI and production) see the [quick start guide]({{ '/docs/quickstart/' | relative_url }}).
@@ -179,12 +179,13 @@ App listening on port 80
 
 <div markdown="block" id="what-if-your-repo-is-breached">
 
-## Dual-Breach Required
+## <span id="dual-breach-required">A leaked repo isn’t a leaked secret.</span>
+{: #leaked-repo}
 
-End-to-end encrypted–with private keys you hold.
+Dual-breach required. End-to-end encrypted–with private keys you hold.
 {: .main-meta}
 
-Decrypting .env values at rest requires both the encrypted file and its matching private key.
+Someone who gets your repo gets ciphertext. Decrypting .env values at rest requires both the encrypted file and its matching private key.
 {: .design-paragraph}
 
 Dotenvx lets you keep the file in Git and the key in a separate store. An attacker who gains access to either store alone gets only one of the two.
@@ -213,13 +214,16 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 
 <div markdown="block">
 
-## <span id="who-holds-the-key">Key Custody</span>
-{: #key-custody}
+## <span id="who-holds-the-key"><span id="key-custody">Keys stay off laptops, and access ends when someone leaves.</span></span>
+{: #keys-off-laptops}
 
-Your organization retains custody of its private keys by default. Store development keys on developer machines and production keys in the deployment environment.
+Key custody with [Armor ⛨]({{ '/armor/' | relative_url }}).
+{: .main-meta}
+
+With [Armor]({{ '/armor/' | relative_url }}), private keys stay off your team’s devices. Teammates, agents, and workloads get permission to decrypt instead of a key file to pass around. Require approval before a protected key is released, and audit who requested it and when. When someone leaves, remove them from the team in Armor and their future key access ends, with no key files to chase down.
 {: .design-paragraph}
 
-For team access, [Armor]({{ '/armor/' | relative_url }}) provides managed key custody with access approvals and auditing. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
+Without Armor, your organization still retains custody of its private keys. By default, development keys live in each developer’s OS keyring and production keys in the deployment environment. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
 {: .design-paragraph}
 
 ## Security Controls

@@ -1,0 +1,14 @@
+---
+title: "Dotenvx Custom"
+description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software. Coming soon with Dotenvx 3.0."
+permalink: /custom/
+main_layout: single
+---
+
+> Take only what you need.
+
+Coming soon with Dotenvx 3.0.
+{: .main-meta}
+
+Built from primitives, built into your software. $10/once.
+{: .design-paragraph}

@@ -13,20 +13,7 @@ $ {{ cli.command }}
 {% assign sdk_page = site.pages | where: 'url', '/docs/sdk/' | first %}
 {% include main-sdk-list.md languages=sdk_page.sdk_languages base="/docs/install/" %}
 
-## Other
+## More ways to install
 {: #system-packages}
 
 - [Windows]({{ '/docs/install/windows/' | relative_url }})
-
----
-
-## Customize
-{: #customize-dotenvx}
-
-{% include v3-requirement.md %}
-
-Choose which features to include in your Dotenvx build to meet your organization’s security requirements.
-
-- [add 1password]({{ '/docs/cli/custom/' | relative_url }})
-- [add bitwarden]({{ '/docs/cli/custom/' | relative_url }})
-- [more…]({{ '/docs/cli/custom/' | relative_url }})

@@ -22,6 +22,27 @@ So we built [dotenvx](https://github.com/dotenvx/dotenvx). Encryption lets .env 
 
 Through each step, the aim stays the same: keep secrets safe without making software harder to ship.
 
+## Design principles
+{: #design-principles}
+
+Three widely used and proven primitives make up Dotenvx's design. Git, .env, and secp256k1.
+{: .design-paragraph}
+
+We chose Git because it is the best way to deliver digital goods. It is the container ship of the digital world. All code travels on its ships. Why not secrets? Why invent an inferior secrets delivery mechanism when the world-class one is right there at your fingertips.
+{: .design-paragraph}
+
+We chose .env because it is the open standard for loading secrets into code. It represents environment variables, the core primitive that all secrets end up injected into at runtime of code.
+{: .design-paragraph}
+
+Lastly, we needed to choose an encryption algorithm. Encryption of the values inside the .env file would allow us to place those values with code, leveraging Git's distribution advantages while still following the twelve-factor config - by separating the decryption key from the code (environment).
+{: .design-paragraph}
+
+We chose secp256k1, a proven asymmetric cryptographic standard with small keys, battle-tested by Bitcoin for more than seventeen years. We made cryptography an opinionated choice so developers wouldn't have to. Encryption just worked.
+{: .design-paragraph}
+
+The result is a system built entirely from primitives developers already understand, and infrastructure they already use. Secrets can travel with code without becoming part of the code. Git distributes them, .env defines how apps consume them, and secp256k1 keeps their values unreadable. Here’s the unlock. All this works by setting a single private key on your infrastructure - no more risky async coordination of secrets, no more centralized downtime risk. Your secrets are always just there with your code, ready to be unlocked at runtime.
+{: .design-paragraph}
+
 ## By the numbers
 
 - **dotenv** is downloaded more than [300 million times a week](https://www.npmjs.com/package/dotenv) on npm and has [20,000+ GitHub stars](https://github.com/motdotla/dotenv).

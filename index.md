@@ -6,36 +6,10 @@ description: "Encrypt .env files, commit them safely, and load environment varia
 main_layout: columns
 ---
 
-{% capture home_design_content %}
-Three widely used and proven primitives make up Dotenvx's design. Git, .env, and secp256k1.
-{: .design-paragraph}
-
-We chose Git because it is the best way to deliver digital goods. It is the container ship of the digital world. All code travels on its ships. Why not secrets? Why invent an inferior secrets delivery mechanism when the world-class one is right there at your fingertips.
-{: .design-paragraph}
-
-We chose .env because it is the open standard for loading secrets into code. It represents environment variables, the core primitive that all secrets end up injected into at runtime of code.
-{: .design-paragraph}
-
-Lastly, we needed to choose an encryption algorithm. Encryption of the values inside the .env file would allow us to place those values with code, leveraging Git's distribution advantages while still following the twelve-factor config - by separating the decryption key from the code (environment).
-{: .design-paragraph}
-
-We chose secp256k1, a proven asymmetric cryptographic standard with small keys, battle-tested by Bitcoin for more than seventeen years. We made cryptography an opinionated choice so developers wouldn't have to. Encryption just worked.
-{: .design-paragraph}
-
-The result is a system built entirely from primitives developers already understand, and infrastructure they already use. Secrets can travel with code without becoming part of the code. Git distributes them, .env defines how apps consume them, and secp256k1 keeps their values unreadable. Here’s the unlock. All this works by setting a single private key on your infrastructure - no more risky async coordination of secrets, no more centralized downtime risk. Your secrets are always just there with your code, ready to be unlocked at runtime.
-{: .design-paragraph}
-
-{% endcapture %}
 
 {% capture home_intro %}
 The secure dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 {% endcapture %}
-
-
-
-
-
-
 
 
 {% capture home_usage_section %}
@@ -84,68 +58,17 @@ $ dotenvx run -- node index.js
 Locally, the key is read from your keyring. Dotenvx decrypts your secrets and injects them into your app at runtime.
 {: .design-paragraph}
 
-For more details (like CI and production) see the [quick start guide]({{ '/docs/quickstart/' | relative_url }}).
+In production, set `DOTENV_PRIVATE_KEY` in your host’s environment settings. Your encrypted .env ships with your code; the key stays outside Git.
+{: .design-paragraph}
+
+For CI, Docker, and more, see the [quick start guide]({{ '/docs/quickstart/' | relative_url }}).
 {: .design-paragraph}
 
 
 {% endcapture %}
 {% include components/home-section.html title="Usage" id="home-commands-plain-title" content=home_section_content class="home-commands-plain" %}
 
-
-
-
-
-{% capture home_key_visual %}
-
 {% endcapture %}
-
-{% capture home_section_content %}
-
-
-In development, launch your app with dotenvx run to decrypt its secrets just in time and inject them into your development environment.
-{: .design-paragraph}
-
-```cli
-$ dotenvx run -- node index.js
-⟐ injected env (17) from .env
-```
-{: label="Example application startup with encrypted secrets" copy="dotenvx run -- node index.js"}
-
-
-{% endcapture %}
-
-
-{% capture home_provider_visual %}
-
-{% endcapture %}
-
-{% capture home_section_content %}
-
-In production, set DOTENV_PRIVATE_KEY in your hosting platform's environment variables or CI secrets. One key unlocks each environment's secrets. Your encrypted .env travels with your code; the private key stays in your deployment settings, outside Git.
-{: .design-paragraph}
-
-
-
-
-```cli
-$ dotenvx run -- npm start
-⟐ injected env (21) from .env.production
-
-> my-app@1.0.0 start
-> node server.js
-
-App listening on port 80
-```
-{: label="Example application startup with production secrets" copy="dotenvx run -- npm start"}
-
-
-{% endcapture %}
-
-
-{% endcapture %}
-
-
-
 
 
 <div class="main-section-columns main-section-columns--home" markdown="block">
@@ -154,7 +77,8 @@ App listening on port 80
 
 > {{ home_intro | strip }}
 
-
+Encrypted .env files in Git, keys you hold, in any language.
+{: .main-meta}
 
 
 <p><img class="main-image" src="{{ '/home.png' | relative_url }}" alt="A man holding a drink served in a pineapple" width="768" height="307"></p>
@@ -172,7 +96,6 @@ App listening on port 80
 - [CrowdStrike](https://github.com/search?q=org%3ACrowdStrike+dotenvx&type=code)
 
 {{ home_usage_section | strip }}
-
 
 
 </div>
@@ -199,7 +122,11 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 ## <span id="why-this-design">Design Principles</span>
 {: #design-principles}
 
-{{ home_design_content | strip }}
+Dotenvx is built from three proven primitives: Git, .env, and secp256k1. Git distributes your secrets with your code, .env defines how apps consume them, and encryption keeps their values unreadable until a separately held key unlocks them at runtime.
+{: .design-paragraph}
+
+[Read the design principles]({{ '/about/' | relative_url }}#design-principles).
+{: .design-paragraph}
 
 {% assign john = site.data.practitioners.john-zila %}
 {% capture john_quote %}"{{ john.quote }}"{% endcapture %}
@@ -214,30 +141,35 @@ In the whitepaper’s illustrative model, separating the encrypted .env file fro
 
 <div markdown="block">
 
+## <span id="security-controls"><span id="agent-controls">Your secrets tooling, built to fit.</span></span>
+{: #tooling}
+
+Choose where keys live, what the binary can do, and what agents can see. No central service required.
+{: .main-meta}
+
+{% include v3-requirement.md %}
+
+<style>.main .home-tooling td code { white-space: nowrap; }</style>
+
+<table class="main-data-table home-tooling">
+  <thead><tr><th scope="col">Need</th><th scope="col">How</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><a href="{{ '/docs/custody/' | relative_url }}">Key custody</a></th><td>OS keyring by default, or <a href="{{ '/docs/custody/env-keys/' | relative_url }}">.env.keys</a>, <a href="{{ '/docs/custody/1password/' | relative_url }}">1Password</a>, <a href="{{ '/docs/custody/bitwarden/' | relative_url }}">Bitwarden</a>, or <a href="{{ '/armor/' | relative_url }}">Armor</a>. <code>--custody</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/install/' | relative_url }}#customize-dotenvx">Custom builds</a></th><td>Strip telemetry entirely, or omit get and decrypt from production builds. <code>install --remove</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/dotenv-toml/' | relative_url }}">Agent controls</a></th><td>Declare required variables, allowed values, and which values to redact. <code>Dotenv.toml</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/cli/protect/' | relative_url }}">Commit protection</a></th><td>Stop unencrypted .env files from reaching Git or Docker builds. <code>protect</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/encryption-formats/' | relative_url }}#mlkem768">Post-quantum keys</a></th><td>Experimental ML-KEM-768 encryption. <code>--algorithm mlkem768</code></td></tr>
+    <tr><th scope="row"><a href="{{ '/docs/sdk/' | relative_url }}">SDKs</a></th><td>Load encrypted .env files directly in your language of choice.</td></tr>
+  </tbody>
+</table>
+
 ## <span id="who-holds-the-key"><span id="key-custody">Keys stay off laptops, and access ends when someone leaves.</span></span>
 {: #keys-off-laptops}
 
 Key custody with [Armor ⛨]({{ '/armor/' | relative_url }}).
 {: .main-meta}
 
-With [Armor]({{ '/armor/' | relative_url }}), private keys stay off your team’s devices. Teammates, agents, and workloads get permission to decrypt instead of a key file to pass around. Require approval before a protected key is released, and audit who requested it and when. When someone leaves, remove them from the team in Armor and their future key access ends, with no key files to chase down.
-{: .design-paragraph}
-
-Without Armor, your organization still retains custody of its private keys. By default, development keys live in each developer’s OS keyring and production keys in the deployment environment. You can also choose from [other custody options]({{ '/docs/custody/' | relative_url }}) like [1Password]({{ '/docs/custody/1password/' | relative_url }}) or [Bitwarden]({{ '/docs/custody/bitwarden/' | relative_url }}).
-{: .design-paragraph}
-
-## Security Controls
-
-{% include v3-requirement.md %}
-
-You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
-{: .design-paragraph}
-
-## Agent Controls
-
-{% include v3-requirement.md %}
-
-Give coding agents a versioned policy for your app’s environment while keeping secret values separate. In [Dotenv.toml]({{ '/docs/dotenv-toml/' | relative_url }}), declare required variables, allowed values, and which values to redact. Strict validation can stop startup when a value fails a rule. Redaction masks matching values in command output.
+With [Armor]({{ '/armor/' | relative_url }}), private keys stay off your team’s devices. Teammates, agents, and workloads get permission to decrypt instead of a key file to pass around. Require approval before a protected key is released, and audit who requested it and when. When someone leaves, remove them from the team and their future key access ends.
 {: .design-paragraph}
 
 ## Performance

@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Keys off laptops, access you can end"
 social_title: "Dotenvx Armor · Keys off laptops, access you can end"
-description: "Armor holds your Dotenvx private keys. Teammates, agents, and deploys get permission to decrypt, not a key file. Offboarding, human approval, audit logs, and keys enclaved in your own cloud."
+description: "Armor holds your Dotenvx private keys. Teammates, agents, and deploys get permission to decrypt, not a key file. Offboarding, human approval, and audit logs."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: columns
@@ -110,22 +110,6 @@ Approve before a key is released.
 Turn on Guard for a key, and each new request for it waits for a person to approve or deny it. Use it for production keys and for agents that should not decrypt on their own.
 {: .design-paragraph}
 
-## Contain
-
-Decrypt without revealing the key.
-{: .main-meta}
-
-Turn on Contain for a key, and Armor decrypts on its side. Dotenvx sends ciphertext and gets back values, the private key is never sent to devices at runtime, and it can’t be revealed in the dashboard.
-{: .design-paragraph}
-
-## Enclaved Keys
-
-Or keep the key in your own cloud.
-{: .main-meta}
-
-Armor can generate a private key directly into AWS, Cloudflare, GitHub Actions, Heroku, Vercel, or Hatchbox. Armor keeps only the public key; the private key lives only in the service you chose.
-{: .design-paragraph}
-
 ## Sync
 
 Send secrets where your apps run.
@@ -136,10 +120,10 @@ Sync managed secrets to AWS Parameter Store or Secrets Manager, Vercel, Cloudfla
 
 ## Post-Quantum Ready
 
-ML-KEM-768 keys work with Armor.
+Experimental ML-KEM-768 keys work with Armor.
 {: .main-meta}
 
-Encrypt with `--algorithm mlkem768` and move keys in and out with `armor up` and `armor down`. Contain works with them too.
+Encrypt with `--algorithm mlkem768` and move keys in and out with `armor up` and `armor down`.
 {: .design-paragraph}
 
 </div>

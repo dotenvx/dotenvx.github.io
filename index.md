@@ -230,7 +230,7 @@ Without Armor, your organization still retains custody of its private keys. By d
 
 {% include v3-requirement.md %}
 
-Commit protection is built in: [dotenvx protect]({{ '/docs/cli/protect/' | relative_url }}) keeps plaintext secrets and private keys out of your commits. You can also [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
+You can [customize your Dotenvx build]({{ '/docs/install/' | relative_url }}#customize-dotenvx) to meet your organization’s security requirements. For example, you can strip out telemetry entirely (not just turn it off), or omit the get and decrypt commands from production builds while keeping runtime secret injection.
 {: .design-paragraph}
 
 ## Agent Controls

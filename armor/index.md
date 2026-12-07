@@ -15,9 +15,9 @@ main_layout: columns
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [Pricing]({{ '/pricing/' | relative_url }})
+[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"}
 
-Starting at $5
+Pricing is changing. Talk to us at [support@dotenvx.com](mailto:support@dotenvx.com).
 {: .main-meta}
 
 ## How Armor Works

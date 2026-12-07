@@ -36,7 +36,7 @@ Put your keys in Armor.
 Control access across your team.
 
 - Everything in Member
-- Per-key and per-secret access rules
+- Per-key access rules
 - Automation tokens
 - 90-day audit history
 - 1,000,000 events/month
@@ -51,7 +51,5 @@ Control access across your team.
 <summary>Seats and usage</summary>
 
 Member includes a 5-day trial. Add seats for $15/month each on Member, or $90/month per 10 seats on Business.
-
-Additional usage is priced per 10,000 audit events: $1 prepaid for Member, or $0.25 billed monthly for Business. Member access pauses when available usage runs out. Business access continues beyond the included allowance.
 
 </details>

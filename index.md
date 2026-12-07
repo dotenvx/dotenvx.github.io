@@ -54,6 +54,4 @@ A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by
 **Principles**  
 From the creator of dotenv. Secrets are the glue of everything you build, so they should live with your code, not in someone else's cloud.
 
-Own your secrets. Don't rent them.
-
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage bottom Install button"}

@@ -43,7 +43,7 @@ global_options: true
 
 ```console
 $ dotenvx set HELLO World
-◈ encrypted HELLO (.env)
+◈ encrypted HELLO (.env) (03F 90F) — private key stored in Keychain
 ```
 {: copy="dotenvx set HELLO World"}
 

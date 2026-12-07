@@ -80,7 +80,7 @@ Encrypt your .env file. Your secrets stay safely encrypted at rest.
 
 ```console
 $ dotenvx encrypt
-◈ encrypted (.env)
+◈ encrypted .env (03F 90F) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt"}
 
@@ -88,7 +88,7 @@ And then decrypt and inject them at runtime - just in time.
 
 ```console
 $ dotenvx run -- node index.js
-⟐ injected env (14) from .env
+⟐ injected env (14) from .env (03F 90F) — private key stored in Keychain
 ```
 {: copy="dotenvx run -- node index.js"}
 

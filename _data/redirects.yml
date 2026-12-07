@@ -4,6 +4,7 @@
 "/docs/armor/production/": "/docs/quickstart/"
 "/docs/cli-quickstart/": "/docs/quickstart/"
 "/docs/cloudflare-workers/": "/docs/cloudflare/"
+"/docs/custody/armor/heroku/": "/docs/custody/armor/"
 "/docs/custody/keychain/": "/docs/custody/keyring/#keychain"
 "/docs/custody/credential-manager/": "/docs/custody/keyring/#credential-manager"
 "/docs/custody/secret-service/": "/docs/custody/keyring/#secret-service"

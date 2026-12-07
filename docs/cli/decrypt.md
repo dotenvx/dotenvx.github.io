@@ -29,7 +29,7 @@ global_options: true
 
 ```console
 $ dotenvx decrypt
-◇ decrypted (.env)
+◇ decrypted .env (03F 90F) — private key stored in Keychain
 ```
 {: copy="dotenvx decrypt"}
 

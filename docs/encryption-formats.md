@@ -1,6 +1,6 @@
 ---
 title: Encryption Formats
-description: "Specifications for Dotenvx Classic and 3 keys and ciphertext, plus the proposed upcoming ML-KEM-768 suite."
+description: "Specifications for Dotenvx Classic and 3 keys and ciphertext, plus the experimental ML-KEM-768 suite."
 permalink: /docs/encryption-formats/
 ---
 
@@ -8,7 +8,7 @@ Dotenvx has two supported encryption formats: [Classic](#classic) and [3](#3). E
 
 This reference describes the formats implemented by Dotenvx 3. For file usage, see [.env (encrypted)](/docs/encrypted-env-file/) and [.env.keys](/docs/env-keys-file/).
 
-The upcoming [ML-KEM-768 suite](#mlkem768-proposed) is documented separately below as a proposal. Its wire format is not final.
+Dotenvx 3 also supports an experimental post-quantum [ML-KEM-768 suite](#mlkem768), documented separately below.
 
 ## Classic
 {: #classic}
@@ -209,16 +209,16 @@ The encryption format describes the serialized key and ciphertext values. The su
 
 For environment-specific files, use the corresponding suffix on the key variable names: `.env.production` uses `DOTENV_PUBLIC_KEY_PRODUCTION` and `DOTENV_PRIVATE_KEY_PRODUCTION`. These variable names and file conventions do not change the serialized encryption format.
 
-## ML-KEM-768 — proposed
-{: #mlkem768-proposed}
+## ML-KEM-768
+{: #mlkem768}
 
-**Upcoming proposal.** This section records the agreed envelope, encoding, key identifier, cryptography, and CLI-selection decisions for a planned post-quantum suite. It is not a statement of currently available support. Envelope-header authentication through additional authenticated data (AAD) remains an open design decision.
+<span id="mlkem768-proposed"></span>**Experimental.** ML-KEM-768 is built into Dotenvx 3. It uses the published `ecies-post-quantum` 0.1.2 release, which has not had an independent security audit.
 
-Dotenvx’s upcoming post-quantum encryption suite uses `ecies-post-quantum`: **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**, with a 16-byte nonce and a 16-byte authentication tag.
+Dotenvx’s post-quantum encryption suite uses `ecies-post-quantum`: **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**, with a 16-byte nonce and a 16-byte authentication tag.
 
 It is a standalone post-quantum suite. It does not combine ML-KEM with secp256k1.
 
-The proposed envelope identifies the format version and algorithms explicitly:
+The envelope identifies the format version and algorithms explicitly:
 
 ```text
 DOTENV-PUBLIC-KEY-3-MLKEM768-<base64-public-key>
@@ -294,7 +294,7 @@ HELLO="DOTENV-CIPHERTEXT-3-MLKEM768-AES256GCM-<kid>-<base64-payload>"
 
 `AES256GCM` denotes AES-256-GCM with the suite’s fixed 16-byte nonce and 16-byte tag, matching the nonce and tag lengths of Dotenvx’s existing secp256k1 suite. Keep the algorithm name `AES256GCM`; do not add a `16` suffix.
 
-Whether envelope metadata is authenticated through AAD is still open. The agreed payload layout does not settle that question.
+Envelope metadata is not supplied as additional authenticated data (AAD).
 
 ### Sizes
 {: #mlkem768-sizes}
@@ -319,21 +319,14 @@ Moving to ML-KEM requires generating a new keypair and actually re-encrypting va
 
 Previously committed ciphertext remains protected by its original algorithm.
 
-### Open decisions
-{: #mlkem768-open-decisions}
-
-Encoding, KID derivation and length, payload layout, algorithm names, and the CLI-selection flag above are agreed decisions within this proposed/upcoming format.
-
-**Remaining open question:** whether envelope-header metadata is authenticated as additional authenticated data (AAD), and, if so, which bytes are included. Do not assume either that the headers are authenticated or that they are excluded.
-
-### Proposed CLI selection
+### CLI selection
 {: #mlkem768-cli}
 
-The agreed algorithm-selection flag is **`--algo`**. The proposed key-generation usage is:
+Select the algorithm with `--algo` when `encrypt` or `set` creates a new keypair:
 
-```text
-dotenvx keypair --algo mlkem768
+```console
+$ dotenvx encrypt --algo mlkem768
 ```
-{: copy="false"}
+{: copy="dotenvx encrypt --algo mlkem768"}
 
-Keep algorithm selection separate from envelope-format selection: `--algo mlkem768` selects the cryptography, while `--format 3` selects its representation. Encryption would then follow the public key’s declared algorithm. The flag choice is agreed for this proposal; the example does not claim currently available CLI support.
+`--algo` selects the cryptography, while `--format 3` selects the representation. ML-KEM supports format 3 only. After that, `encrypt`, `set`, `get`, and `run` follow the algorithm declared by the public key or ciphertext, so no flag is needed. `--algo` does not convert an already encrypted file. See [encrypt --algo](/docs/cli/encrypt/#algo).

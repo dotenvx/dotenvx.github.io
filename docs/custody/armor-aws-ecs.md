@@ -349,9 +349,3 @@ $ aws ecs update-service --cluster armor-demo --service armor-demo --force-new-d
 {: copy="aws ecs update-service --cluster armor-demo --service armor-demo --force-new-deployment"}
 
 That's it! Your ECS service starts from encrypted configuration, with Armor controlling access to its private key and recording the key-access request.
-
-## Deployment verification
-
-This guide adapts the documented Armored-key workflow to an ECS Fargate task using AWS secret injection, an execution role, and CloudWatch Logs. Live AWS deployment and the current installer/add-on behavior inside this image remain unverified. AWS documentation requests were blocked from this authoring environment.
-
-Before adopting the setup, run the walkthrough in staging and confirm successful secret injection, startup, audit delivery, Guard timing, blocked-Armor restarts, and token rotation. Check the linked AWS references for your region, network design, and IAM policies.

@@ -24,8 +24,7 @@ $ dotenvx run -- yourapp
 git commit -am \"encrypted .env\"
 dotenvx run -- yourapp"}
 
-Free. Open source. 25M installs a week.  
-[Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage v2 Install button"}
+[Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage v2 Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage v2 Quickstart button"}
 
 ---
 

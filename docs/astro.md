@@ -222,7 +222,7 @@ Open your deployed app's URL to see Hello Production.
 
 Use the start script for production; preview is for checking a build locally.
 
-[**Deploy with a private key** Alternative →](/docs/astro/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 ## Conclusion
 

@@ -260,7 +260,7 @@ Compose passes the Armor token to the container. DOTENV_FILE selects .env.produc
 
 For your own long-running server, use up -d. To remove the demo container and network, run docker compose -f compose.production.yaml down while the token is still available to Compose.
 
-[**Deploy with a private key** Alternative →](/docs/docker-compose/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 [**Build-time secrets** Alternative →](/docs/docker-compose/build-secrets/){: .side-path}
 

@@ -220,7 +220,7 @@ Open your deployed app's URL to see Hello Production.
 
 [**Build-time configuration** Alternative →](/docs/react-router/build-time/){: .side-path}
 
-[**Deploy with a private key** Alternative →](/docs/react-router/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 For custom servers or edge hosts, use the matching [React Router deployment setup](https://reactrouter.com/start/framework/deploying); the start script above targets Node.js.
 

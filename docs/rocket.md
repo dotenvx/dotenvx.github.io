@@ -13,8 +13,8 @@ redirect_from:
     <span class="design-list-meta">dotenvx, Rocket, and Docker</span>
   </li>
   <li>
-    <a class="design-link" href="/docs/platforms/heroku">Heroku</a>
-    <span class="design-list-meta">dotenvx, Rocket, and Heroku</span>
+    <a class="design-link" href="/docs/deploy/">Any host</a>
+    <span class="design-list-meta">dotenvx, Rocket, and your host’s env vars</span>
   </li>
 {% endcapture %}
 

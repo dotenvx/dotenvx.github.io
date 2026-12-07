@@ -229,7 +229,7 @@ Open your deployed app's URL to see Hello Production.
 
 [**Static generation** Alternative →](/docs/nuxt/static-generation/){: .side-path}
 
-[**Deploy with a private key** Alternative →](/docs/nuxt/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 For serverless or edge deployments, follow your platform’s [Nuxt deployment preset](https://nuxt.com/docs/4.x/getting-started/deployment); the scripts above target a Node server.
 

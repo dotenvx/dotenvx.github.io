@@ -208,7 +208,7 @@ Open your deployed app's URL to see Hello Production.
 
 [**Other server setups** Alternative →](/docs/remix/server-setups/){: .side-path}
 
-[**Deploy with a private key** Alternative →](/docs/remix/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 ## Conclusion
 

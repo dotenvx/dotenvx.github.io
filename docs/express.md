@@ -202,7 +202,7 @@ Open your deployed app's URL to see Hello Production.
 
 {% include components/design-browser.html url="https://your-app.example.com" text="Hello Production" %}
 
-[**Deploy with a private key** Alternative →](/docs/express/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 ## Conclusion
 

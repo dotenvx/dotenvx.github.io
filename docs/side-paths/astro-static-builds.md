@@ -50,7 +50,7 @@ $ npm run build
 ```
 {: copy="npm run build" package-manager="npm"}
 
-For a local build, use the [private key alternative](/docs/astro/deploy-private-key/) and provide DOTENV_PRIVATE_KEY_PRODUCTION to your local build environment.
+For a local build, use the [private key alternative](/docs/deploy/) and provide DOTENV_PRIVATE_KEY_PRODUCTION to your local build environment.
 
 ## Deploy
 

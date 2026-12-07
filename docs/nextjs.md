@@ -216,7 +216,7 @@ Visit [https://your-app.vercel.app/api/hello](https://your-app.vercel.app/api/he
 
 {% include components/design-browser.html url="https://your-app.vercel.app/api/hello" text="Hello Production" %}
 
-[**Not using Armor?** Alternative →](/docs/nextjs/deploy-private-key/){: .side-path}
+[**Not using Armor?** Alternative →](/docs/deploy/){: .side-path}
 
 ## Conclusion
 

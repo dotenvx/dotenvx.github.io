@@ -240,7 +240,7 @@ Open your deployed app's URL to see Hello Production.
 
 [**Build-time configuration** Alternative →](/docs/tanstack-start/build-time/){: .side-path}
 
-[**Deploy with a private key** Alternative →](/docs/tanstack-start/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 For serverless or edge deployments, follow your platform’s [TanStack Start hosting setup](https://tanstack.com/start/latest/docs/framework/react/guide/hosting); the scripts above target a Node server.
 

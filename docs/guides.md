@@ -57,30 +57,11 @@ guide_sections:
         icon: bun
   - title: Platforms
     links:
-      - label: AWS Lambda
-        href: /docs/platforms/aws-lambda/
-        icon: aws
       - label: Cloudflare
         href: /docs/cloudflare/
         icon: cloudflare
-      - label: DigitalOcean
-        href: /docs/platforms/digital-ocean/
-        icon: digitalocean
-      - label: Fly
-        href: /docs/platforms/fly/
-        icon: fly
-      - label: Heroku
-        href: /docs/platforms/heroku/
-        icon: heroku
-      - label: Netlify
-        href: /docs/platforms/netlify/
-        icon: netlify
-      - label: Railway
-        href: /docs/platforms/railway/
-        icon: railway
-      - label: Render
-        href: /docs/platforms/render/
-        icon: render
+      - label: Any host
+        href: /docs/deploy/
       - label: Vercel (Next.js)
         href: /docs/nextjs/
         icon: vercel

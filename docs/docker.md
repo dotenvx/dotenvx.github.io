@@ -212,7 +212,7 @@ Hello Production
 
 Rebuild hello-docker after changing its Dockerfile or encrypted files. For repeatable releases, pin your base image and Dotenvx version or image digest.
 
-[**Deploy with a private key** Alternative →](/docs/docker/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 [**Build-time secrets** Alternative →](/docs/docker/build-secrets/){: .side-path}
 

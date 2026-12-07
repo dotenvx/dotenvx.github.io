@@ -172,7 +172,7 @@ Hello Production
 
 Dotenvx loads and decrypts .env.production with your Armored Key ⛨
 
-[**Not using Armor?** Alternative →](/docs/nodejs/deploy-private-key/){: .side-path}
+[**Not using Armor?** Alternative →](/docs/deploy/){: .side-path}
 
 ## Conclusion
 

@@ -247,7 +247,7 @@ Open your deployed app's URL to see Hello Production.
 
 [**Build-time variables** Alternative →](/docs/sveltekit/build-time-variables/){: .side-path}
 
-[**Deploy with a private key** Alternative →](/docs/sveltekit/deploy-private-key/){: .side-path}
+[**Deploy with a private key** Alternative →](/docs/deploy/){: .side-path}
 
 For serverless or edge deployments, follow your platform’s [SvelteKit adapter](https://svelte.dev/docs/kit/adapters) and secret configuration; the start script above runs a standalone Node server.
 

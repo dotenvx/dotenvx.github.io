@@ -36,5 +36,3 @@ global_options: true
 ---
 
 Inspect and manage local Armor settings. Choose a setting below.
-
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).

@@ -1,12 +1,4 @@
 [
-  "armor",
   "1password",
-  "bitwarden",
-  "native",
-  "protect",
-  "ls",
-  "genexample",
-  "gitignore",
-  "precommit",
-  "prebuild"
+  "bitwarden"
 ]

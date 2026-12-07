@@ -45,13 +45,11 @@ HELLO="Secret"
 
 ```console
 $ dotenvx encrypt
-◈ encrypted .env (039 D06) via .env.keys ⛉
+◈ encrypted .env (039 D06) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt"}
 
-(When prompted, choose *Classic (.env.keys)*.)
-
-Your .env values become ciphertext. The private key that unlocks them goes in .env.keys.
+Your .env values become ciphertext. The private key that unlocks them goes in your OS keyring: Keychain on macOS, Credential Manager on Windows, or Secret Service on Linux. Where no keyring is available, such as in CI, it goes in a .env.keys file instead. To always use .env.keys, run `dotenvx encrypt --custody env-keys`.
 
 ## Commit
 
@@ -76,7 +74,7 @@ $ git commit -m "encrypt .env"
 git add .gitignore
 git commit -m \"encrypt .env\""}
 
-Keep .env.keys private and backed up. It holds the key you need to decrypt your secrets. Share the key manually with your team or use [Armor](/armor/) or [other custody options](/docs/custody/).
+Keep your private key backed up. You need it to decrypt your secrets. Share the key manually with your team or use [Armor](/armor/) or [other custody options](/docs/custody/).
 
 ## Ship
 
@@ -91,12 +89,12 @@ Run your app with Dotenvx:
 
 ```console
 $ dotenvx run -- node index.js
-⟐ injected env (2) from .env (039 D06) via .env.keys ⛉
+⟐ injected env (2) from .env (039 D06) — private key stored in Keychain
 Hello Secret
 ```
 {: copy="dotenvx run -- node index.js"}
 
-Dotenvx reads the key from .env.keys, decrypts your values, and injects them into your app at runtime. Replace node index.js with your own app’s command.
+Dotenvx reads the key from your keyring, decrypts your values, and injects them into your app at runtime. Replace node index.js with your own app’s command.
 
 That’s it! You’ve encrypted your secrets and loaded them into your app with Dotenvx.
 
@@ -117,20 +115,19 @@ HELLO="production"
 
 ```console
 $ dotenvx encrypt -f .env.production
-◈ encrypted .env.production (03A 61D) via .env.keys ⛉
+◈ encrypted .env.production (03A 61D) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt -f .env.production"}
 
-Choose *Classic (.env.keys)* again. Dotenvx adds a separate production key to .env.keys.
+Dotenvx creates a separate production key. Print it:
 
-```dotenv
-# .env.keys
-DOTENV_PRIVATE_KEY="<development-private-key>"
-DOTENV_PRIVATE_KEY_PRODUCTION="<production-private-key>"
+```console
+$ dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
+DOTENV-PRIVATE-KEY-3-SECP256K1-<production-private-key>
 ```
-{: .filename-comment}
+{: copy="dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
 
-Copy the value named DOTENV_PRIVATE_KEY_PRODUCTION into an environment variable with that same name in your deployment settings.
+Copy that value into an environment variable named DOTENV_PRIVATE_KEY_PRODUCTION in your deployment settings.
 
 Commit the encrypted production file:
 
@@ -145,7 +142,7 @@ Run your deployed app with:
 
 ```console
 $ dotenvx run -f .env.production -- node index.js
-⟐ injected env (2) from .env.production (03A 61D) via .env.keys ⛉
+⟐ injected env (2) from .env.production (03A 61D) — private key provided by environment
 Hello production
 ```
 {: copy="dotenvx run -f .env.production -- node index.js"}

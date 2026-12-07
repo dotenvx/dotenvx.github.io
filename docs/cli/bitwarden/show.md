@@ -23,8 +23,6 @@ Replace DOTENV_PUBLIC_KEY with the public key of the stored keypair. The JSON ou
 
 Requires the bitwarden build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
 
-These examples use the syntax documented for the feature-enabled build.
-
 ## Select a stored keypair
 
 Supply the public key of the pair you want to retrieve. Replace the example identifier with that public key. Redirecting stdout keeps the private key out of the terminal.

@@ -11,10 +11,6 @@ options:
   href: "/docs/cli/bitwarden-up/"
 - title: bitwarden down
   href: "/docs/cli/bitwarden-down/"
-- title: bitwarden push
-  href: "/docs/cli/bitwarden-push/"
-- title: bitwarden pull
-  href: "/docs/cli/bitwarden-pull/"
 - title: bitwarden list
   href: "/docs/cli/bitwarden/list/"
 - title: bitwarden show

@@ -21,7 +21,7 @@ The main guide reads HELLO at request time. If your app needs values during the 
 ```
 {: label="package.json"}
 
-Make DOTENV_PRIVATE_KEY_PRODUCTION available to both the build job and the server. An Enclaved Key assigned to one resource does not automatically grant access to another.
+Make DOTENV_PRIVATE_KEY_PRODUCTION available to both the build job and the server. With an Armored Key, set DOTENVX_ARMOR_TOKEN in both places instead.
 
 Run npm run build. Public variables and prerendered data are fixed in the output; changing them requires rebuilding.
 

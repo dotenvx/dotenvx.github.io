@@ -10,7 +10,7 @@ side_path_kind: Alternative
 secrets_artifact: true
 ---
 
-For a deployment without Armor Enclaves, encrypt .env.production and choose **Classic (.env.keys)**, storing its key in .env.keys:
+For a deployment without Armor, encrypt .env.production and print its private key:
 
 ```console
 $ dotenvx encrypt -f .env.production

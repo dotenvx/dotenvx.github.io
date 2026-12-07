@@ -33,9 +33,7 @@ $ dotenvx precommit
 ```
 {: copy="dotenvx precommit"}
 
-Requires the precommit build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-Core 3.0.0-rc2 requires the precommit feature even to display command help. The worked examples below use Dotenvx 2.38.2.
+Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dotenvx protect](/docs/cli/protect/) instead.
 
 ## Check staged files
 

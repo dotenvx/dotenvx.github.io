@@ -23,8 +23,12 @@ options:
   href: "/docs/cli/encrypt-token/"
 - title: encrypt --with
   href: "/docs/cli/encrypt-with/"
+- title: encrypt --custody
+  href: "/docs/cli/encrypt/#custody"
 - title: encrypt --algo
   href: "/docs/cli/encrypt/#algo"
+- title: encrypt --format
+  href: "/docs/cli/encrypt/#format"
 - title: encrypt --stdout
   href: "/docs/cli/encrypt-stdout/"
 - title: encrypt --no-create
@@ -37,17 +41,17 @@ global_options: true
 
 ```console
 $ dotenvx encrypt
-◈ encrypted (.env)
+◈ encrypted .env (02F 50C) — private key stored in Keychain
 ```
 {: copy="dotenvx encrypt"}
 
 Use [Dotenv.toml storage policy](/docs/dotenv-toml/) to select which values remain encrypted or plaintext.
 
-Run each example in its own empty directory with a POSIX shell. Use Classic custody when prompted. The examples use dummy values and keep the private key in a local key file.
+Run each example in its own empty directory with a POSIX shell. The examples use dummy values. New private keys go to your OS keyring, or to `.env.keys` when no keyring is available, such as in CI. Use [`--custody`](#custody) to choose.
 
 ## Encrypt in place
 
-Encrypt values in the default `.env` file. With Classic custody, Dotenvx writes the public key into the env file and stores the matching private key in `.env.keys`. Check that the value is encrypted on disk, then read it back with the matching key.
+Encrypt values in the default `.env` file. Dotenvx writes the public key into the env file and stores the matching private key in your OS keyring. Check that the value is encrypted on disk, then read it back with the matching key.
 
 ```console
 $ echo 'HELLO=World' > .env
@@ -78,18 +82,18 @@ dotenvx get HELLO -f .env.production"}
 
 ## `--keys-file` (-fk)
 
-Choose where Classic custody writes the private key. By default, Dotenvx uses the `.env.keys` file beside the env file. Use the same key-file path when reading the result.
+Choose where `.env.keys` custody writes the private key. By default, Dotenvx uses the `.env.keys` file beside the env file. Use the same key-file path when reading the result.
 
 ```console
 $ echo 'HELLO=World' > .env
 $ mkdir -p private
-$ dotenvx encrypt -fk private/.env.keys
+$ dotenvx encrypt --custody env-keys -fk private/.env.keys
 $ dotenvx get HELLO -fk private/.env.keys
 World
 ```
 {: copy="echo 'HELLO=World' > .env
 mkdir -p private
-dotenvx encrypt -fk private/.env.keys
+dotenvx encrypt --custody env-keys -fk private/.env.keys
 dotenvx get HELLO -fk private/.env.keys"}
 
 ## `--with`
@@ -98,7 +102,7 @@ Encrypt for a recipient using their public key. Use a fresh file or one already 
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ mkdir recipient
 $ echo 'HELLO=second' > recipient/.env
 $ dotenvx encrypt -f recipient/.env --with "$(dotenvx keypair DOTENV_PUBLIC_KEY)"
@@ -106,11 +110,27 @@ $ dotenvx get HELLO -f recipient/.env -fk .env.keys
 second
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 mkdir recipient
 echo 'HELLO=second' > recipient/.env
 dotenvx encrypt -f recipient/.env --with \"$(dotenvx keypair DOTENV_PUBLIC_KEY)\"
 dotenvx get HELLO -f recipient/.env -fk .env.keys"}
+
+## `--custody`
+{: #custody}
+
+Choose where a new private key is stored: `keyring`, `env-keys`, `armor`, `1password`, or `bitwarden`. Without it, Dotenvx uses your OS keyring and falls back to `.env.keys` when no keyring is available. Existing keys keep their custody; move them with the custodian's `up` and `down` commands.
+
+```console
+$ dotenvx encrypt --custody env-keys
+◈ encrypted .env (02F 50C) — private key stored in .env.keys
+$ dotenvx encrypt -f .env.production --custody armor
+◈ encrypted .env.production (03B 4F8) — private key stored in Armor ⛨
+```
+{: copy="dotenvx encrypt --custody env-keys
+dotenvx encrypt -f .env.production --custody armor"}
+
+`1password` and `bitwarden` require their install features. See [Custody](/docs/custody/) to compare the options.
 
 ## `--algo`
 {: #algo}
@@ -128,6 +148,7 @@ dotenvx get HELLO --strict --quiet
 ```
 
 ## `--format`
+{: #format}
 
 Select `classic` or `3` to migrate the env file and its matching local private keys. This example starts with Classic **format**, converts the file to Format 3, and verifies the value is still readable. Format and key custody are separate choices.
 
@@ -148,7 +169,7 @@ dotenvx get HELLO"}
 
 ## `--stdout`
 
-Write the encrypted env document to stdout while leaving the input file readable. Redirect the document to a separate file. With Classic custody, keep the key file generated for the encryption.
+Write the encrypted env document to stdout while leaving the input file readable. Redirect the document to a separate file. Keep the private key generated for the encryption.
 
 ```console
 $ echo 'HELLO=World' > .env
@@ -211,7 +232,7 @@ grep '^PORT=' .env"}
 
 ## `--token` (Armor)
 
-The [Armor token option](/docs/cli/encrypt-token/) is for builds that support armored keys. Core 3.0.0-rc2 rejects this flag. The linked guide uses the token already provided by your deployment environment.
+The [Armor token option](/docs/cli/encrypt-token/) supplies a token for armored keys. The linked guide uses the token already provided by your deployment environment.
 
 ```console
 $ dotenvx encrypt --token "$DOTENVX_ARMOR_TOKEN"

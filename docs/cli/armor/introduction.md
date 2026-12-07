@@ -29,10 +29,6 @@ options:
   href: "/docs/cli/armor/up/"
 - title: armor down
   href: "/docs/cli/armor/down/"
-- title: armor push
-  href: "/docs/cli/armor/push/"
-- title: armor pull
-  href: "/docs/cli/armor/pull/"
 - title: armor list
   href: "/docs/cli/armor/list/"
 - title: armor show
@@ -57,5 +53,3 @@ global_options: true
 $ dotenvx armor up
 ```
 {: copy="dotenvx armor up"}
-
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).

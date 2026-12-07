@@ -139,15 +139,15 @@ Hello World
 
 ## `--keys-file` (-fk)
 
-By default, Dotenvx looks for `.env.keys` beside the env file. Use `-fk` to select a different key file or its directory. In this example, encrypt the sample file with Classic custody, then move the generated key file into a private directory. `--env-keys-file` is an alias.
+By default, Dotenvx looks for `.env.keys` beside the env file. Use `-fk` to select a different key file or its directory. In this example, encrypt the sample file with `--custody env-keys`, then move the generated key file into a private directory.
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ mkdir -p private
 $ mv .env.keys private/.env.keys
 $ dotenvx run -fk private -- node index.js
 ```
-{: copy="dotenvx encrypt
+{: copy="dotenvx encrypt --custody env-keys
 mkdir -p private
 mv .env.keys private/.env.keys
 dotenvx run -fk private -- node index.js"}
@@ -207,7 +207,7 @@ Hello fallback
 
 ## `--convention`
 
-Select a file-loading convention by name. `nextjs` and `flow` are available in Core 3.0.0-rc2.
+Select a file-loading convention by name. `nextjs` and `flow` are available.
 
 ```console
 $ dotenvx run --convention=nextjs -- node index.js
@@ -250,7 +250,7 @@ Hello production local
 
 ## `--token` (Armor)
 
-The [Armor token option](/docs/cli/run-token/) supplies a token for retrieving armored private keys. Core 3.0.0-rc2 rejects `--token`. The standalone guide shows this invocation for an installation that supports the flag, with the token already supplied by the deployment environment.
+The [Armor token option](/docs/cli/run-token/) supplies a token for retrieving armored private keys. The standalone guide shows this invocation with the token already supplied by the deployment environment.
 
 ```console
 $ dotenvx run --token "$DOTENVX_ARMOR_TOKEN" -- node index.js
@@ -428,7 +428,7 @@ $ dotenvx run --strict -f .env.missing -- node index.js || dotenvx run -f .env -
 
 ## Private keys at runtime
 
-For the default encrypted `.env`, inject its matching `DOTENV_PRIVATE_KEY` through your host’s secret settings. The same run command works when the key is stored locally in `.env.keys`. To try the local path, encrypt the sample file with Classic custody first.
+For the default encrypted `.env`, inject its matching `DOTENV_PRIVATE_KEY` through your host’s secret settings. The same run command works when the key is stored locally in `.env.keys`. To try the local path, encrypt the sample file with `--custody env-keys` first.
 
 ```console
 $ dotenvx encrypt

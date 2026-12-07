@@ -47,13 +47,9 @@ $ dotenvx armor down --token token --team team
 ```
 {: copy="dotenvx armor down --token token --team team"}
 
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-The examples below use the command syntax from Dotenvx 2.38.2 help. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
-
 ## --file (-f)
 
-Move the matching armored key back to local custody for a particular env file. This example selects the production env file.
+Move the matching armored key back to your OS keyring, or to .env.keys when no keyring is available, for a particular env file. This example selects the production env file.
 
 ```console
 $ dotenvx armor down -f .env.production

@@ -39,12 +39,12 @@ Sign in on each machine that needs access.
 ## Encrypt
 {: #store}
 
-From the project directory containing your .env file, encrypt and choose **more**, then **Bitwarden** when prompted.
+From the project directory containing your .env file, encrypt with `--custody bitwarden`.
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody bitwarden
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody bitwarden"}
 
 Dotenvx prompts to unlock your vault if needed, encrypts your .env file, and stores the private key in Bitwarden. Commit the encrypted .env file with your code.
 

@@ -122,18 +122,18 @@ mkdir -p apps/web
 
 ## `--keys-file` (-fk)
 
-Read an encrypted value using a separate key file. By default Dotenvx looks for `.env.keys` beside the env file. Choose Classic custody if prompted in this example.
+Read an encrypted value using a separate key file. By default Dotenvx looks for `.env.keys` beside the env file.
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 $ mkdir -p private
 $ mv .env.keys private/.env.keys
 $ dotenvx get HELLO -fk private/.env.keys
 World
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx encrypt
+dotenvx encrypt --custody env-keys
 mkdir -p private
 mv .env.keys private/.env.keys
 dotenvx get HELLO -fk private/.env.keys"}
@@ -290,7 +290,7 @@ dotenvx get --format eval-export"}
 
 ## `--token` (Armor)
 
-The [Armor token option](/docs/cli/get-token/) supplies a token for a build that supports armored keys. Core 3.0.0-rc2 rejects this flag. For an Armor-enabled installation with `DOTENVX_ARMOR_TOKEN` already configured:
+The [Armor token option](/docs/cli/get-token/) supplies a token. With `DOTENVX_ARMOR_TOKEN` already configured:
 
 ```console
 $ dotenvx get HELLO --token "$DOTENVX_ARMOR_TOKEN"

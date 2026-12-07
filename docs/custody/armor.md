@@ -11,16 +11,9 @@ eyebrow_href: "/docs/custody/"
 mark: Armor
 ---
 
-## Install
-
-Add Armor to your Dotenvx installation.
-
 {% include v3-requirement.md %}
 
-```console
-$ dotenvx install --add armor
-```
-{: copy="dotenvx install --add armor"}
+Armor is included in every Dotenvx install.
 
 ## Login
 {: #log-in}
@@ -36,16 +29,15 @@ Sign in on each machine that needs access.
 
 ## Encrypt
 
-Encrypt and choose Armor when prompted.
+Encrypt with `--custody armor`.
 
 ```console
-$ dotenvx encrypt
-? Choose private key custody
-  ⛉ Classic (.env.keys)
-❯ ⛨ Armor (Off-device keys)
-  … more
+$ dotenvx encrypt --custody armor
+◈ encrypted .env (031 F20) — private key stored in Armor ⛨
 ```
-{: .custody-prompt copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody armor"}
+
+Already using .env.keys? Run [dotenvx armor up](/docs/cli/armor/up/) to move an existing key instead.
 
 ## Run
 
@@ -53,7 +45,7 @@ When you run your app, Dotenvx gets the private key from Armor and loads your de
 
 ```console
 $ dotenvx run -- node index.js
-⟐ injected env (3) from .env (031 F20) via Armor ⛨
+⟐ injected env (3) from .env (031 F20) — private key stored in Armor ⛨
 ```
 {: copy="dotenvx run -- node index.js"}
 

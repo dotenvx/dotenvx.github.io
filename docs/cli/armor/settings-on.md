@@ -19,10 +19,6 @@ $ dotenvx armor settings on
 ```
 {: copy="dotenvx armor settings on"}
 
-Requires the armor build feature. Add it with [dotenvx install --add](/docs/cli/install-add/).
-
-The examples below use the command syntax from Dotenvx 2.38.2 help. Core 3.0.0-rc2 requires the Armor feature to display subcommand help.
-
 ## Check the resulting status
 
 Enable Armor, then read its status. An on status also requires a signed-in account.

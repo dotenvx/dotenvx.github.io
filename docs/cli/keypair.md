@@ -43,7 +43,7 @@ $ dotenvx keypair
 
 The default JSON output includes the private key. Select a public key by name when that is all you need. If a trusted local program needs the private key, pipe the output directly to it. Keep key values out of terminal recordings, CI logs, and shared files.
 
-These examples use a POSIX shell, jq, and dummy values. Run the first example in an empty directory and choose Classic custody if prompted. The later examples use those files.
+These examples use a POSIX shell, jq, and dummy values. Run the first example in an empty directory. The later examples use those files.
 
 ## Inspect the key names
 
@@ -133,7 +133,7 @@ $ dotenvx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null
 
 ## --token (Armor)
 
-Supply an Armor access token for this command. This option applies to Armor-enabled builds. Core 3.0.0-rc2 rejects it.
+Supply an Armor access token for this command.
 
 ## Command help
 

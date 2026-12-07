@@ -45,11 +45,11 @@ HELLO="Secret"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt
+$ dotenvx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dotenvx encrypt --custody env-keys"}
 
-When prompted, choose **Classic (.env.keys)** and store the private key in .env.keys. Your .env now contains encrypted values; .env.keys unlocks them.
+The --custody env-keys flag stores the private key in .env.keys. Your .env now contains encrypted values; .env.keys unlocks them.
 
 ## Commit
 
@@ -135,13 +135,6 @@ For an existing app, copy its code and install dependencies before the entrypoin
 
 ## Share
 
-Install the [Armor feature](/docs/cli/install-add/) before using Armor commands:
-
-```console
-$ dotenvx install --add armor
-```
-{: copy="dotenvx install --add armor"}
-
 Share access with Dotenvx Armor ⛨
 
 Log in, armor your development key, and invite your teammate:
@@ -177,14 +170,14 @@ Create .env.production:
 HELLO="Production"
 ```
 
-Encrypt it with an Enclaved Key ◊:
+Encrypt it with an Armored Key ⛨:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dotenvx encrypt -f .env.production --custody armor
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dotenvx encrypt -f .env.production --custody armor"}
 
-When prompted, choose **Armor**, then **Enclaved**, select your supported deployment service, connection, and resource, and use DOTENV_PRIVATE_KEY_PRODUCTION as the private key name. Choose the resource that runs your container.
+Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor.
 
 Update the Dockerfile's COPY instruction to include the encrypted production file:
 
@@ -205,17 +198,17 @@ git commit -m \"add encrypted production configuration\""}
 
 Build and publish the image using your deployment platform's usual workflow. The image build does not need the private key.
 
-In the container's runtime environment, set DOTENV_FILE to .env.production and make the provisioned DOTENV_PRIVATE_KEY_PRODUCTION available to the container. A secret configured only for the image builder will not reach the running app.
+In the container's runtime environment, set DOTENV_FILE to .env.production and set DOTENVX_ARMOR_TOKEN to your automation token. A secret configured only for the image builder will not reach the running app.
 
 Start the container with its default entrypoint and command. It prints Hello Production after decrypting .env.production. Keep .env.keys off the deployment image.
 
-For a host that already has DOTENV_PRIVATE_KEY_PRODUCTION in its shell environment, the equivalent Docker command is:
+For a host that already has DOTENVX_ARMOR_TOKEN in its shell environment, the equivalent Docker command is:
 
 ```console
-$ docker run --rm --env DOTENV_FILE=.env.production --env DOTENV_PRIVATE_KEY_PRODUCTION hello-docker
+$ docker run --rm --env DOTENV_FILE=.env.production --env DOTENVX_ARMOR_TOKEN hello-docker
 Hello Production
 ```
-{: copy="docker run --rm --env DOTENV_FILE=.env.production --env DOTENV_PRIVATE_KEY_PRODUCTION hello-docker"}
+{: copy="docker run --rm --env DOTENV_FILE=.env.production --env DOTENVX_ARMOR_TOKEN hello-docker"}
 
 Rebuild hello-docker after changing its Dockerfile or encrypted files. For repeatable releases, pin your base image and Dotenvx version or image digest.
 

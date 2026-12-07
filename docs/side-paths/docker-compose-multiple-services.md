@@ -11,14 +11,14 @@ side_path_kind: Alternative
 
 Give each service its own encrypted file and key. For this example, create .env.api with HELLO="API" and .env.worker with HELLO="Worker".
 
-Encrypt both. Choose **Classic (.env.keys)** and store the keys in .env.keys:
+Encrypt both. Store their keys in .env.keys:
 
 ```console
-$ dotenvx encrypt -f .env.api
-$ dotenvx encrypt -f .env.worker
+$ dotenvx encrypt -f .env.api --custody env-keys
+$ dotenvx encrypt -f .env.worker --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.api
-dotenvx encrypt -f .env.worker"}
+{: copy="dotenvx encrypt -f .env.api --custody env-keys
+dotenvx encrypt -f .env.worker --custody env-keys"}
 
 Change the main Dockerfile's COPY instruction to:
 

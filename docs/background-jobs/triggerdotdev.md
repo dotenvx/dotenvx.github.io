@@ -76,11 +76,11 @@ HELLO="production"
 ## Encrypt production
 
 ```console
-$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx encrypt -f .env.production --custody env-keys
 ```
-{: copy="npx dotenvx encrypt -f .env.production"}
+{: copy="npx dotenvx encrypt -f .env.production --custody env-keys"}
 
-Choose **Classic (.env.keys)** when prompted. Your `.env.production` file is now encrypted, and you have a `.env.keys` file.
+Your `.env.production` file is now encrypted, and you have a `.env.keys` file.
 
 ```dotenv
 #/-------------------[DOTENV_PUBLIC_KEY]--------------------/

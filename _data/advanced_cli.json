@@ -132,6 +132,16 @@
     "section_href": "/docs/cli/set/#--plain"
   },
   {
+    "label": "set --custody",
+    "href": "/docs/cli/set/#custody",
+    "section_href": "/docs/cli/set/#custody"
+  },
+  {
+    "label": "set --algo",
+    "href": "/docs/cli/set/#algo",
+    "section_href": "/docs/cli/set/#algo"
+  },
+  {
     "label": "set --no-create",
     "href": "/docs/cli/set-key-value-no-create/",
     "section_href": "/docs/cli/set/#--no-create"
@@ -168,6 +178,21 @@
     "label": "encrypt --with",
     "href": "/docs/cli/encrypt-with/",
     "section_href": "/docs/cli/encrypt/#--with"
+  },
+  {
+    "label": "encrypt --custody",
+    "href": "/docs/cli/encrypt/#custody",
+    "section_href": "/docs/cli/encrypt/#custody"
+  },
+  {
+    "label": "encrypt --algo",
+    "href": "/docs/cli/encrypt/#algo",
+    "section_href": "/docs/cli/encrypt/#algo"
+  },
+  {
+    "label": "encrypt --format",
+    "href": "/docs/cli/encrypt/#format",
+    "section_href": "/docs/cli/encrypt/#format"
   },
   {
     "label": "encrypt --stdout",
@@ -395,82 +420,54 @@
     "href": "/docs/cli/prebuild/"
   },
   {
-    "label": "native",
-    "href": "/docs/cli/native/"
+    "label": "keyring",
+    "href": "/docs/cli/keyring/"
   },
   {
-    "label": "native up",
-    "href": "/docs/cli/native/up/"
+    "label": "keyring up",
+    "href": "/docs/cli/keyring/up/"
   },
   {
-    "label": "native up --file",
-    "href": "/docs/cli/native/up-f/",
-    "section_href": "/docs/cli/native/up/#file--f"
+    "label": "keyring up --file",
+    "href": "/docs/cli/keyring/up-f/",
+    "section_href": "/docs/cli/keyring/up/#file--f"
   },
   {
-    "label": "native up --keys-file",
-    "href": "/docs/cli/native/up-fk/",
-    "section_href": "/docs/cli/native/up/#select-the-local-key-file--fk"
+    "label": "keyring up --keys-file",
+    "href": "/docs/cli/keyring/up-fk/",
+    "section_href": "/docs/cli/keyring/up/#select-the-local-key-file--fk"
   },
   {
-    "label": "native down",
-    "href": "/docs/cli/native/down/"
+    "label": "keyring down",
+    "href": "/docs/cli/keyring/down/"
   },
   {
-    "label": "native down --file",
-    "href": "/docs/cli/native-down-f/",
-    "section_href": "/docs/cli/native/down/#file--f"
+    "label": "keyring down --file",
+    "href": "/docs/cli/keyring-down-f/",
+    "section_href": "/docs/cli/keyring/down/#file--f"
   },
   {
-    "label": "native down --keys-file",
-    "href": "/docs/cli/native-down-fk/",
-    "section_href": "/docs/cli/native/down/#select-the-local-key-file--fk"
+    "label": "keyring down --keys-file",
+    "href": "/docs/cli/keyring-down-fk/",
+    "section_href": "/docs/cli/keyring/down/#select-the-local-key-file--fk"
   },
   {
-    "label": "native push",
-    "href": "/docs/cli/native/push/"
+    "label": "keyring list",
+    "href": "/docs/cli/keyring/list/"
   },
   {
-    "label": "native push --file",
-    "href": "/docs/cli/native-push-f/",
-    "section_href": "/docs/cli/native/push/#file--f"
+    "label": "keyring list --pretty-print",
+    "href": "/docs/cli/keyring/list-pretty-print/",
+    "section_href": "/docs/cli/keyring/list/#pretty-print"
   },
   {
-    "label": "native push --keys-file",
-    "href": "/docs/cli/native-push-fk/",
-    "section_href": "/docs/cli/native/push/#select-the-local-key-file--fk"
+    "label": "keyring show",
+    "href": "/docs/cli/keyring/show/"
   },
   {
-    "label": "native pull",
-    "href": "/docs/cli/native/pull/"
-  },
-  {
-    "label": "native pull --file",
-    "href": "/docs/cli/native-pull-f/",
-    "section_href": "/docs/cli/native/pull/#file--f"
-  },
-  {
-    "label": "native pull --keys-file",
-    "href": "/docs/cli/native-pull-fk/",
-    "section_href": "/docs/cli/native/pull/#select-the-local-key-file--fk"
-  },
-  {
-    "label": "native list",
-    "href": "/docs/cli/native/list/"
-  },
-  {
-    "label": "native list --pretty-print",
-    "href": "/docs/cli/native/list-pretty-print/",
-    "section_href": "/docs/cli/native/list/#pretty-print"
-  },
-  {
-    "label": "native show",
-    "href": "/docs/cli/native/show/"
-  },
-  {
-    "label": "native show --pretty-print",
-    "href": "/docs/cli/native/show-pretty-print/",
-    "section_href": "/docs/cli/native/show/#pretty-print"
+    "label": "keyring show --pretty-print",
+    "href": "/docs/cli/keyring/show-pretty-print/",
+    "section_href": "/docs/cli/keyring/show/#pretty-print"
   },
   {
     "label": "1password",
@@ -503,34 +500,6 @@
     "label": "1password down --keys-file",
     "href": "/docs/cli/1password-down-fk/",
     "section_href": "/docs/cli/1password-down/#select-the-local-key-file--fk"
-  },
-  {
-    "label": "1password push",
-    "href": "/docs/cli/1password-push/"
-  },
-  {
-    "label": "1password push --file",
-    "href": "/docs/cli/1password-push-f/",
-    "section_href": "/docs/cli/1password-push/#file--f"
-  },
-  {
-    "label": "1password push --keys-file",
-    "href": "/docs/cli/1password-push-fk/",
-    "section_href": "/docs/cli/1password-push/#select-the-local-key-file--fk"
-  },
-  {
-    "label": "1password pull",
-    "href": "/docs/cli/1password-pull/"
-  },
-  {
-    "label": "1password pull --file",
-    "href": "/docs/cli/1password-pull-f/",
-    "section_href": "/docs/cli/1password-pull/#file--f"
-  },
-  {
-    "label": "1password pull --keys-file",
-    "href": "/docs/cli/1password-pull-fk/",
-    "section_href": "/docs/cli/1password-pull/#select-the-local-key-file--fk"
   },
   {
     "label": "1password list",
@@ -581,34 +550,6 @@
     "label": "bitwarden down --keys-file",
     "href": "/docs/cli/bitwarden-down-fk/",
     "section_href": "/docs/cli/bitwarden-down/#select-the-local-key-file--fk"
-  },
-  {
-    "label": "bitwarden push",
-    "href": "/docs/cli/bitwarden-push/"
-  },
-  {
-    "label": "bitwarden push --file",
-    "href": "/docs/cli/bitwarden-push-f/",
-    "section_href": "/docs/cli/bitwarden-push/#file--f"
-  },
-  {
-    "label": "bitwarden push --keys-file",
-    "href": "/docs/cli/bitwarden-push-fk/",
-    "section_href": "/docs/cli/bitwarden-push/#select-the-local-key-file--fk"
-  },
-  {
-    "label": "bitwarden pull",
-    "href": "/docs/cli/bitwarden-pull/"
-  },
-  {
-    "label": "bitwarden pull --file",
-    "href": "/docs/cli/bitwarden-pull-f/",
-    "section_href": "/docs/cli/bitwarden-pull/#file--f"
-  },
-  {
-    "label": "bitwarden pull --keys-file",
-    "href": "/docs/cli/bitwarden-pull-fk/",
-    "section_href": "/docs/cli/bitwarden-pull/#select-the-local-key-file--fk"
   },
   {
     "label": "bitwarden list",
@@ -669,44 +610,6 @@
     "label": "armor down --team",
     "href": "/docs/cli/armor-down-team/",
     "section_href": "/docs/cli/armor/down/#team"
-  },
-  {
-    "label": "armor push",
-    "href": "/docs/cli/armor/push/"
-  },
-  {
-    "label": "armor push --file",
-    "href": "/docs/cli/armor-push-f/",
-    "section_href": "/docs/cli/armor/push/#file--f"
-  },
-  {
-    "label": "armor push --token",
-    "href": "/docs/cli/armor-push-token/",
-    "section_href": "/docs/cli/armor/push/#token"
-  },
-  {
-    "label": "armor push --team",
-    "href": "/docs/cli/armor-push-team/",
-    "section_href": "/docs/cli/armor/push/#team"
-  },
-  {
-    "label": "armor pull",
-    "href": "/docs/cli/armor/pull/"
-  },
-  {
-    "label": "armor pull --file",
-    "href": "/docs/cli/armor/pull-f/",
-    "section_href": "/docs/cli/armor/pull/#file--f"
-  },
-  {
-    "label": "armor pull --token",
-    "href": "/docs/cli/armor/pull-token/",
-    "section_href": "/docs/cli/armor/pull/#token"
-  },
-  {
-    "label": "armor pull --team",
-    "href": "/docs/cli/armor/pull-team/",
-    "section_href": "/docs/cli/armor/pull/#team"
   },
   {
     "label": "armor list",

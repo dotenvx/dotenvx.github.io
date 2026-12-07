@@ -31,7 +31,7 @@ Keep the same $app/env/private import. Update the build script to decrypt .env.p
 ```
 {: label="package.json"}
 
-Make DOTENV_PRIVATE_KEY_PRODUCTION available in your build environment as well as any runtime that needs it. An Enclaved Key assigned only to your server does not automatically give a separate build job access.
+Make DOTENV_PRIVATE_KEY_PRODUCTION available in your build environment as well as any runtime that needs it. With an Armored Key, set DOTENVX_ARMOR_TOKEN in each of those places instead.
 
 Run npm run build. Static values become part of the server build; changing them requires rebuilding. Keep build artifacts private.
 

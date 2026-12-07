@@ -1,9 +1,9 @@
 ---
 title: "Secure .env"
-seo_title: "Dotenvx · Secure .env (homepage v2 draft)"
+seo_title: "Dotenvx · Secure .env (v2 draft)"
 social_title: "Dotenvx · Secure .env"
 description: "Draft single-column Dotenvx homepage: encrypt your .env, commit it, and ship it. Free and open source, with Armor for teams."
-permalink: /home-v2/
+permalink: /v2/
 main_layout: single
 noindex: true
 sitemap: false

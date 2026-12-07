@@ -1,0 +1,16 @@
+<section class="newsletter-signup" aria-label="Join the {{ include.label }} waitlist">
+  <form action="https://armor.dotenvx.com/public/waitlist" method="post" data-waitlist-form>
+    <input type="hidden" name="product" value="{{ include.product }}">
+    <label class="newsletter-email-label">
+      <span class="newsletter-visually-hidden">Email address</span>
+      <input type="email" name="email" autocomplete="email" placeholder="Email address" maxlength="254" required>
+    </label>
+    <div class="newsletter-honeypot" aria-hidden="true">
+      <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    </div>
+    <button type="submit" class="design-btn">Notify me</button>
+    <p class="newsletter-status design-paragraph" role="status" aria-live="polite" data-waitlist-status></p>
+  </form>
+  <p class="newsletter-note">One email when {{ include.label }} launches.</p>
+</section>
+<script src="{{ '/assets/js/waitlist-signup.js' | relative_url }}" defer></script>

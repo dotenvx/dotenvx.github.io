@@ -10,9 +10,11 @@ main_layout: single
 
 <p><img class="main-image" src="{{ '/home.png' | relative_url }}?v2" alt="dotenv. secured." width="768" height="307"></p>
 
-[![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx) [![license](https://img.shields.io/github/license/dotenvx/dotenvx)](https://github.com/dotenvx/dotenvx/blob/main/LICENSE)
-
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
+
+[![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx)
+
+[![license](https://img.shields.io/github/license/dotenvx/dotenvx)](https://github.com/dotenvx/dotenvx/blob/main/LICENSE)
 
 ---
 

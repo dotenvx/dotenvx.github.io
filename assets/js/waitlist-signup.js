@@ -75,5 +75,10 @@
   document.querySelectorAll('[data-waitlist-open]').forEach(function (link) {
     link.addEventListener('click', open);
   });
+  // The dialog carries no id, so a hash change to #early-access (Umami
+  // re-navigates tracked links) never moves focus off the email field.
   if (window.location.hash === '#early-access') open();
+  window.addEventListener('hashchange', function () {
+    if (window.location.hash === '#early-access' && !modal.open) open();
+  });
 }());

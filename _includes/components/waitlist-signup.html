@@ -16,7 +16,7 @@
 </section>
 {% endcapture %}
 {% if include.modal %}
-<dialog class="site-search-overlay waitlist-overlay" id="early-access" data-waitlist-modal hidden aria-hidden="true" aria-labelledby="waitlist-modal-title">
+<dialog class="site-search-overlay waitlist-overlay" data-waitlist-modal hidden aria-hidden="true" aria-labelledby="waitlist-modal-title">
   <div class="site-search-dialog waitlist-dialog design-card">
     <p class="waitlist-dialog-title" id="waitlist-modal-title">Early access to {{ include.label }}</p>
     {{ waitlist_form }}

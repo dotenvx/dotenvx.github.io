@@ -4,7 +4,7 @@
     <input type="hidden" name="product" value="{{ include.product }}">
     <label class="newsletter-email-label">
       <span class="newsletter-visually-hidden">Email address</span>
-      <input type="email" name="email" autocomplete="email" placeholder="Email address" maxlength="254" required>
+      <input type="email" name="email" autocomplete="email" placeholder="Email address" maxlength="254" required{% if include.modal %} autofocus{% endif %}>
     </label>
     <div class="newsletter-honeypot" aria-hidden="true">
       <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>

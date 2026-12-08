@@ -52,7 +52,10 @@
     if (modal.showModal) modal.showModal();
     document.body.classList.add('overflow-hidden');
     var input = modal.querySelector('input[type="email"]');
-    if (input) input.focus();
+    function focusInput() { if (input && document.activeElement !== input) input.focus(); }
+    focusInput();
+    window.requestAnimationFrame(focusInput);
+    window.setTimeout(focusInput, 50);
   }
 
   function cleanup() {

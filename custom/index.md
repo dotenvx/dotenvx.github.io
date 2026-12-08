@@ -11,8 +11,6 @@ waitlist_product: custom
 
 > Forged to Order–Composable Dotenvx
 
-Add what you need. Remove what you don't.
-
 ```console
 $ dotenvx custom --add
 $ dotenvx custom --remove
@@ -25,6 +23,8 @@ dotenvx custom --remove"}
 ---
 
 ## Catalog
+
+Add what you need. Remove what you don't.
 
 <style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
 

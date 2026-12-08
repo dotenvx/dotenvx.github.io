@@ -1,3 +1,4 @@
+{% capture waitlist_form %}
 <section class="newsletter-signup" aria-label="Join the {{ include.label }} waitlist">
   <form action="https://armor.dotenvx.com/public/waitlist" method="post" data-waitlist-form>
     <input type="hidden" name="product" value="{{ include.product }}">
@@ -13,4 +14,15 @@
   </form>
   <p class="newsletter-note">One email when {{ include.label }} launches.</p>
 </section>
+{% endcapture %}
+{% if include.modal %}
+<dialog class="site-search-overlay waitlist-overlay" id="early-access" data-waitlist-modal hidden aria-hidden="true" aria-labelledby="waitlist-modal-title">
+  <div class="site-search-dialog waitlist-dialog design-card">
+    <p class="waitlist-dialog-title" id="waitlist-modal-title">Early access to {{ include.label }}</p>
+    {{ waitlist_form }}
+  </div>
+</dialog>
+{% else %}
+{{ waitlist_form }}
+{% endif %}
 <script src="{{ '/assets/js/waitlist-signup.js' | relative_url }}" defer></script>

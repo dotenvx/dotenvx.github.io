@@ -16,9 +16,9 @@ $ dotenvx backup
 ```
 {: copy="dotenvx backup"}
 
-$1/mo
+$1/mo · [Sign up](#early-access){: data-waitlist-open="backup" data-umami-event="Backup Signup link"}
 
 Coming soon with Dotenvx 3.0.
 {: .main-meta}
 
-{% include components/waitlist-signup.html product="backup" label="Dotenvx Backup" %}
+{% include components/waitlist-signup.html product="backup" label="Dotenvx Backup" modal=true %}

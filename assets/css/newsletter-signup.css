@@ -21,3 +21,9 @@
 .newsletter-signup .newsletter-note { margin-top: 16px; }
 .newsletter-status:empty { display: none; }
 .newsletter-honeypot, .newsletter-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Modal variant: same overlay and card as site search. */
+.waitlist-dialog { padding: 16px; }
+.waitlist-dialog .waitlist-dialog-title { margin: 0 0 12px; font-weight: 500; }
+.waitlist-dialog .newsletter-signup { margin: 0; }
+.waitlist-dialog .newsletter-signup .newsletter-note { margin: 12px 0 0; color: var(--syntax); }

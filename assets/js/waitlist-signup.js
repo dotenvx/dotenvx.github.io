@@ -37,4 +37,40 @@
       }
     });
   });
+
+  var modal = document.querySelector('[data-waitlist-modal]');
+  if (!modal) return;
+  if (modal.parentElement !== document.body) document.body.appendChild(modal);
+  var lastFocus = null;
+
+  function open(event) {
+    if (event) event.preventDefault();
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    if (modal.showModal) modal.showModal();
+    document.body.classList.add('overflow-hidden');
+    var input = modal.querySelector('input[type="email"]');
+    if (input) input.focus();
+  }
+
+  function cleanup() {
+    modal.classList.remove('is-open');
+    modal.hidden = true;
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('overflow-hidden');
+    if (lastFocus && typeof lastFocus.focus === 'function') {
+      try { lastFocus.focus(); } catch (_) {}
+    }
+  }
+
+  modal.addEventListener('close', cleanup);
+  modal.addEventListener('click', function (event) {
+    if (event.target === modal) modal.close ? modal.close() : cleanup();
+  });
+  document.querySelectorAll('[data-waitlist-open]').forEach(function (link) {
+    link.addEventListener('click', open);
+  });
+  if (window.location.hash === '#early-access') open();
 }());

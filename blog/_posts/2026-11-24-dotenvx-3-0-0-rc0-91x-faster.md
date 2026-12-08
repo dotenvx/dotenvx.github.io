@@ -12,9 +12,9 @@ Still wrenching on it, but Dotenvx 3.0.0-rc0 is here and it's feeling good.
 Install the latest release candidate with:
 
 ```console
-$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc6" | sh
+$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc8" | sh
 ```
-{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc6\" | sh"}
+{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc8\" | sh"}
 
 or
 

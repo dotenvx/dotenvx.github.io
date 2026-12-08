@@ -30,6 +30,7 @@ dotenvx run -- yourapp"}
 
 ---
 
+{% comment %}Products hidden for now (Scott, 2026-12-08)
 ## Products
 
 <style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
@@ -43,6 +44,7 @@ dotenvx run -- yourapp"}
 </table>
 
 ---
+{% endcomment %}
 
 ## Craftsmanship
 

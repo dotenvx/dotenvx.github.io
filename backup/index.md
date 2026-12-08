@@ -9,17 +9,17 @@ waitlist_product: backup
 
 > Lose your laptop, not your secrets.
 
-Coming soon with Dotenvx 3.0.
-{: .main-meta}
-
-Your keys, backed up where only you can read them.
-{: .design-paragraph}
-
 ```console
 $ dotenvx backup
 ```
 {: copy="dotenvx backup"}
 
 $1/mo
+
+Coming soon with Dotenvx 3.0.
+{: .main-meta}
+
+Your keys, backed up where only you can read them.
+{: .design-paragraph}
 
 {% include components/waitlist-signup.html product="backup" label="Dotenvx Backup" %}

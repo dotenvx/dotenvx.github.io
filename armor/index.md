@@ -54,6 +54,6 @@ A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. AES-25
 You hold the encrypted files. Armor holds the key, and only for as long as you say.
 
 **SOC 2**  
-Dotenvx is SOC 2 certified. Request the report and review our controls and policies in the Trust Center. [Visit →](/trust/){: target="_blank" rel="noopener"}
+Dotenvx is SOC 2 certified. Request the report and review our controls and policies in the [Trust Center](/trust/){: target="_blank" rel="noopener"}.
 
 [Sign up](https://armor.dotenvx.com/signup){: data-umami-event="Armor bottom Signup link"}

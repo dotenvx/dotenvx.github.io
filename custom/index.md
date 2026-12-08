@@ -39,6 +39,8 @@ Add what you need. Remove what you don't.
     <tr><th scope="row">1Password</th><td>+ $10/once</td></tr>
     <tr><th scope="row">Bitwarden</th><td>+ $10/once</td></tr>
     <tr><th scope="row">Run</th><td>✓ included</td></tr>
+    <tr><th scope="row">Expand</th><td>✓ included</td></tr>
+    <tr><th scope="row">Exec</th><td>✓ included</td></tr>
     <tr><th scope="row">Get</th><td>✓ included</td></tr>
     <tr><th scope="row">Set</th><td>✓ included</td></tr>
     <tr><th scope="row">Del</th><td>✓ included</td></tr>

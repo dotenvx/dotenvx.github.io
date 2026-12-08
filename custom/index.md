@@ -12,12 +12,14 @@ waitlist_product: custom
 Coming soon with Dotenvx 3.0.
 {: .main-meta}
 
-Built from primitives, built into your software. $10/once.
+Built from primitives, built into your software.
 {: .design-paragraph}
 
 ```console
 $ dotenvx custom
 ```
 {: copy="dotenvx custom"}
+
+$10/once
 
 {% include components/waitlist-signup.html product="custom" label="Dotenvx Custom" %}

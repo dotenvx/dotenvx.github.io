@@ -12,12 +12,14 @@ waitlist_product: backup
 Coming soon with Dotenvx 3.0.
 {: .main-meta}
 
-Your keys, backed up where only you can read them. $1/mo.
+Your keys, backed up where only you can read them.
 {: .design-paragraph}
 
 ```console
 $ dotenvx backup
 ```
 {: copy="dotenvx backup"}
+
+$1/mo
 
 {% include components/waitlist-signup.html product="backup" label="Dotenvx Backup" %}

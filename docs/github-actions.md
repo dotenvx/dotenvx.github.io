@@ -47,14 +47,16 @@ $ npx dotenvx login
 ```
 {: copy="npx dotenvx login" package-manager="npm"}
 
-Encrypt it with an Armored Key ⛨
+Encrypt it, then move the key into Armor ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.ci --custody armor
+$ npx dotenvx encrypt -f .env.ci
+$ npx dotenvx armor up -f .env.ci
 ```
-{: copy="npx dotenvx encrypt -f .env.ci --custody armor" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.ci
+npx dotenvx armor up -f .env.ci" package-manager="npm"}
 
-Dotenvx stores the private key in Armor. Create an automation token for your CI team in Armor and add it to your repository's Actions secrets as DOTENVX_ARMOR_TOKEN.
+`armor up` moves the private key into Armor. Create an automation token for your CI team in Armor and add it to your repository's Actions secrets as DOTENVX_ARMOR_TOKEN.
 
 Your .env.ci values are now encrypted. The runner uses DOTENVX_ARMOR_TOKEN to get the private key from Armor.
 

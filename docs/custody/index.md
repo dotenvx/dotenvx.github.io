@@ -64,20 +64,14 @@ Share the `.env.keys` file with your team. It’s more secure than sharing secre
 ## Armor ⛨
 {: #armor}
 
-Pass `--custody armor` to keep your and your team’s private keys off device.
+Encrypt, then run `dotenvx armor up` to keep your and your team’s private keys off device.
 
 ```console
-$ dotenvx encrypt --custody armor
-◈ encrypted .env (039 D06) — private key stored in Armor ⛨
-```
-{: copy="dotenvx encrypt --custody armor"}
-
-Or move an existing key to Armor with dotenvx armor up.
-
-```console
+$ dotenvx encrypt
 $ dotenvx armor up
 ```
-{: copy="dotenvx armor up"}
+{: copy="dotenvx encrypt
+dotenvx armor up"}
 
 When you run your app with Dotenvx, it requests key access from Armor.
 

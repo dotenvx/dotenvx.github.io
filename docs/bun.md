@@ -173,14 +173,16 @@ HELLO="Production"
 ```
 {: copy="HELLO=\"Production\""}
 
-Encrypt it with an Armored Key ⛨
+Encrypt it, then move the key into Armor ⛨
 
 ```console
-$ bunx --bun dotenvx encrypt -f .env.production --custody armor
+$ bunx --bun dotenvx encrypt -f .env.production
+$ bunx --bun dotenvx armor up -f .env.production
 ```
-{: copy="bunx --bun dotenvx encrypt -f .env.production --custody armor"}
+{: copy="bunx --bun dotenvx encrypt -f .env.production
+bunx --bun dotenvx armor up -f .env.production"}
 
-Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
+`armor up` moves the private key into Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
 
 Commit .env.production.
 

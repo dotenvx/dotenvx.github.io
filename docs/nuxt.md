@@ -183,14 +183,16 @@ NUXT_HELLO="Production"
 ```
 {: copy="NUXT_HELLO=\"Production\""}
 
-Encrypt it with an Armored Key ⛨
+Encrypt it, then move the key into Armor ⛨
 
 ```console
-$ npx dotenvx encrypt -f .env.production --custody armor
+$ npx dotenvx encrypt -f .env.production
+$ npx dotenvx armor up -f .env.production
 ```
-{: copy="npx dotenvx encrypt -f .env.production --custody armor" package-manager="npm"}
+{: copy="npx dotenvx encrypt -f .env.production
+npx dotenvx armor up -f .env.production" package-manager="npm"}
 
-Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
+`armor up` moves the private key into Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your deployment environment.
 
 Commit .env.production.
 

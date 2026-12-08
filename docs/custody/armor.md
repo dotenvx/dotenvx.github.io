@@ -29,15 +29,16 @@ Sign in on each machine that needs access.
 
 ## Encrypt
 
-Encrypt with `--custody armor`.
+Encrypt, then move the key into Armor with `armor up`.
 
 ```console
-$ dotenvx encrypt --custody armor
-◈ encrypted .env (031 F20) — private key stored in Armor ⛨
+$ dotenvx encrypt
+$ dotenvx armor up
 ```
-{: copy="dotenvx encrypt --custody armor"}
+{: copy="dotenvx encrypt
+dotenvx armor up"}
 
-Already using .env.keys? Run [dotenvx armor up](/docs/cli/armor/up/) to move an existing key instead.
+Already using .env.keys? [armor up](/docs/cli/armor/up/) moves that existing key too.
 
 ## Run
 

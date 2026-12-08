@@ -196,14 +196,16 @@ Create .env.production:
 HELLO="Production"
 ```
 
-Encrypt it with an Armored Key ⛨:
+Encrypt it, then move the key into Armor ⛨:
 
 ```console
-$ dotenvx encrypt -f .env.production --custody armor
+$ dotenvx encrypt -f .env.production
+$ dotenvx armor up -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production --custody armor"}
+{: copy="dotenvx encrypt -f .env.production
+dotenvx armor up -f .env.production"}
 
-Dotenvx stores the private key in Armor. Create an automation token for your production team in Armor.
+`armor up` moves the private key into Armor. Create an automation token for your production team in Armor.
 
 Update the Dockerfile's COPY instruction:
 

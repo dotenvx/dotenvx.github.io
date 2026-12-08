@@ -27,8 +27,8 @@
       <nav class="main-nav-links" aria-label="Primary">
         <a href="{{ '/docs/install/' | relative_url }}"{% if page.url == '/docs/install/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Install link">Install</a>
         <a href="{{ '/docs/' | relative_url }}"{% if page.url == '/docs/' %} aria-current="page"{% elsif main_docs_section and page.url != '/docs/install/' %} aria-current="location"{% endif %}>Docs</a>
-        <a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup</a>
-        <a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom</a>
+        <a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup <span aria-hidden="true">&#x271B;&#xFE0E;</span></a>
+        <a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom <span aria-hidden="true">&#x232C;&#xFE0E;</span></a>
         <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a>
       </nav>
       <div class="main-nav-actions">

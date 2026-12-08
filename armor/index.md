@@ -12,7 +12,9 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-$100/mo · [Sign up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"}
+[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · $100/mo
+
+<a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 
 ---
 
@@ -53,5 +55,5 @@ A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. AES-25
 **Custody**  
 You hold the encrypted files. Armor holds the key, and only for as long as you say.
 
-**SOC 2**  
-Dotenvx is SOC 2 certified. Request the report and review our controls and policies in the [Trust Center](/trust/){: target="_blank" rel="noopener"}.
+**SOC 2 Type II**  
+Dotenvx is SOC 2 Type II certified. Request the report and review our controls and policies in the [Trust Center](/trust/){: target="_blank" rel="noopener"}.

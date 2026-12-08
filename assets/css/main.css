@@ -1,4 +1,14 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap");
+/*
+ * ABC Areal and ABC Areal Mono by Dinamo, self-hosted from /assets/fonts/areal/
+ * under Dinamo's free fonts license (files unmodified).
+ */
+@font-face { font-family: "Main Areal"; font-weight: 400; font-style: normal; font-display: swap; src: url("/assets/fonts/areal/ABCAreal-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal"; font-weight: 400; font-style: italic; font-display: swap; src: url("/assets/fonts/areal/ABCAreal-RegularItalic.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/areal/ABCAreal-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal"; font-weight: 600; font-style: italic; font-display: swap; src: url("/assets/fonts/areal/ABCAreal-MediumItalic.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fonts/areal/ABCAreal-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("/assets/fonts/areal/ABCArealMono-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Main Areal Mono"; font-weight: 600; font-style: normal; font-display: swap; src: url("/assets/fonts/areal/ABCArealMono-Medium.woff2") format("woff2"); }
 
 /*
  * Typography and legibility references:
@@ -23,8 +33,8 @@
   --main-nav-gutter: clamp(1.25rem, 3vw, 2rem);
   --main-column-width: 440px;
   --main-gutter: 24px;
-  --main-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-  font-family: -apple-system, BlinkMacSystemFont, Inter, "Segoe UI", system-ui, sans-serif;
+  --main-mono: "Main Areal Mono", ui-monospace, Menlo, monospace;
+  font-family: "Main Areal", -apple-system, BlinkMacSystemFont, Inter, "Segoe UI", system-ui, sans-serif;
   font-size: clamp(0.875rem, 0.82rem + 0.27vw, 1rem);
   line-height: 1.75;
 }
@@ -170,7 +180,7 @@ body:not(.main-has-subnav) > .main-header {
   .main-nav :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; }
   .main-nav-actions { gap: 0.75rem; }
   .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-  .main-nav-links a[data-umami-event="Primary Nav Armor link"] { display: inline-block; line-height: 44px; }
+  .main-nav-links a:is([data-umami-event="Primary Nav Armor link"], [data-umami-event="Primary Nav Backup link"], [data-umami-event="Primary Nav Custom link"]) { display: inline-block; line-height: 44px; }
   .main-subnav {
     justify-content: flex-start;
     column-gap: clamp(0.25rem, 1.5vw, 0.75rem);
@@ -681,7 +691,7 @@ body.overflow-hidden { overflow: hidden; }
   padding: 15px 18px;
   border: 1px solid var(--line);
   overflow-x: auto;
-  font-family: monospace;
+  font-family: var(--main-mono);
   font-size: 14px;
   font-weight: normal;
   line-height: 24px;

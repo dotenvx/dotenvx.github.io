@@ -11,14 +11,20 @@ waitlist_product: custom
 
 > Forged to Order–Composable Dotenvx
 
+<p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⬢" width="768" height="150"></p>
+
+[Sign Up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"} · $10/once · Coming Soon
+
+---
+
+## Usage
+
 ```console
 $ dotenvx custom --add
 $ dotenvx custom --remove
 ```
 {: copy="dotenvx custom --add
 dotenvx custom --remove"}
-
-[Sign up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"}
 
 ---
 

@@ -14,7 +14,7 @@ code_highlighting: true
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · $100/mo
 
-<p class="main-status"><a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="28" height="28"></a><span>SOC 2 Type II <a class="main-status-link" href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 status link">Certified</a></span></p>
+<p><a class="main-status" href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="" width="28" height="28">SOC 2 Type II Certified</a></p>
 
 ---
 

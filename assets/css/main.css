@@ -424,7 +424,6 @@ body.overflow-hidden { overflow: hidden; }
 .main-member-logo svg { display: block; width: min(100%, 144px); height: auto; }
 
 .main .main-status { display: flex; align-items: center; gap: 0.5em; }
-.main .main-status strong { color: var(--heading); }
 .main .main-status img { display: block; }
 .main .main-status .main-status-link { color: #0067d6; }
 

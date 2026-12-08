@@ -19,3 +19,21 @@ $ {{ cli.command }}
 - [Windows]({{ '/docs/install/windows/' | relative_url }})
 - [Homebrew](https://github.com/dotenvx/homebrew-brew)
 - [Docker](https://hub.docker.com/r/dotenv/dotenvx)
+
+## Verify a download
+{: #verify}
+
+CLI release archives, starting with 3.0.0-rc9, are signed with [Sigstore](https://www.sigstore.dev/). The signing workflow is public: [dotenvx/dotenvx `sign-cli.yml`](https://github.com/dotenvx/dotenvx/blob/main/.github/workflows/sign-cli.yml). The install script checks the signature automatically when [`cosign`](https://docs.sigstore.dev/cosign/system_config/installation/) is installed.
+
+To check an archive yourself, download it with its `.sigstore.json` bundle, from install.dotenvx.com or GitHub releases, and run:
+
+```console
+$ cosign verify-blob \
+    --bundle dotenvx-3.0.0-rc9-darwin-arm64.tar.gz.sigstore.json \
+    --certificate-identity https://github.com/dotenvx/dotenvx/.github/workflows/sign-cli.yml@refs/heads/main \
+    --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+    dotenvx-3.0.0-rc9-darwin-arm64.tar.gz
+Verified OK
+```
+
+Bundles sit next to each archive, for example `https://install.dotenvx.com/install/releases/download/v3.0.0-rc9/dotenvx-3.0.0-rc9-darwin-arm64.tar.gz.sigstore.json`.

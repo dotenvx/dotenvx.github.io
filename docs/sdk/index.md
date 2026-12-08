@@ -23,7 +23,7 @@ sdk_languages:
     registry_url: "https://rubygems.org/gems/dotenvx"
   - label: Go
     slug: go
-    registry_url: "https://pkg.go.dev/github.com/dotenvx/dotenvx-go"
+    registry_url: "https://pkg.go.dev/github.com/dotenvx/dotenvx/dotenvx-go"
     main_only: true
   - label: Rust
     slug: rust

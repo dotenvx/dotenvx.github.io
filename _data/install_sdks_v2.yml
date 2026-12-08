@@ -1,6 +1,6 @@
 - name: Go
-  package_url: https://pkg.go.dev/github.com/dotenvx/dotenvx-go
-  command: go get github.com/dotenvx/dotenvx-go
+  package_url: https://pkg.go.dev/github.com/dotenvx/dotenvx/dotenvx-go
+  command: go get github.com/dotenvx/dotenvx/dotenvx-go
 - name: Rust
   package_url: https://crates.io/crates/dotenvx-official
   command: cargo add dotenvx-official

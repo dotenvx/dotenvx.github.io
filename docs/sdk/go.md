@@ -31,7 +31,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/dotenvx/dotenvx-go"
+	"github.com/dotenvx/dotenvx/dotenvx-go"
 )
 
 func main() {

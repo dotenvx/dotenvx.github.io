@@ -21,15 +21,15 @@ code_highlighting: true
 ## Usage
 
 ```console
-$ dotenvx encrypt --custody armor
+$ dotenvx encrypt
 $ dotenvx armor up
 $ dotenvx run -- yourapp
 ```
-{: copy="dotenvx encrypt --custody armor
+{: copy="dotenvx encrypt
 dotenvx armor up
 dotenvx run -- yourapp"}
 
-Encrypt new keys straight into Armor, or move existing keys in with `armor up`. Your app gets its key from Armor at runtime.
+Encrypt, then move keys into Armor with `armor up`. Your app gets its key from Armor at runtime.
 
 ---
 

@@ -14,9 +14,11 @@ waitlist_product: custom
 Add what you need. Remove what you don't.
 
 ```console
-$ dotenvx custom
+$ dotenvx custom --add
+$ dotenvx custom --remove
 ```
-{: copy="dotenvx custom"}
+{: copy="dotenvx custom --add
+dotenvx custom --remove"}
 
 [Sign up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"}
 

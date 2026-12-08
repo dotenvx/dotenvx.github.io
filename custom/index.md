@@ -3,6 +3,7 @@ title: "Dotenvx Custom"
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software. Coming soon with Dotenvx 3.0."
 permalink: /custom/
 main_layout: single
+code_highlighting: true
 waitlist_product: custom
 ---
 
@@ -13,5 +14,10 @@ Coming soon with Dotenvx 3.0.
 
 Built from primitives, built into your software. $10/once.
 {: .design-paragraph}
+
+```console
+$ dotenvx custom
+```
+{: copy="dotenvx custom"}
 
 {% include components/waitlist-signup.html product="custom" label="Dotenvx Custom" %}

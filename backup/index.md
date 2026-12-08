@@ -3,6 +3,7 @@ title: "Dotenvx Backup"
 description: "Lose your laptop, not your secrets. Dotenvx Backup keeps your keys backed up where only you can read them. Coming soon with Dotenvx 3.0."
 permalink: /backup/
 main_layout: single
+code_highlighting: true
 waitlist_product: backup
 ---
 
@@ -13,5 +14,10 @@ Coming soon with Dotenvx 3.0.
 
 Your keys, backed up where only you can read them. $1/mo.
 {: .design-paragraph}
+
+```console
+$ dotenvx backup
+```
+{: copy="dotenvx backup"}
 
 {% include components/waitlist-signup.html product="backup" label="Dotenvx Backup" %}

@@ -10,13 +10,11 @@ code_highlighting: true
 
 > Heavy Metal Security–Hardened Dotenvx
 
-<p class="main-status"><span class="main-status-dot" aria-hidden="true"></span><strong>SOC 2 Type II</strong> <a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 status link">Certified</a></p>
-
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
 [Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · $100/mo
 
-<a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
+<p class="main-status"><a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a><strong>SOC 2 Type II</strong> <a class="main-status-link" href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 status link">Certified</a></p>
 
 ---
 

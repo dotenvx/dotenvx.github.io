@@ -1,6 +1,6 @@
 ---
-title: "Dotenvx Custom · Built to Order–Only What You Need"
-social_title: "Dotenvx Custom · Built to Order–Only What You Need"
+title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
+social_title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
 main_title: "Dotenvx Custom"
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software. Coming soon with Dotenvx 3.0."
 permalink: /custom/
@@ -9,7 +9,7 @@ code_highlighting: true
 waitlist_product: custom
 ---
 
-> Built to Order–Only What You Need
+> Forged to Order–Composable Dotenvx
 
 ```console
 $ dotenvx custom

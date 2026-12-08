@@ -48,6 +48,4 @@ Add what you need. Remove what you don't.
   </tbody>
 </table>
 
-Drop anything you don't use. Smaller binary, smaller attack surface.
-
 {% include components/waitlist-signup.html product="custom" label="Dotenvx Custom" modal=true %}

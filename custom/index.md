@@ -19,7 +19,4 @@ $10/once
 Coming soon with Dotenvx 3.0.
 {: .main-meta}
 
-Built from primitives, built into your software.
-{: .design-paragraph}
-
 {% include components/waitlist-signup.html product="custom" label="Dotenvx Custom" %}

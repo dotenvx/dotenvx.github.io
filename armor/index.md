@@ -33,20 +33,15 @@ Encrypt new keys straight into Armor, or move existing keys in with `armor up`. 
 
 ## Features
 
-**Offboarding**  
-Remove someone, and their access ends. No key files to chase down.
-
-**Grants**  
-Decide who can use which key, so each environment has its own access list.
-
-**Guard**  
-Require a person’s approval before a key is released.
-
-**Sync**  
-Send keys to your infra and CI without them touching a laptop.
-
-**Audit**  
-Every key request is logged, with daily and weekly digests.
+<table class="main-data-table v2-features">
+  <tbody>
+    <tr><th scope="row">Offboarding</th><td>Remove someone, and their access ends</td></tr>
+    <tr><th scope="row">Grants</th><td>Decide who can use each key</td></tr>
+    <tr><th scope="row">Guard</th><td>Require approval before a key is released</td></tr>
+    <tr><th scope="row">Sync</th><td>Send keys to infra and CI, never a laptop</td></tr>
+    <tr><th scope="row">Audit</th><td>Every key request logged, with digests</td></tr>
+  </tbody>
+</table>
 
 ---
 

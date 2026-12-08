@@ -1,15 +1,15 @@
 ---
 author: "Scott Motte"
-title: "Making .env: Dotenvx 3.0.0 RC0 – 91x faster"
-excerpt: "Dotenvx 3.0.0-rc0 is here. The run command is 91x faster, the binary is 1/7th the size, and you can forge it for the work you do."
+title: "Making .env: Dotenvx 3.0.0 RC6 – 91x faster"
+excerpt: "Dotenvx 3.0.0-rc6 is here. The run command is 91x faster, the binary is 1/7th the size, and you can forge it for the work you do."
 image: "https://github.com/user-attachments/assets/475c6ceb-5759-4d20-91c3-83349c992783"
 ---
 
 <a href="https://github.com/user-attachments/assets/475c6ceb-5759-4d20-91c3-83349c992783"><img src="https://github.com/user-attachments/assets/475c6ceb-5759-4d20-91c3-83349c992783" alt="Cover image for Dotenvx 3.0.0 Release Candidate"></a>
 
-Still wrenching on it, but Dotenvx 3.0.0-rc0 is here and it's feeling good.
+Still wrenching on it, but Dotenvx 3.0.0-rc6 is here and it's feeling good.
 
-Install the latest release candidate with:
+Install it with:
 
 ```console
 $ curl -sfS "https://dotenvx.sh?version=3.0.0-rc6" | sh

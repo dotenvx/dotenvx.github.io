@@ -19,7 +19,7 @@ $ dotenvx token
 
 ## Check for a saved token
 
-Output is masked by default. To check availability in a script, discard stdout and use the exit status. With no saved token, RC2 exits with status 1.
+Output is masked by default. To check availability in a script, discard stdout and use the exit status. With no saved token, RC6 exits with status 1.
 
 ```console
 $ dotenvx token > /dev/null && echo 'Saved token available'

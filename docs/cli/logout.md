@@ -28,7 +28,7 @@ $ dotenvx logout --hostname https://armor.example.com
 
 ## Check for a saved token
 
-After signing out, run token with stdout redirected. With no saved token, RC2 exits with status 1 and suggests running dotenvx login.
+After signing out, run token with stdout redirected. With no saved token, RC6 exits with status 1 and suggests running dotenvx login.
 
 ```console
 $ dotenvx token > /dev/null

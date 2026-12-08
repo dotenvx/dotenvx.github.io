@@ -16,7 +16,7 @@ $ dotenvx uninstall
 
 ## Check which executable is on your PATH
 
-In a POSIX shell, inspect the path before running the uninstall command shown in Usage. Core RC2 lists no uninstall-specific flags.
+In a POSIX shell, inspect the path before running the uninstall command shown in Usage. Core RC6 lists no uninstall-specific flags.
 
 ```console
 $ command -v dotenvx

@@ -37,7 +37,7 @@ $ dotenvx info --pretty-print
 
 ## Global logging options
 
-The global flags -v (--verbose), -d (--debug), and -l (--log-level) control diagnostics. The log levels are error, warn, info, verbose, and debug. This reads just the version with jq. In Core RC2, info --help is rejected; run dotenvx --help for the top-level command list.
+The global flags -v (--verbose), -d (--debug), and -l (--log-level) control diagnostics. The log levels are error, warn, info, verbose, and debug. This reads just the version with jq. In Core RC6, info --help is rejected; run dotenvx --help for the top-level command list.
 
 ```console
 $ dotenvx info --log-level error | jq -r '.version'

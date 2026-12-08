@@ -1,7 +1,7 @@
 ---
 author: "Scott Motte"
 title: "Making .env: Post-Quantum Encryption"
-excerpt: "Post-quantum encryption is now optionally available in Dotenvx 3.0.0 RC4. Same Dotenvx workflow, with ML-KEM-768."
+excerpt: "Post-quantum encryption is now optionally available in Dotenvx 3.0.0 RC6. Same Dotenvx workflow, with ML-KEM-768."
 image: "https://github.com/user-attachments/assets/1ff0779a-8703-4965-a5b4-bfed94274cf6"
 ---
 
@@ -14,7 +14,7 @@ We are taking this seriously. Two things:
 1. **Dotenvx:** This is not an immediate threat to you. Using dotenvx is currently secure, and we continue to use it throughout our own infrastructure and code in its default form (secp256k1 elliptic curve).
 2. **Dotenv-Vault:** This is not a threat to .env.vault files which use symmetric AES-256-GCM encryption. [2]
 
-However, this advisory moved up our timeline on providing post-quantum encryption to you, and it's now optionally available via `--algo mlkem768` in [Dotenvx 3.0.0](/blog/2026/11/24/dotenvx-3-0-0-rc0-91x-faster.html) RC4.
+However, this advisory moved up our timeline on providing post-quantum encryption to you, and it's now optionally available via `--algo mlkem768` in [Dotenvx 3.0.0](/blog/2026/11/24/dotenvx-3-0-0-rc0-91x-faster.html) RC6.
 
 ```console
 $ curl -sfS "https://dotenvx.sh?version=3.0.0-rc6" | sh

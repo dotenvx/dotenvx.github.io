@@ -25,4 +25,4 @@
 {% else %}
 {{ waitlist_form }}
 {% endif %}
-<script src="{{ '/assets/js/waitlist-signup.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/waitlist-signup.js' | relative_url }}{{ site.time | date: '?v=%s' }}" defer></script>

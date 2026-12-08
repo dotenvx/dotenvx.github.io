@@ -1,5 +1,7 @@
 ---
-title: "Dotenvx Backup"
+title: "Dotenvx Backup · Fireproof Keys–Recoverable Dotenvx"
+social_title: "Dotenvx Backup · Fireproof Keys–Recoverable Dotenvx"
+main_title: "Dotenvx Backup"
 description: "Lose your laptop, not your secrets. Dotenvx Backup keeps your keys backed up where only you can read them. Coming soon with Dotenvx 3.0."
 permalink: /backup/
 main_layout: single
@@ -7,7 +9,7 @@ code_highlighting: true
 waitlist_product: backup
 ---
 
-> Lose your laptop, not your secrets.
+> Fireproof Keys–Recoverable Dotenvx
 
 ```console
 $ dotenvx backup

@@ -9,19 +9,19 @@ image: "https://github.com/user-attachments/assets/475c6ceb-5759-4d20-91c3-83349
 
 Still wrenching on it, but Dotenvx 3.0.0-rc0 is here and it's feeling good.
 
-Install it with:
+Install the latest release candidate with:
 
 ```console
-$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc0" | sh
+$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc6" | sh
 ```
-{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc0\" | sh"}
+{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc6\" | sh"}
 
 or
 
 ```console
-$ npm install @dotenvx/dotenvx@3.0.0-rc0
+$ npm install @dotenvx/dotenvx@next
 ```
-{: copy="npm install @dotenvx/dotenvx@3.0.0-rc0"}
+{: copy="npm install @dotenvx/dotenvx@next"}
 
 **It feels like a blade again.**
 

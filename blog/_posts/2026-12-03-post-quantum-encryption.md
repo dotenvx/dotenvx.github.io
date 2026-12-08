@@ -17,11 +17,11 @@ We are taking this seriously. Two things:
 However, this advisory moved up our timeline on providing post-quantum encryption to you, and it's now optionally available via `--algo mlkem768` in [Dotenvx 3.0.0](/blog/2026/11/24/dotenvx-3-0-0-rc0-91x-faster.html) RC4.
 
 ```console
-$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc4" | sh
+$ curl -sfS "https://dotenvx.sh?version=3.0.0-rc6" | sh
 $ dotenvx encrypt --algo mlkem768
 ◈ encrypted .env (j1o +fV) via .env.keys ⛉
 ```
-{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc4\" | sh
+{: copy="curl -sfS \"https://dotenvx.sh?version=3.0.0-rc6\" | sh
 dotenvx encrypt --algo mlkem768"}
 
 That's it. Same Dotenvx workflow.

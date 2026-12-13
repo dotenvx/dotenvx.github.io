@@ -15,6 +15,7 @@
   <link rel="stylesheet" data-main-styles href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.main_blog_post or page.url == '/newsletter/' or page.waitlist_product %}<link rel="stylesheet" data-main-styles href="{{ '/assets/css/newsletter-signup.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
   <link rel="stylesheet" data-main-plain-styles media="not all" href="{{ '/assets/css/plain.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/button.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/main-mode.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body{% if main_about_section or main_docs_section or main_armor_section %} class="main-has-subnav"{% endif %}>

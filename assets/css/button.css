@@ -1,0 +1,29 @@
+/*
+ * The site's button: the old iOS default (rounded, soft gray gradient,
+ * top highlight), the same on every platform. Loaded in every theme,
+ * plain included, so a button still looks like a button there.
+ * Plain mode sets no color-scheme, so light-dark() picks the light side.
+ */
+.main-button {
+  display: inline-block;
+  padding: 2px 14px;
+  border: 1px solid light-dark(#9c9c9c, #161616);
+  border-radius: 999px;
+  background: linear-gradient(light-dark(#ffffff, #5c5c5c), light-dark(#dedede, #343434));
+  box-shadow:
+    inset 0 1px 0 light-dark(rgba(255, 255, 255, .9), rgba(255, 255, 255, .18)),
+    0 1px 1px light-dark(rgba(0, 0, 0, .15), rgba(0, 0, 0, .5));
+  color: light-dark(#111111, #f3f1eb);
+  font: inherit;
+  line-height: 1.5;
+  text-decoration: none;
+  text-shadow: 0 1px 0 light-dark(rgba(255, 255, 255, .8), rgba(0, 0, 0, .5));
+  cursor: pointer;
+}
+a.main-button, a.main-button:visited { color: light-dark(#111111, #f3f1eb); text-decoration: none; }
+.main-button:hover { background: linear-gradient(light-dark(#f8f8f8, #666666), light-dark(#d2d2d2, #3c3c3c)); }
+.main-button:active {
+  background: linear-gradient(light-dark(#cfcfcf, #2c2c2c), light-dark(#ececec, #4a4a4a));
+  box-shadow: inset 0 1px 2px light-dark(rgba(0, 0, 0, .2), rgba(0, 0, 0, .5));
+}
+.main-button:focus-visible { outline: 2px solid light-dark(#245b87, #9dc6ec); outline-offset: 2px; }

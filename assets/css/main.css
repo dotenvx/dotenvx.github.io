@@ -940,17 +940,3 @@ body.overflow-hidden { overflow: hidden; }
 }
 .armor-keysee-fallback code { overflow-wrap: anywhere; }
 .armor-keysee[data-keysee-active="true"] .armor-keysee-fallback { visibility: hidden; }
-
-/* A link that looks like the browser's own unstyled button. */
-.main a.main-button {
-  display: inline-block;
-  padding: 1px 10px;
-  border: 1px solid ButtonBorder;
-  border-radius: 3px;
-  background: ButtonFace;
-  color: ButtonText;
-  text-decoration: none;
-  line-height: 1.5;
-}
-.main a.main-button:hover { background: color-mix(in srgb, ButtonFace, ButtonText 8%); }
-.main a.main-button:active { background: color-mix(in srgb, ButtonFace, ButtonText 14%); }

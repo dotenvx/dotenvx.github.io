@@ -6,8 +6,17 @@
  */
 .main-button {
   display: inline-block;
-  /* 44px tall: an easy thumb tap on a phone. */
-  padding: 9px 26px;
+  box-sizing: border-box;
+  /*
+   * Sized by the old Aqua push button rules, scaled from its 13px label:
+   * 20px tall (about 1.6x the text) and at least 68px wide (about 5.25x),
+   * so a short label like "Buy" still reads as a button.
+   */
+  height: 1.6em;
+  min-width: 5.25em;
+  padding: 0 1em;
+  text-align: center;
+  vertical-align: middle;
   border: 1px solid light-dark(#9c9c9c, #161616);
   border-radius: 999px;
   background: linear-gradient(light-dark(#ffffff, #5c5c5c), light-dark(#dedede, #343434));
@@ -16,7 +25,7 @@
     0 1px 1px light-dark(rgba(0, 0, 0, .15), rgba(0, 0, 0, .5));
   color: light-dark(#111111, #f3f1eb);
   font: inherit;
-  line-height: 1.5;
+  line-height: calc(1.6em - 2px);
   text-decoration: none;
   text-shadow: 0 1px 0 light-dark(rgba(255, 255, 255, .8), rgba(0, 0, 0, .5));
   cursor: pointer;

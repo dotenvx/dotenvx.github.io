@@ -6,7 +6,8 @@
  */
 .main-button {
   display: inline-block;
-  padding: 2px 14px;
+  /* 44px tall: an easy thumb tap on a phone. */
+  padding: 9px 26px;
   border: 1px solid light-dark(#9c9c9c, #161616);
   border-radius: 999px;
   background: linear-gradient(light-dark(#ffffff, #5c5c5c), light-dark(#dedede, #343434));

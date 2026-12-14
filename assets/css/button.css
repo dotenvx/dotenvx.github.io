@@ -37,3 +37,32 @@ a.main-button, a.main-button:visited { color: light-dark(#111111, #f3f1eb); text
   box-shadow: inset 0 1px 2px light-dark(rgba(0, 0, 0, .2), rgba(0, 0, 0, .5));
 }
 .main-button:focus-visible { outline: 2px solid light-dark(#245b87, #9dc6ec); outline-offset: 2px; }
+
+/*
+ * The default action (like Buy): the old Aqua blue gel. A bright glossy top half over a
+ * deeper blue, lighter again at the bottom where light passed through. Black label, like
+ * Aqua. No pulsing. The same in every theme, plain included, since Aqua had no dark mode.
+ */
+.main-button.main-button-default {
+  border-color: #2f5f9e;
+  background:
+    linear-gradient(rgba(255, 255, 255, .85), rgba(255, 255, 255, .25) 50%, rgba(255, 255, 255, 0) 50%),
+    linear-gradient(#5d9ee9, #2b78d8 50%, #1f6fd6 52%, #7fbcf7);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .7),
+    0 1px 2px rgba(0, 0, 0, .3);
+  color: #000000;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, .45);
+}
+a.main-button.main-button-default, a.main-button.main-button-default:visited { color: #000000; }
+.main-button.main-button-default:hover {
+  background:
+    linear-gradient(rgba(255, 255, 255, .85), rgba(255, 255, 255, .25) 50%, rgba(255, 255, 255, 0) 50%),
+    linear-gradient(#4f93e3, #1f6cce 50%, #1764c9 52%, #6eb0f0);
+}
+.main-button.main-button-default:active {
+  background:
+    linear-gradient(rgba(255, 255, 255, .6), rgba(255, 255, 255, .15) 50%, rgba(255, 255, 255, 0) 50%),
+    linear-gradient(#2f6fc0, #165cb3 50%, #1157af 52%, #5a9ee0);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .35);
+}

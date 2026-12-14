@@ -1,3 +1,40 @@
+- date: 2026-12-09
+  summary: "Log in to Armor with an email link, or with GitHub or Google."
+- date: 2026-12-08
+  summary: "Dotenvx is SOC 2 Type II certified."
+  milestone: true
+  url: "/trust/"
+- date: 2026-12-08
+  summary: "Every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
+  url: "/docs/install/#verify"
+- date: 2026-12-08
+  summary: "Turn off anonymous telemetry with dotenvx telemetry off or DO_NOT_TRACK=1."
+- date: 2026-12-07
+  summary: "A new dotenvx.com, plus a rebuilt Armor page for Dotenvx 3."
+  url: "/armor/"
+- date: 2026-12-05
+  summary: "Private keys go to your OS keychain by default, with .env.keys as the fallback in CI."
+  url: "/docs/custody/keyring/"
+- date: 2026-12-03
+  summary: "Post-quantum encryption with ML-KEM-768, experimental: dotenvx encrypt --algo mlkem768."
+  milestone: true
+  url: "/docs/encryption-formats/#mlkem768"
+- date: 2026-11-28
+  summary: "One Rust engine for every SDK: Node.js, Python, Ruby, PHP, Go, Rust, and Next.js."
+  url: "/docs/install/"
+- date: 2026-11-25
+  summary: "Dotenvx 3.0 release candidate: rebuilt in Rust, faster, and in a much smaller executable."
+  milestone: true
+  url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md"
+- date: 2026-11-22
+  summary: "Install on Windows with winget install dotenvx."
+  url: "/docs/install/windows/"
+- date: 2026-11-22
+  summary: "Dotenv.toml: required variables, types, allowed values, and redaction in one project file."
+  url: "/docs/dotenv-toml/"
+- date: 2026-11-20
+  summary: "Build the dotenvx you want. Add or remove commands and integrations with dotenvx custom."
+  url: "/docs/cli/custom/"
 - date: 2026-10-15
   summary: "Keep private keys on your infrastructure with Armor Enclaved Keys."
   milestone: true

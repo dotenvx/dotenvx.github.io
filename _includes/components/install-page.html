@@ -25,7 +25,7 @@ $ {{ cli.command }}
 ## Verify
 {: #verify}
 
-Release archives are signed with [Sigstore](https://www.sigstore.dev/). The install script checks the signature when [`cosign`](https://docs.sigstore.dev/cosign/system_config/installation/) is installed. To check one yourself:
+Know the dotenvx you run is the dotenvx we built. The install script checks automatically when [`cosign`](https://docs.sigstore.dev/cosign/system_config/installation/) is installed. To check yourself:
 
 ```console
 $ cosign verify-blob \

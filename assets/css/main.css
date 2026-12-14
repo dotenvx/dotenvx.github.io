@@ -162,6 +162,8 @@ body:not(.main-has-subnav) > .main-header {
 }
 .main-nav-actions .main-menu-box { inset-inline: auto 0; }
 .main-menu-box p { margin: 0.3rem 0; }
+.main-menu-box > :first-child { margin-top: 0; }
+.main-menu-box > :last-child { margin-bottom: 0; }
 .main-menu-box hr { margin: 0.5rem 0; border: 0; border-top: 1px solid var(--line); }
 .main-menu-muted { color: var(--syntax); }
 

@@ -10,11 +10,11 @@ code_highlighting: true
 
 > Bulletproof Backup–Recoverable Dotenvx
 
-An end-to-end encrypted copy of your private keys. Only you can decrypt it.
-
 <p><img class="main-image" src="{{ '/backup.png' | relative_url }}" alt="BACKUP ✚" width="768" height="150"></p>
 
 [Buy](https://backup.dotenvx.com/buy){: .main-button .main-button-default rel="nofollow" data-umami-event="Backup Buy link"} · $1/mo
+
+An end-to-end encrypted copy of your private keys. Only you can decrypt it.
 
 ---
 

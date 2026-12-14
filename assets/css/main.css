@@ -101,7 +101,7 @@ body:not(.main-has-subnav) > .main-header {
   gap: clamp(0.75rem, 2vw, 1.5rem);
   align-items: center;
 }
-:is(.main-nav-links, .main-subnav) a[aria-current] {
+:is(.main-nav-links, .main-subnav) :is(a, summary)[aria-current] {
   color: var(--heading);
   font-weight: 600;
   text-decoration: underline;
@@ -132,6 +132,39 @@ body:not(.main-has-subnav) > .main-header {
 }
 
 .main-nav-mode, .main-nav-search { color: var(--syntax); }
+
+/* Menu: a <details> whose <summary> is the trigger (a word like "More", or an avatar) and opens a plain text box.
+   Shared as is between dotenvx.com and Armor (assets/css/main.css, app/assets/stylesheets/main.css). */
+.main-menu { position: relative; }
+.main-menu summary {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+}
+.main-menu summary::-webkit-details-marker { display: none; }
+.main-menu summary:hover { text-decoration: underline; text-underline-offset: 0.22em; }
+.main-menu summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.main-menu[open] summary { color: var(--heading); }
+.main-menu-avatar { display: block; border-radius: 50%; object-fit: cover; }
+.main-menu-box {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: calc(100% + 0.6rem);
+  inset-inline-start: 0;
+  min-width: 12rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  line-height: 1.6;
+  text-align: start;
+  white-space: nowrap;
+}
+.main-nav-actions .main-menu-box { inset-inline: auto 0; }
+.main-menu-box p { margin: 0.3rem 0; }
+.main-menu-box hr { margin: 0.5rem 0; border: 0; border-top: 1px solid var(--line); }
+.main-menu-muted { color: var(--syntax); }
+
 
 .main {
   font-size: 16px;
@@ -180,6 +213,7 @@ body:not(.main-has-subnav) > .main-header {
   .main-nav :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; }
   .main-nav-actions { gap: 0.75rem; }
   .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .main-nav-links .main-menu-box { inset-inline: auto 0; }
   .main-nav-links a:is([data-umami-event="Primary Nav Armor link"], [data-umami-event="Primary Nav Backup link"], [data-umami-event="Primary Nav Custom link"]) { display: inline-block; line-height: 44px; }
   .main-subnav {
     justify-content: flex-start;

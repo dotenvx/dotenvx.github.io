@@ -32,6 +32,14 @@
         <a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup <span aria-hidden="true">&#x271B;&#xFE0E;</span></a>
         <a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom <span aria-hidden="true">&#x232C;&#xFE0E;</span></a>{% endcomment %}
         <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a>
+        <details class="main-menu">
+          <summary{% if main_about_section %} aria-current="location"{% endif %}>More</summary>
+          <div class="main-menu-box">
+            <p><a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>Changelog</a></p>
+            <p><a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></p>
+            <p><a href="{{ '/newsletter/' | relative_url }}"{% if page.url == '/newsletter/' %} aria-current="page"{% endif %}>Newsletter</a></p>
+          </div>
+        </details>
       </nav>
       <div class="main-nav-actions">
         <button type="button" class="main-nav-mode" data-main-mode-toggle aria-label="Dark mode" aria-keyshortcuts="M" aria-pressed="false" title="Toggle light or dark mode (M)">[m]</button>

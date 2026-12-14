@@ -31,6 +31,17 @@
   // Run in the head after the stylesheet links, before the page is painted.
   updateStyles()
 
+  // Close an open menu on an outside click or Escape.
+  document.addEventListener('click', function (event) {
+    document.querySelectorAll('details.main-menu[open]').forEach(function (menu) {
+      if (!menu.contains(event.target)) menu.open = false
+    })
+  })
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return
+    document.querySelectorAll('details.main-menu[open]').forEach(function (menu) { menu.open = false })
+  })
+
   document.addEventListener('DOMContentLoaded', function () {
     var toggles = document.querySelectorAll('[data-main-mode-toggle]')
 

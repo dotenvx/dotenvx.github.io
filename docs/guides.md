@@ -102,6 +102,9 @@ guide_sections:
       - label: Neon
         href: /docs/neon/
         icon: neon
+      - label: Prisma Postgres
+        href: /docs/prisma-postgres/
+        icon: prisma
   - title: Python
     links:
       - label: Python

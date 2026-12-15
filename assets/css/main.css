@@ -24,6 +24,9 @@
   --syntax: light-dark(#736f64, #a29d8f);
   --link: light-dark(#245b87, #9dc6ec);
   --line: light-dark(#dfdfdf, #363636);
+  /* Inputs read as wells: lighter fill, darker border than table lines. */
+  --well: light-dark(#fff, #161616);
+  --well-line: light-dark(#c4c4bf, #4b4b4b);
   --dotenv-yellow: #ecd53f;
   --brand-ink: light-dark(#786300, var(--dotenv-yellow));
   --brand-rule: light-dark(#bfa827, #847629);
@@ -397,15 +400,16 @@ body.overflow-hidden { overflow: hidden; }
   min-width: 0;
   min-height: 44px;
   padding: 10px 12px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--well-line);
   border-radius: 0;
-  background: var(--paper);
+  background: var(--well);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.07);
   color: var(--ink);
   font: inherit;
 }
 
-:is(.main, .site-search-dialog) .site-search-input::placeholder { color: var(--syntax); }
-:is(.main, .site-search-dialog) .site-search-input:focus-visible { outline: 2px solid var(--link); outline-offset: 1px; }
+:is(.main, .site-search-dialog) .site-search-input::placeholder { color: light-dark(#a3a199, #6f6c63); }
+:is(.main, .site-search-dialog) .site-search-input:focus-visible { border-color: var(--brand-ink); outline: 3px solid color-mix(in srgb, var(--dotenv-yellow) 60%, transparent); outline-offset: 0; }
 .main .site-search-page-results { margin-block-start: 16px; }
 :is(.main, .site-search-dialog) .site-search-empty { color: var(--syntax); }
 :is(.main, .site-search-dialog) .site-search-hits { padding: 0; list-style: none; }

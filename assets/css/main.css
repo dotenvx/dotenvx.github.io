@@ -143,6 +143,8 @@ body:not(.main-has-subnav) > .main-header {
   cursor: pointer;
 }
 .main-menu summary::-webkit-details-marker { display: none; }
+.main-menu-caret { display: block; flex: none; margin-inline-start: 3px; color: var(--syntax); transition: transform 0.15s ease; }
+.main-menu[open] .main-menu-caret { transform: rotate(180deg); }
 .main-menu summary:hover { text-decoration: underline; text-underline-offset: 0.22em; }
 .main-menu summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .main-menu[open] summary { color: var(--heading); }

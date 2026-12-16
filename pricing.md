@@ -19,7 +19,9 @@ Dotenvx is free. Add [Armor]({{ '/armor/' | relative_url }}) for off-device keys
 Put your keys in Armor.
 
 - Unlimited keys
+- Per-key access rules
 - Human approvals
+- Agent tokens
 - 5-day audit history
 - 250,000 events/month
 
@@ -36,8 +38,6 @@ Put your keys in Armor.
 Control access across your team.
 
 - Everything in Member
-- Per-key access rules
-- Automation tokens
 - 90-day audit history
 - 1,000,000 events/month
 - Ticket and Slack support

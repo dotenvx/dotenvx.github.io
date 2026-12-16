@@ -22,7 +22,7 @@ Put your keys in Armor.
 - Per-key access rules
 - Human approvals
 - Agent tokens
-- 5-day audit history
+- 90-day audit history
 - 250,000 events/month
 
 [Start a 5-day trial](https://armor.dotenvx.com/signup){: data-umami-event="Pricing Member Signup link"}
@@ -38,7 +38,6 @@ Put your keys in Armor.
 Control access across your team.
 
 - Everything in Member
-- 90-day audit history
 - 1,000,000 events/month
 - Ticket and Slack support
 

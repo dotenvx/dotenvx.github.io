@@ -18,7 +18,7 @@ main_layout: single
   </tbody>
 </table>
 
-Unlimited secrets, environments, projects, and machines. Every feature on both. 14-day trial.
+14-day free trial
 
 ---
 

@@ -56,7 +56,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
   </tbody>
 </table>
 
-Unlimited secrets, environments, projects, and machines. 14-day trial.
+14-day free trial
 
 ---
 

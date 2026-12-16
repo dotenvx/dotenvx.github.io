@@ -52,7 +52,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 <table class="main-data-table">
   <tbody>
     <tr><th scope="row">Armor Small ⛨</th><td>10 users</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Small Signup link">Sign Up</a></td></tr>
-    <tr><th scope="row">Armor Big ⛨</th><td>Unlimited users</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Big Signup link">Sign Up</a></td></tr>
+    <tr><th scope="row">Armor Big ⛨</th><td>100 users</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Big Signup link">Sign Up</a></td></tr>
   </tbody>
 </table>
 

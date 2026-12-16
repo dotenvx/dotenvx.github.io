@@ -39,7 +39,7 @@ Control access across your team.
 
 - Everything in Member
 - 1,000,000 events/month
-- Ticket and Slack support
+- Ticket support
 
 [Sign up](https://armor.dotenvx.com/signup){: data-umami-event="Pricing Business Signup link"}
 

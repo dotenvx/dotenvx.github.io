@@ -48,7 +48,7 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 <table class="main-data-table">
   <tbody>
-    <tr><th scope="row">Armor ⛨</th><td>$10 / mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Home More Armor link">Learn more</a></td></tr>
+    <tr><th scope="row">Armor ⛨</th><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Home More Armor link">Learn more</a></td></tr>
     <tr><th scope="row">Backup ✛</th><td>coming soon</td><td class="main-action"></td></tr>
   </tbody>
 </table>

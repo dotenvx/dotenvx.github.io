@@ -40,16 +40,3 @@ A leaked repo isn't a leaked secret. Encrypted .env cuts secret-leak exposure by
 
 **Principles**  
 From the creator of dotenv. Secrets are the glue of everything you build, so they should ship with your code, not sit in your critical path.
-
-{% comment %}More hidden for now (Scott, 2026-12-16)
----
-
-## More
-
-<table class="main-data-table">
-  <tbody>
-    <tr><th scope="row">Armor ⛨</th><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Home More Armor link">Learn more</a></td></tr>
-    <tr><th scope="row">Backup ✛</th><td>coming soon</td><td class="main-action"></td></tr>
-  </tbody>
-</table>
-{% endcomment %}

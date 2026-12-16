@@ -38,7 +38,7 @@ $ dotenvx encrypt
 
 Commit the encrypted `.env` with your code. The private key stays on your machine, under your user account.
 
-[Full Keyring custody guide →](/docs/custody/keyring/)
+[Keyring Custody Guide →](/docs/custody/keyring/)
 
 ## <span id="local-development"><span id="local"><span id="classic">.env.keys</span></span></span>
 {: #env-keys}
@@ -63,7 +63,7 @@ Keep `.env.keys` out of Git. Commit the encrypted `.env` with your code.
 
 Share the `.env.keys` file with your team. It’s more secure than sharing secrets directly, but it still means passing around a private key. Use Armor to keep private keys off team devices and enforce access policies.
 
-[Full .env.keys custody guide →](/docs/custody/env-keys/)
+[.env.keys Custody Guide →](/docs/custody/env-keys/)
 
 ## Armor ⛨
 {: #armor}
@@ -79,7 +79,7 @@ dotenvx armor up"}
 
 When you run your app with Dotenvx, it requests key access from Armor.
 
-[Full Armor custody guide →](/docs/custody/armor/)
+[Armor Custody Guide →](/docs/custody/armor/)
 
 ---
 

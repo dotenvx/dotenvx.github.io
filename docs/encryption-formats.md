@@ -1,6 +1,6 @@
 ---
 title: Encryption Formats
-description: "Specifications for Dotenvx Classic and 3 keys and ciphertext, plus the experimental ML-KEM-768 suite."
+description: "Specifications for Dotenvx Classic and 3 keys and ciphertext, plus the post-quantum ML-KEM-768 suite."
 permalink: /docs/encryption-formats/
 ---
 
@@ -8,7 +8,7 @@ Dotenvx has two supported encryption formats: [Classic](#classic) and [3](#3). E
 
 This reference describes the formats implemented by Dotenvx 3. For file usage, see [.env (encrypted)](/docs/encrypted-env-file/) and [.env.keys](/docs/env-keys-file/).
 
-Dotenvx 3 also supports an experimental post-quantum [ML-KEM-768 suite](#mlkem768), documented separately below.
+Dotenvx 3 also supports a post-quantum [ML-KEM-768 suite](#mlkem768), documented separately below.
 
 ## Classic
 {: #classic}
@@ -212,7 +212,7 @@ For environment-specific files, use the corresponding suffix on the key variable
 ## ML-KEM-768
 {: #mlkem768}
 
-<span id="mlkem768-proposed"></span>**Experimental.** ML-KEM-768 is built into Dotenvx 3. It uses the published `ecies-post-quantum` 0.1.2 release, which has not had an independent security audit.
+<span id="mlkem768-proposed"></span>ML-KEM-768 is built into Dotenvx 3. It uses the published `ecies-post-quantum` 0.1.2 release, which has not had an independent security audit.
 
 Dotenvx’s post-quantum encryption suite uses `ecies-post-quantum`: **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**, with a 16-byte nonce and a 16-byte authentication tag.
 

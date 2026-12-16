@@ -7,7 +7,7 @@
   summary: "Private keys go to your OS keychain by default, with .env.keys as the fallback in CI."
   url: "/docs/custody/keyring/"
 - date: 2026-12-03
-  summary: "Post-quantum encryption with ML-KEM-768, experimental: dotenvx encrypt --algo mlkem768."
+  summary: "Post-quantum encryption with ML-KEM-768: dotenvx encrypt --algo mlkem768."
   milestone: true
   url: "/docs/encryption-formats/#mlkem768"
 - date: 2026-11-28

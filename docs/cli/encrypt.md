@@ -138,7 +138,7 @@ dotenvx encrypt -f .env.production --custody armor"}
 Requires Dotenvx 3.0
 {: .main-meta}
 
-Use `--algo mlkem768` to encrypt a fresh plaintext `.env` with experimental post-quantum encryption. New files default to `secp256k1`. This flag does not convert an already encrypted file.
+Use `--algo mlkem768` to encrypt a fresh plaintext `.env` with post-quantum encryption. New files default to `secp256k1`. This flag does not convert an already encrypted file.
 
 ```sh
 echo 'HELLO=World' > .env

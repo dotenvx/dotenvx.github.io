@@ -63,7 +63,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 ## Trust
 
 **Security**  
-A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. AES-256-GCM · ML-KEM post-quantum (experimental)
+A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. AES-256-GCM · ML-KEM post-quantum
 
 **Custody**  
 You hold the encrypted files. Armor holds the key, and only for as long as you say.

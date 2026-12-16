@@ -54,7 +54,7 @@ npm figures are for the week of November 29, 2026 and include CI and repeat inst
 
 ## Dotenvx 3.0
 
-[Dotenvx 3.0](/blog/2026/11/24/dotenvx-3-0-0-rc0-91x-faster.html) stores new private keys in your OS [keyring](/docs/custody/keyring/) by default (macOS Keychain, Windows Credential Manager, or Linux Secret Service) instead of a `.env.keys` file. It also adds experimental [post-quantum encryption](/docs/encryption-formats/#mlkem768) with ML-KEM-768.
+[Dotenvx 3.0](/blog/2026/11/24/dotenvx-3-0-0-rc0-91x-faster.html) stores new private keys in your OS [keyring](/docs/custody/keyring/) by default (macOS Keychain, Windows Credential Manager, or Linux Secret Service) instead of a `.env.keys` file. It also adds [post-quantum encryption](/docs/encryption-formats/#mlkem768) with ML-KEM-768.
 
 ## Get in touch
 

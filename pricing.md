@@ -13,8 +13,8 @@ main_layout: single
 
 <table class="main-data-table">
   <tbody>
-    <tr><th scope="row">Armor Small ⛨</th><td>10 users</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Small Signup link">Sign Up</a></td></tr>
-    <tr><th scope="row">Armor Big ⛨</th><td>100 users</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Big Signup link">Sign Up</a></td></tr>
+    <tr><th scope="row">Armor Small ⛨</th><td>10 users</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Small Buy link">Buy</a></td></tr>
+    <tr><th scope="row">Armor Big ⛨</th><td>100 users</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Big Buy link">Buy</a></td></tr>
   </tbody>
 </table>
 

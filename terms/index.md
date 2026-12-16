@@ -40,7 +40,7 @@ main_layout: single
     <ol class="design-bullets">
       <li>Armor subscriptions are billed monthly at the price shown on our <a class="design-link" href="/pricing/">pricing page</a>. Enterprise pricing and billing periods follow your custom agreement.</li>
       <li>Audit events record activity such as decrypting with an armored keypair, navigating the UI, and making other API calls. Audit events are not metered or billed separately. How long we keep your audit logs depends on your plan.</li>
-      <li>If your team grows past your plan’s user limit, we may move your subscription to the plan that fits after emailing you the new plan, price, and effective date. We may immediately limit traffic that threatens service availability.</li>
+      <li>We may immediately limit traffic that threatens service availability.</li>
       <li>Contact <a class="design-link" href="mailto:support@dotenvx.com">support@dotenvx.com</a> if you think a charge or usage count is wrong. We will investigate and fix any errors we find.</li>
       <li>If a payment fails, we will notify you and explain how to fix it. We may temporarily restrict access if the bill remains unpaid after we give you notice and a chance to pay. Once you have paid, contact support if your access is still restricted.</li>
       <li>We give 30 days notice before changing prices, as described below.</li>

@@ -24,7 +24,11 @@ options:
 ## <span id="native">Keyring</span>
 {: #keyring}
 
-By default, `dotenvx encrypt` stores a new private key in your OS keyring: macOS Keychain, Windows Credential Manager, or Linux Secret Service.
+By default, `dotenvx encrypt` stores a new private key in your OS keyring:
+
+- macOS Keychain
+- Windows Credential Manager
+- Linux Secret Service
 
 ```console
 $ dotenvx encrypt

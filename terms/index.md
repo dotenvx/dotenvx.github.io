@@ -38,9 +38,9 @@ main_layout: single
 
     <h2 class="design-list-title" id="armor-usage-billing">Armor Subscriptions and Usage</h2>
     <ol class="design-bullets">
-      <li>Armor subscriptions include the audit-event allowance shown on our <a class="design-link" href="/pricing/">pricing page</a>. Solo, Team, and Business allowances reset each monthly billing period. Unused events do not roll over. Enterprise pricing, allowances, and billing periods follow your custom agreement.</li>
-      <li>Audit events record activity such as decrypting with an armored keypair, navigating the UI, and making other API calls. Each recorded action counts toward your event allowance. How long we keep your audit logs is separate from your monthly event allowance. Unlimited armored keys does not mean unlimited requests or included audit events.</li>
-      <li>Additional events cost $0.20 per 1,000 on Solo, $0.10 per 1,000 on Team, and $0.025 per 1,000 on Business. If your usage exceeds your plan’s allowance, we may upgrade your subscription after emailing you the new plan, price, and effective date. We may immediately limit traffic that threatens service availability.</li>
+      <li>Armor subscriptions are billed monthly at the price shown on our <a class="design-link" href="/pricing/">pricing page</a>. Enterprise pricing and billing periods follow your custom agreement.</li>
+      <li>Audit events record activity such as decrypting with an armored keypair, navigating the UI, and making other API calls. Audit events are not metered or billed separately. How long we keep your audit logs depends on your plan.</li>
+      <li>If your team grows past your plan’s user limit, we may move your subscription to the plan that fits after emailing you the new plan, price, and effective date. We may immediately limit traffic that threatens service availability.</li>
       <li>Contact <a class="design-link" href="mailto:support@dotenvx.com">support@dotenvx.com</a> if you think a charge or usage count is wrong. We will investigate and fix any errors we find.</li>
       <li>If a payment fails, we will notify you and explain how to fix it. We may temporarily restrict access if the bill remains unpaid after we give you notice and a chance to pay. Once you have paid, contact support if your access is still restricted.</li>
       <li>We give 30 days notice before changing prices, as described below.</li>
@@ -50,7 +50,6 @@ main_layout: single
     <ol class="design-bullets">
       <li>You must not send traffic that substantially disrupts the Service for others.</li>
       <li>We may slow or temporarily restrict traffic as needed to keep the Service available. We will match restrictions to the problem and notify you promptly when practical. Contact support to resolve the issue and restore access.</li>
-      <li>Going over your allowance is not abuse on its own and does not by itself stop decryption. You will be billed for overages. Restrictions for unpaid bills or harmful traffic still apply.</li>
     </ol>
 
     <h2 class="design-list-title">Cancellation and Termination</h2>
@@ -72,7 +71,7 @@ main_layout: single
     <h2 class="design-list-title">General Conditions</h2>
     <ol class="design-bullets">
       <li>Your use of the Service is at your sole risk. The service is provided on an "as is" and "as available" basis.</li>
-      <li>Account support is provided via email. Certain plans may also include support through Slack, as described on our <a class="design-link" href="/pricing/">pricing page</a>.</li>
+      <li>Account support is provided via email.</li>
       <li>You understand that the Company uses third party vendors, hosting partners, and other partners to provide the necessary hardware, software, networking, storage, and related technology and security required to run the Service.</li>
       <li>You must not modify, adapt or hack the Service.</li>
       <li>You must not modify another website so as to falsely imply that it is associated with the Service or the Company.</li>

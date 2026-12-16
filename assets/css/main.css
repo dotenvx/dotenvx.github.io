@@ -669,6 +669,7 @@ body.overflow-hidden { overflow: hidden; }
 .main :is(.main-data-table, .design-table) :is(th, td) { padding: 6px 8px; border: 1px solid var(--line); }
 .main :is(.main-data-table, .design-table) thead th { font-weight: 600; }
 .main :is(.main-data-table, .design-table) tbody tr:nth-child(odd) { background-color: light-dark(#f4f4f5, #141414); }
+.main .main-data-table .main-action { width: 1%; white-space: nowrap; text-align: right; }
 .main .main-table-note { color: var(--syntax); font-size: 12px; line-height: 20px; }
 .main table.home-tech-specs { font-size: 12px; line-height: 18px; }
 .main .home-tech-specs tbody th { font-weight: 400; }

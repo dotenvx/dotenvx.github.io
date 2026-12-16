@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · [from $10/mo](/pricing/)
+[Sign Up](https://armor.dotenvx.com/signup){: data-umami-event="Armor Overview Signup link"} · $10 / mo
 
 <a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 
@@ -44,6 +44,19 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
     <tr><th scope="row">Audit</th><td>Every key request logged, with digests</td></tr>
   </tbody>
 </table>
+
+---
+
+## Price
+
+<table class="main-data-table">
+  <tbody>
+    <tr><th scope="row">Armor Small ⛨</th><td>up to 10 users</td><td>$10 / mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Small Signup link">Sign Up</a></td></tr>
+    <tr><th scope="row">Armor Big ⛨</th><td>unlimited users</td><td>$100 / mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Big Signup link">Sign Up</a></td></tr>
+  </tbody>
+</table>
+
+Unlimited secrets, environments, projects, and machines. 14-day trial.
 
 ---
 

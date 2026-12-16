@@ -32,12 +32,10 @@ dotenvx run -- yourapp"}
 
 ## Products
 
-<style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
-
-<table class="main-data-table v2-prices">
+<table class="main-data-table">
   <tbody>
-    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}">Dotenvx Armor ⛨</a></th><td><a href="{{ '/pricing/' | relative_url }}">from $10/mo</a></td></tr>
-    <tr><th scope="row">Dotenvx Backup ✛</th><td>coming soon</td></tr>
+    <tr><th scope="row">Dotenvx Armor ⛨</th><td>$10 / mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Home Products Armor link">Learn more</a></td></tr>
+    <tr><th scope="row">Dotenvx Backup ✛</th><td>coming soon</td><td class="main-action"></td></tr>
   </tbody>
 </table>
 

@@ -49,3 +49,12 @@ pre {
 /* Classic tables, the look of <table border="1" cellpadding="4"> in an unstyled page. */
 table { border: 1px outset #808080; border-spacing: 2px; }
 table :is(th, td) { border: 1px inset #808080; padding: 4px; }
+
+/* The footer like an old page footer: a rule, the links split by bars, then the company line. */
+.main-footer { display: flex; flex-direction: column; gap: 0.5em; margin-top: 2em; padding-top: 0.75em; border-top: 1px solid #ccc; }
+.main-footer-links { display: flex; flex-wrap: wrap; align-items: center; row-gap: 0.4em; margin: 0; }
+.main-footer-links > * + * { margin-left: 0.6em; padding-left: 0.6em; border-left: 1px solid #808080; }
+.main-footer-contact { order: 2; display: flex; flex-wrap: wrap; gap: 0 0.3em; }
+.main-footer-contact p { margin: 0; }
+.main-footer-name::before { content: "© "; }
+.main-footer-name::after { content: " ·"; }

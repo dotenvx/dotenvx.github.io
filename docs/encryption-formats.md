@@ -212,7 +212,7 @@ For environment-specific files, use the corresponding suffix on the key variable
 ## ML-KEM-768
 {: #mlkem768}
 
-<span id="mlkem768-proposed"></span>ML-KEM-768 is built into Dotenvx 3. It uses the published `ecies-post-quantum` 0.1.2 release, which has not had an independent security audit.
+<span id="mlkem768-proposed"></span>ML-KEM-768 is built into Dotenvx 3.
 
 Dotenvx’s post-quantum encryption suite uses `ecies-post-quantum`: **ML-KEM-768 to establish an encryption key** and **AES-256-GCM to encrypt and authenticate each environment variable value**, with a 16-byte nonce and a 16-byte authentication tag.
 

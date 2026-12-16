@@ -4,6 +4,7 @@ sitemap: false
 title: Search
 description: Search Dotenvx docs, pricing, and the rest of the site.
 permalink: /search/
+main_layout: single
 
 ---
 

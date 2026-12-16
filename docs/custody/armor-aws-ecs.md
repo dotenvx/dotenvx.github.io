@@ -25,7 +25,7 @@ This guide uses **Armored Keys**. It builds a small HTTP service so you can veri
 
 The ECS execution role authorizes AWS operations. Armor authenticates the workload using its **automation token**. Create a dedicated Armor production team and treat its token as a credential for that team. The token identifies a credential in audit logs; it does not attest a particular ECS task or image.
 
-Automation tokens require [Business](/pricing/). The operator checking audit events also needs permission to read the team's logs.
+Automation tokens are included on every Armor plan. The operator checking audit events also needs permission to read the team's logs.
 
 ## Prerequisites
 

@@ -30,21 +30,18 @@ dotenvx run -- yourapp"}
 
 ---
 
-{% comment %}Products hidden for now (Scott, 2026-12-08)
 ## Products
 
 <style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
 
 <table class="main-data-table v2-prices">
   <tbody>
-    <tr><th scope="row">Dotenvx Backup</th><td>$1/mo</td></tr>
-    <tr><th scope="row">Dotenvx Custom</th><td>$10/once</td></tr>
-    <tr><th scope="row">Dotenvx Armor ⛨</th><td>from $10/mo</td></tr>
+    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}">Dotenvx Armor ⛨</a></th><td><a href="{{ '/pricing/' | relative_url }}">from $10/mo</a></td></tr>
+    <tr><th scope="row">Dotenvx Backup ✛</th><td>coming soon</td></tr>
   </tbody>
 </table>
 
 ---
-{% endcomment %}
 
 ## Craftsmanship
 

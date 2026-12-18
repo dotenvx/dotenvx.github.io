@@ -27,7 +27,7 @@ $ dotenvx backup
 
 ---
 
-## Resilience
+## Durability
 
 Your private keys are the only way to decrypt your secrets, and they live on one machine. A dead disk, a stolen bag or a wiped laptop, and every encrypted secret is gone for good.
 

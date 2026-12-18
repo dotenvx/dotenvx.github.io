@@ -16,6 +16,13 @@ code_highlighting: true
 
 An end-to-end encrypted copy of your private keys. Only you can decrypt it.
 
+Your private keys are the only way to decrypt your secrets, and they live on one machine. A dead disk, a stolen bag or a wiped laptop, and every encrypted secret is gone for good.
+
+Backup keeps an end-to-end encrypted copy. On a new machine, enter your password and you're back.
+
+Nothing to lose but a password.<br>
+We can't read your backup. We can't write to it either.
+
 ---
 
 ## Usage

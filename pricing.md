@@ -9,6 +9,18 @@ main_layout: single
 
 ---
 
+## Products
+
+<table class="main-data-table">
+  <tbody>
+    <tr><th scope="row">Dotenvx</th><td>Keeps your secrets safe to commit.</td><td class="main-action"><a href="{{ '/docs/install/' | relative_url }}" data-umami-event="Pricing Products Dotenvx link">Install</a></td></tr>
+    <tr><th scope="row">Backup&nbsp;✛</th><td>Keeps you from losing your private keys.</td><td class="main-action"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Products Backup link">Learn more</a></td></tr>
+    <tr><th scope="row">Armor&nbsp;⛨</th><td>Keeps your private keys from being stolen, by taking them off your device.</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Products Armor link">Learn more</a></td></tr>
+  </tbody>
+</table>
+
+---
+
 ## Armor ⛨
 
 <table class="main-data-table">

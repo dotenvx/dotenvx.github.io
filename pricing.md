@@ -5,7 +5,7 @@ permalink: /pricing/
 main_layout: single
 ---
 
-> Dotenvx is free and open source.
+> Start free. Pay only to protect your keys.
 
 ---
 

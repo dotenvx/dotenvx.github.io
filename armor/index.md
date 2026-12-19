@@ -6,6 +6,7 @@ image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: single
 code_highlighting: true
+main_pill: "Paid · $10/mo"
 ---
 
 > Heavy Metal Security–Hardened Dotenvx

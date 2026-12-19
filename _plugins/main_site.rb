@@ -277,6 +277,12 @@ class MainSite < Jekyll::Generator
     html = remap_links(html, links, site)
     heading = html[/\A\s*<h1\b.*?<\/h1>/m]
     html = html.delete_prefix(heading) if heading
+    # A product's price label beside its title, e.g. Free or Paid · $1/mo.
+    if heading && (pill = source.data['main_pill'])
+      label = CGI.escapeHTML(pill.to_s)
+      heading = heading.sub(/<\/h1>\z/, %( <span class="main-pill main-title-pill">#{label}</span></h1>))
+      export_html = export_html.sub(/<\/h1>/, %(</h1>\n<p>#{label}</p>))
+    end
     markdown_url = "/#{MainMarkdownExport.paths_for(permalink).first}"
     main_layout = metadata['main_layout'] || source.data.fetch('main_layout', 'columns')
     unless %w[single two-columns columns wide].include?(main_layout)

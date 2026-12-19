@@ -7,6 +7,7 @@ permalink: /custom/
 main_layout: single
 code_highlighting: true
 waitlist_product: custom
+main_pill: "Paid"
 ---
 
 > Forged to Order–Composable Dotenvx

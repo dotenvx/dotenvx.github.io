@@ -986,3 +986,16 @@ body.overflow-hidden { overflow: hidden; }
 }
 .armor-keysee-fallback code { overflow-wrap: anywhere; }
 .armor-keysee[data-keysee-active="true"] .armor-keysee-fallback { visibility: hidden; }
+/* Pill: a small, quiet label. Beside a product title it says Free or Paid · price. */
+.main-pill {
+  display: inline-block;
+  padding: 1px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--syntax);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.main h1 .main-title-pill { margin-inline-start: 6px; vertical-align: 2px; }

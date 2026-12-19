@@ -6,6 +6,7 @@ description: "An end-to-end encrypted copy of your private keys. Only you can de
 permalink: /backup/
 main_layout: single
 code_highlighting: true
+main_pill: "Paid · $1/mo"
 ---
 
 > Bulletproof Backup–Recoverable Dotenvx

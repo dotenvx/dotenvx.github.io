@@ -74,7 +74,7 @@ Both plans include:
     <tr><th scope="row">Per-key access</th><td>Grant each user only the private keys they need</td><td>Included</td></tr>
     <tr><th scope="row">Guard</th><td>Require approval before a private key is used</td><td>Included</td></tr>
     <tr><th scope="row">Infra sync</th><td>Push secrets to your hosting providers</td><td>Included</td></tr>
-    <tr><th scope="row">Audit log</th><td>Every private key access, with daily and weekly digests</td><td>90 days</td></tr>
+    <tr><th scope="row">Audit log</th><td>Every private key access, with weekly digests</td><td>90 days</td></tr>
   </tbody>
 </table>
 

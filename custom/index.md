@@ -13,7 +13,7 @@ waitlist_product: custom
 
 <p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⬢" width="768" height="150"></p>
 
-[Sign Up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"} · $10/once · Coming Soon
+[Sign Up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"} <span class="main-pill">$10/once</span> Coming Soon
 
 ---
 

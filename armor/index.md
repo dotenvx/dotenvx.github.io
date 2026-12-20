@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} • <span class="main-pill">$10/mo</span>
+[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} <span class="main-pill">$10/mo</span>
 
 <a href="{{ '/trust/' | relative_url }}" data-umami-event="Armor SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 

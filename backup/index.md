@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/backup.png' | relative_url }}" alt="BACKUP ✚" width="768" height="150"></p>
 
-[Buy](https://backup.dotenvx.com/buy){: .main-button .main-button-default rel="nofollow" data-umami-event="Backup Buy link"} • <span class="main-pill">$1/mo</span>
+[Buy](https://backup.dotenvx.com/buy){: .main-button .main-button-default rel="nofollow" data-umami-event="Backup Buy link"} <span class="main-pill">$1/mo</span>
 
 An end-to-end encrypted copy of your private keys. Only you can decrypt it.
 

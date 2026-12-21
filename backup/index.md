@@ -36,3 +36,9 @@ Backs up your private keys with end-to-end encryption. Only you can decrypt them
 Only your private keys can decrypt your secrets. If you or your AI agent accidentally delete those keys, your secrets are gone for good.
 
 For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter your password and you're back.
+
+---
+
+## Screenshots
+
+Backup ✛ screenshots coming soon.

@@ -33,6 +33,7 @@ dotenvx run -- yourapp"}
 
 Encrypt, then move keys into Armor with `armor up`. Your app gets its key from Armor at runtime.
 
+{% comment %}Features and Price hidden for now (Scott, 2026-12-21)
 ---
 
 ## Features
@@ -60,6 +61,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 14-day free trial
 
+{% endcomment %}
 ---
 
 ## Trust
@@ -72,3 +74,9 @@ You hold the encrypted files. Armor holds the key, and only for as long as you s
 
 **SOC 2 Type II**  
 Dotenvx is SOC 2 Type II certified. Request the report and review our controls and policies in the [Trust Center](/trust/){: target="_blank" rel="noopener"}.
+
+---
+
+## Screenshots
+
+Armor ⛨ screenshots coming soon.

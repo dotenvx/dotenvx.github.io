@@ -33,4 +33,4 @@ Your private keys are the only way to decrypt your secrets, and they live on one
 
 For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter your password and you're back.
 
-Nothing to lose but a password. We can't read your backup. We can't write to it either.
+Nothing to lose but a password. Only you can read it. Only you can add to it.

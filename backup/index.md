@@ -27,7 +27,7 @@ $ dotenvx backup
 ```
 {: copy="dotenvx backup"}
 
-End-to-end encrypts a copy of your private keys. Only you can decrypt it.
+Backs up your private keys with end-to-end encryption. Only you can decrypt them.
 
 ---
 

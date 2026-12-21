@@ -28,12 +28,17 @@
       <nav class="main-nav-links" aria-label="Primary">
         <a href="{{ '/docs/install/' | relative_url }}"{% if page.url == '/docs/install/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Install link">Install</a>
         <a href="{{ '/docs/' | relative_url }}"{% if page.url == '/docs/' %} aria-current="page"{% elsif main_docs_section and page.url != '/docs/install/' %} aria-current="location"{% endif %}>Docs</a>
-        <a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup <span aria-hidden="true">&#x271B;&#xFE0E;</span></a>
-        {% comment %}Custom nav hidden for now (Scott, 2026-12-08)
-        <a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom <span aria-hidden="true">&#x232C;&#xFE0E;</span></a>{% endcomment %}
-        <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a>
         <details class="main-menu">
-          <summary{% if main_about_section %} aria-current="location"{% endif %}>More<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <summary{% if main_armor_section or page.url == '/backup/' %} aria-current="location"{% endif %}>Products<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="main-menu-box">
+            <p><a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup <span aria-hidden="true">&#x271B;&#xFE0E;</span></a></p>
+            <p><a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a></p>
+            {% comment %}Custom nav hidden for now (Scott, 2026-12-08)
+            <p><a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom <span aria-hidden="true">&#x232C;&#xFE0E;</span></a></p>{% endcomment %}
+          </div>
+        </details>
+        <details class="main-menu">
+          <summary{% if main_about_section %} aria-current="location"{% endif %}>Updates<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="main-menu-box">
             <p><a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>Changelog</a></p>
             <p><a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></p>

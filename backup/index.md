@@ -29,7 +29,7 @@ $ dotenvx backup
 
 ## Recovery for a Dollar
 
-Your private keys are the only way to decrypt your secrets, and they live on one machine. A dead disk, a stolen bag or a wiped laptop, and every encrypted secret is gone for good.
+Only your private keys can decrypt your secrets. If you or your AI agent accidentally delete those keys, your secrets are lost forever.
 
 For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter your password and you're back.
 

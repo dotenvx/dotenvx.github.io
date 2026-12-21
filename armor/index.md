@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 social_title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
-description: "Armor holds your Dotenvx private keys. Keys stay off laptops, and access ends when someone leaves. Offboarding, grants, approvals, sync, and audit logs."
+description: "Armor holds your Dotenvx private keys. Keys stay off laptops, and access ends when someone leaves."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: single

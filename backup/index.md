@@ -14,7 +14,7 @@ code_highlighting: true
 
 <button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$1/mo</span>
 
-An end-to-end encrypted copy of your private keys. Only you can decrypt it.
+<a href="{{ '/trust/' | relative_url }}" data-umami-event="Backup SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 
 ---
 
@@ -24,6 +24,8 @@ An end-to-end encrypted copy of your private keys. Only you can decrypt it.
 $ dotenvx backup
 ```
 {: copy="dotenvx backup"}
+
+End-to-end encrypts a copy of your private keys. Only you can decrypt it.
 
 ---
 

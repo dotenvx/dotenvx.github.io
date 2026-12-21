@@ -66,3 +66,13 @@ a.main-button.main-button-default, a.main-button.main-button-default:visited { c
     linear-gradient(#d8bf2c, #ccb21f 50%, #c6ab1a 52%, #e2cc4f);
   box-shadow: inset 0 1px 3px rgba(0, 0, 0, .3);
 }
+
+/* A button that can't be pressed yet (like Backup's Coming soon): faded, no hover or press. */
+.main-button:disabled,
+.main-button:disabled:hover,
+.main-button:disabled:active {
+  background: linear-gradient(light-dark(#ffffff, #5c5c5c), light-dark(#dedede, #343434));
+  box-shadow: none;
+  opacity: .55;
+  cursor: default;
+}

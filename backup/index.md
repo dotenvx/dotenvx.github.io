@@ -14,6 +14,8 @@ code_highlighting: true
 
 <button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$1/mo</span>
 
+For individuals.
+
 <a href="{{ '/trust/' | relative_url }}" data-umami-event="Backup SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 
 ---

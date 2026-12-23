@@ -79,4 +79,12 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 
 ## Screenshots
 
-Armor ⛨ screenshots coming soon.
+<p><a href="{{ '/assets/img/screenshots/armor/1-keypairs.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/1-keypairs.png' | relative_url }}" alt="Armor keypairs list showing each key and the team members with access" width="2000" height="1128" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/armor/2-team-member.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/2-team-member.png' | relative_url }}" alt="Armor team member page with a checkbox for each key the member can use" width="2000" height="1608" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/armor/3-key-access.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/3-key-access.png' | relative_url }}" alt="Armor key page showing the private key held in Armor and per-member access" width="2000" height="1368" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/armor/4-approve.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/4-approve.png' | relative_url }}" alt="Armor approve page with a pending key request and Approve and Reject buttons" width="2000" height="1016" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/armor/5-logs.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/5-logs.png' | relative_url }}" alt="Armor logs page listing key access events by team member" width="2000" height="1496" loading="lazy"></a></p>

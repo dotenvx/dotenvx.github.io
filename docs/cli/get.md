@@ -288,6 +288,25 @@ export PORT='3000'
 {: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
 dotenvx get --format eval-export"}
 
+## `--exec`
+{: #exec}
+
+Run `$(...)` command substitution in env values. It is off by default in Dotenvx 3.0, so the value prints as text with an `EXEC_DISABLED` warning.
+
+```console
+$ echo 'NAME="$(printf demo)"' > .env
+$ dotenvx get NAME
+⚠ [EXEC_DISABLED] NAME contains $(...) and was loaded as text. fix: [add exec = true to Dotenv.toml or pass --exec]
+$(printf demo)
+$ dotenvx get NAME --exec
+demo
+```
+{: copy="echo 'NAME=\"$(printf demo)\"' > .env
+dotenvx get NAME
+dotenvx get NAME --exec"}
+
+`DOTENV_EXEC=true` and `exec = true` in `Dotenv.toml` turn it on too. `--no-exec` turns it off. `--no-expand` loads `${VAR}` references as text. See [run `--exec`](/docs/cli/run/#exec).
+
 ## `--token` (Armor)
 
 The [Armor token option](/docs/cli/get-token/) supplies a token. With `DOTENVX_ARMOR_TOKEN` already configured:

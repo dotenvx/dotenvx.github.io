@@ -16,6 +16,17 @@ Follow the current Quickstart before changing a project's environment files. It 
 - [Quickstart](https://dotenvx.com/docs/quickstart.md): Encrypt, commit, and run your first .env, then configure production.
 - [Docs](https://dotenvx.com/docs.md): Current guides, SDKs, CLI commands, custody options, and reference material.
 - [Advanced](https://dotenvx.com/docs/advanced.md): Browse configuration and command references.
+- [What changed in 3.0](https://dotenvx.com/docs/v3.md): Breaking changes from 2.x. Read this before using commands or flags learned from Dotenvx 2.x.
+
+## Dotenvx 3.0 defaults
+
+These differ from 2.x and from most examples written before December 2026:
+
+- `$(...)` command substitution is off by default. Opt in with `--exec`, `DOTENV_EXEC=true`, or `exec = true` in Dotenv.toml. Otherwise the value loads as text with an `EXEC_DISABLED` warning.
+- New private keys go to the OS keyring, not `.env.keys`. `.env.keys` is the fallback where no keyring exists, such as CI.
+- `push` and `pull` are removed. Use `up` and `down`.
+- 1Password and Bitwarden are not in the default build. Add them with `dotenvx custom --add 1password`.
+- Each top-level command has one page with every subcommand and flag: `https://dotenvx.com/docs/cli/<command>.md`.
 
 ## Choose the relevant documentation
 
@@ -29,6 +40,9 @@ Follow the current Quickstart before changing a project's environment files. It 
 - [1Password custody](https://dotenvx.com/docs/custody/1password.md): Store private keys in 1Password.
 - [Bitwarden custody](https://dotenvx.com/docs/custody/bitwarden.md): Store private keys in Bitwarden.
 - [Dotenv.toml](https://dotenvx.com/docs/dotenv-toml.md): Environment-variable declarations and policies for validation, encryption, and redaction.
+- [Backup](https://dotenvx.com/docs/cli/backup.md): `dotenvx backup` keeps an end-to-end encrypted copy of your private keys. Covers what happens without a terminal.
+- [Custom builds](https://dotenvx.com/docs/cli/custom.md): Add or remove commands and integrations with `dotenvx custom`.
+- [Errors](https://dotenvx.com/docs/errors.md): Error codes with their causes and fixes.
 
 ## Product and security context
 

@@ -36,6 +36,10 @@
     "href": "/docs/api/"
   },
   {
+    "label": "What changed in 3.0",
+    "href": "/docs/v3/"
+  },
+  {
     "label": "Errors",
     "href": "/docs/errors/"
   },

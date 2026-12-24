@@ -44,6 +44,21 @@
     "section_href": "/docs/cli/run/#--token-armor"
   },
   {
+    "label": "run --exec",
+    "href": "/docs/cli/run/#exec",
+    "section_href": "/docs/cli/run/#exec"
+  },
+  {
+    "label": "run --no-exec",
+    "href": "/docs/cli/run/#no-exec",
+    "section_href": "/docs/cli/run/#no-exec"
+  },
+  {
+    "label": "run --no-expand",
+    "href": "/docs/cli/run/#no-expand",
+    "section_href": "/docs/cli/run/#no-expand"
+  },
+  {
     "label": "get",
     "href": "/docs/cli/get/"
   },
@@ -86,6 +101,11 @@
     "label": "get --token",
     "href": "/docs/cli/get-token/",
     "section_href": "/docs/cli/get/#--token-armor"
+  },
+  {
+    "label": "get --exec",
+    "href": "/docs/cli/get/#exec",
+    "section_href": "/docs/cli/get/#exec"
   },
   {
     "label": "get --all",
@@ -258,6 +278,15 @@
     "section_href": "/docs/cli/keypair/#--format"
   },
   {
+    "label": "backup",
+    "href": "/docs/cli/backup/"
+  },
+  {
+    "label": "backup --hostname",
+    "href": "/docs/cli/backup/#hostname",
+    "section_href": "/docs/cli/backup/#hostname"
+  },
+  {
     "label": "custom",
     "href": "/docs/cli/custom/"
   },
@@ -391,6 +420,10 @@
     "label": "genexample --file",
     "href": "/docs/cli/genexample-f/",
     "section_href": "/docs/cli/genexample/#file--f"
+  },
+  {
+    "label": "telemetry",
+    "href": "/docs/cli/telemetry/"
   },
   {
     "label": "gitignore",

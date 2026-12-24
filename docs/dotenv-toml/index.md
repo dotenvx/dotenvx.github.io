@@ -334,6 +334,25 @@ The root `storage` setting supplies the default. Variable and file tables can ov
 
 Storage and redaction policies are independent. Use `redacted = true` to hide sensitive values in output. Keep private keys separate from Git.
 
+## Command substitution and expansion
+
+`$(...)` command substitution is off by default. Turn it on for a project with `exec = true`, or for one variable.
+
+```toml
+exec = true
+
+[env.GIT_SHA]
+exec = true
+```
+
+Without it, a value containing `$(...)` loads as text with an `EXEC_DISABLED` warning. With `strict = true` that warning is an error. `--exec` and `DOTENV_EXEC=true` turn it on for one command; `--no-exec` turns it off. See [run `--exec`](/docs/cli/run/#exec).
+
+`${VAR}` expansion is on by default. Use `expand = false`, at the root or on one variable, to load references as text.
+
+## Telemetry
+
+Add `telemetry = false` at the root to opt this project out of anonymous telemetry. See [`dotenvx telemetry`](/docs/cli/telemetry/).
+
 ## File overrides
 
 Use `[files.".env.production"]` for file-wide settings and `[files.".env.production".env.NAME]` for individual variables. These settings inherit the root policy and apply when that file is selected.

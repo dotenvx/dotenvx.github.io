@@ -190,6 +190,8 @@ Interpolation (also known as variable expansion) is supported in environment fil
 
 Add the output of a command to one of your variables in your .env file. Command substitution is applied for unquoted and double-quoted values.
 
+In Dotenvx 3.0, command substitution is off by default. Turn it on with [`--exec`](/docs/cli/run/#exec), `DOTENV_EXEC=true`, or `exec = true` in `Dotenv.toml`. Otherwise the value loads as text with an `EXEC_DISABLED` warning.
+
 ```dotenv
 DATABASE_URL="postgres://$(whoami)@localhost/my_database"
 ```

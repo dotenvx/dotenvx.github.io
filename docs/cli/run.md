@@ -29,6 +29,12 @@ options:
   href: "/docs/cli/run-convention/"
 - title: run --token
   href: "/docs/cli/run-token/"
+- title: run --exec
+  href: "/docs/cli/run/#exec"
+- title: run --no-exec
+  href: "/docs/cli/run/#no-exec"
+- title: run --no-expand
+  href: "/docs/cli/run/#no-expand"
 - title: run - Variable Expansion
   href: "/docs/cli/run-variable-expansion/"
 - title: run - Default Values
@@ -374,7 +380,7 @@ empty|||set
 
 ## Command Substitution
 
-Use `$(command)` inside a value to insert the command’s output. This example constructs a local database URL with a fixed demo username.
+Use `$(command)` inside a value to insert the command’s output. In Dotenvx 3.0 this is off by default: you opt in with `--exec`. This example constructs a local database URL with a fixed demo username.
 
 ```dotenv
 # .env
@@ -382,11 +388,69 @@ DATABASE_URL="postgres://$(printf demo)@localhost/my_database"
 ```
 
 ```console
-$ dotenvx run -- printenv DATABASE_URL
+$ dotenvx run --exec -- printenv DATABASE_URL
 ⟐ injected env (1) from .env
 postgres://demo@localhost/my_database
 ```
+{: copy="dotenvx run --exec -- printenv DATABASE_URL"}
+
+Without `--exec` the value loads as text and Dotenvx prints an `EXEC_DISABLED` warning.
+
+```console
+$ dotenvx run -- printenv DATABASE_URL
+⚠ [EXEC_DISABLED] DATABASE_URL contains $(...) and was loaded as text. fix: [add exec = true to Dotenv.toml or pass --exec]
+⟐ injected env (1) from .env
+postgres://$(printf demo)@localhost/my_database
+```
 {: copy="dotenvx run -- printenv DATABASE_URL"}
+
+## `--exec`
+{: #exec}
+
+Run `$(...)` command substitution in env values for this command. There are three ways to turn it on. Any one is enough.
+
+| Where | Setting |
+| --- | --- |
+| One command | `--exec` |
+| Environment | `DOTENV_EXEC=true` |
+| One project | `exec = true` in `Dotenv.toml`, at the root or on one key |
+
+```toml
+# Dotenv.toml
+exec = true
+```
+
+To allow it for one key only:
+
+```toml
+# Dotenv.toml
+[env.DATABASE_URL]
+exec = true
+```
+
+With `--strict`, `EXEC_DISABLED` is an error and the command exits `1`.
+
+Escape a literal with `\$(`. `ESC=\$(date)` loads as the text `$(date)`, with or without `--exec`.
+
+## `--no-exec`
+{: #no-exec}
+
+Load `$(...)` as text, even when `Dotenv.toml` or `DOTENV_EXEC` turns it on.
+
+```console
+$ dotenvx run --no-exec -- printenv DATABASE_URL
+```
+{: copy="dotenvx run --no-exec -- printenv DATABASE_URL"}
+
+## `--no-expand`
+{: #no-expand}
+
+Load `${VAR}` references as text. Variable expansion is on by default. `--expand` turns it back on when `DOTENV_EXPAND=false` or `expand = false` in `Dotenv.toml` turned it off.
+
+```console
+$ dotenvx run --no-expand -- printenv DATABASE_URL
+```
+{: copy="dotenvx run --no-expand -- printenv DATABASE_URL"}
 
 ## Multiline
 

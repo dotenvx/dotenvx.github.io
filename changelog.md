@@ -54,11 +54,18 @@ permalink: /changelog/
           {% endif %}
                 <li>
                   {% if entry.url and entry.url != "" %}
-                    <a
+                    {% comment %}
+                      Link only the key phrase (entry.link), not the whole line. No link phrase: link the whole line.
+                    {% endcomment %}
+                    {% assign link_text = entry.link | default: entry.summary %}
+                    {% assign summary_parts = entry.summary | split: link_text %}
+                    {% assign summary_before = summary_parts | first | default: "" %}
+                    {% assign summary_after = entry.summary | remove_first: summary_before | remove_first: link_text %}
+                    {% if entry.milestone %}<span class="design-link--milestone">{% endif %}{{ summary_before }}<a
                       class="design-link{% if entry.milestone %} design-link--milestone{% endif %}"
                       href="{{ entry.url }}"
                       {% if entry.url contains "://" %}target="_blank" rel="noopener noreferrer"{% endif %}
-                    >{{ entry.summary }}</a>
+                    >{{ link_text }}</a>{{ summary_after }}{% if entry.milestone %}</span>{% endif %}
                   {% elsif entry.milestone %}
                     <span class="design-link--milestone">{{ entry.summary }}</span>
                   {% else %}

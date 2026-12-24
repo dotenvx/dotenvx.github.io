@@ -1,86 +1,110 @@
 - date: 2026-12-23
   summary: "Dotenvx Backup is in beta: an end-to-end encrypted copy of your private keys for $1/mo. Run dotenvx backup."
+  link: "Dotenvx Backup"
   milestone: true
   url: "/backup/"
 - date: 2026-12-18
   summary: "Backup is double wrapped with ML-KEM-768 and secp256k1. Nothing on your laptop can decrypt it."
+  link: "double wrapped"
   url: "/backup/"
 - date: 2026-12-09
   summary: "Log in to Dotenvx with an email link, alongside GitHub and Google."
 - date: 2026-12-08
   summary: "Security, breaking: command substitution is off by default in 3.0. Opt in with exec = true, --exec, or DOTENV_EXEC=true."
+  link: "command substitution"
   url: "/docs/cli/run-command-substitution/"
 - date: 2026-12-08
   summary: "Security: every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
+  link: "signed with Sigstore"
   url: "/docs/install/#verify"
 - date: 2026-12-08
   summary: "Turn off anonymous telemetry with dotenvx telemetry off or DO_NOT_TRACK=1."
 - date: 2026-12-05
   summary: "Security: private keys go to your OS keychain by default, with .env.keys as the fallback in CI."
+  link: "OS keychain"
   url: "/docs/custody/keyring/"
 - date: 2026-12-03
   summary: "Post-quantum encryption with ML-KEM-768: dotenvx encrypt --algo mlkem768."
+  link: "ML-KEM-768"
   milestone: true
   url: "/docs/encryption-formats/#mlkem768"
 - date: 2026-11-28
   summary: "One Rust engine for every SDK: Node.js, Python, Ruby, PHP, Go, Rust, and Next.js."
+  link: "every SDK"
   url: "/docs/install/"
 - date: 2026-11-25
   summary: "Dotenvx 3.0 release candidate: rebuilt in Rust, faster, and in a much smaller executable."
+  link: "Dotenvx 3.0 release candidate"
   milestone: true
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md"
 - date: 2026-11-22
   summary: "Install on Windows with winget install dotenvx."
+  link: "winget install dotenvx"
   url: "/docs/install/windows/"
 - date: 2026-11-22
   summary: "Dotenv.toml: required variables, types, allowed values, and redaction in one project file."
+  link: "Dotenv.toml"
   url: "/docs/dotenv-toml/"
 - date: 2026-11-20
   summary: "Build the dotenvx you want. Add or remove commands and integrations with dotenvx custom."
+  link: "dotenvx custom"
   url: "/docs/cli/custom/"
 - date: 2026-10-15
   summary: "Keep private keys on your infrastructure with Armor Enclaved Keys."
+  link: "Armor Enclaved Keys"
   milestone: true
   url: "https://github.com/dotenvx/dotenvx/pull/1026"
 - date: 2026-10-17
   summary: "New framework guides and tested Docker and Docker Compose workflows."
+  link: "framework guides"
   url: "/docs/guides/"
 - date: 2026-10-16
   summary: "Read values synchronously with dotenvx.getSync()."
+  link: "dotenvx.getSync()"
   url: "https://github.com/dotenvx/dotenvx/pull/1029"
 - date: 2026-10-16
   summary: "Non-interactive encryption defaults to file-based key storage."
+  link: "file-based key storage"
   url: "https://github.com/dotenvx/dotenvx/pull/1028"
 - date: 2026-10-15
   summary: "Clearer provider errors when Armor is unreachable."
 - date: 2026-10-14
   summary: "Invite teammates from your terminal with dotenvx armor invite."
+  link: "dotenvx armor invite"
   url: "https://github.com/dotenvx/dotenvx/pull/1025"
 - date: 2026-10-13
   summary: "Encrypt with a public key using dotenvx encrypt --with."
+  link: "dotenvx encrypt --with"
   url: "https://github.com/dotenvx/dotenvx/pull/1022"
 - date: 2026-10-13
   summary: "See key custody, access details, and infrastructure destinations together in Armor."
 - date: 2026-10-13
   summary: "Security: safer file writes, symlink protection, and encryption cancellation."
+  link: "symlink protection"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2350-2026-10-13"
 - date: 2026-10-08
   summary: "Consistent private-key discovery across the CLI and Next.js with @dotenvx/providers."
+  link: "@dotenvx/providers"
   url: "/docs/custody/"
 - date: 2026-10-08
   summary: "Breaking: Dotenvx 2.34 removes the lock and unlock workflow."
+  link: "Dotenvx 2.34"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2340-2026-10-08"
 - date: 2026-10-06
   summary: "Next.js loads keys from Armor, OS secret stores, 1Password, and Bitwarden."
+  link: "Next.js"
   url: "/docs/nextjs/"
 - date: 2026-10-05
   summary: "Next.js gains Dotenvxfile validation and secret redaction with @dotenvx/next-env."
+  link: "@dotenvx/next-env"
   url: "/docs/nextjs/"
 - date: 2026-10-05
   summary: "Select environment combinations with Dotenvxfile profiles."
+  link: "Dotenvxfile profiles"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2330-2026-10-05"
 - date: 2026-10-05
   summary: "Automatically redact application output from config() with an Dotenvxfile."
+  link: "redact application output"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2330-2026-10-05"
 - date: 2026-10-04
   summary: "Create and revoke organization tokens in Armor, with token audit logs."
@@ -92,21 +116,27 @@
   milestone: true
 - date: 2026-09-27
   summary: "Send feedback with dotenvx feedback."
+  link: "dotenvx feedback"
   url: "/docs/cli/feedback/"
 - date: 2026-09-23
   summary: "Deploy encrypted secrets with Wrangler."
+  link: "Wrangler"
   url: "/docs/cloudflare/"
 - date: 2026-09-22
   summary: "Audit local CLI commands with Dotenvx Armor."
+  link: "Audit local CLI commands"
   url: "https://github.com/dotenvx/dotenvx/pull/983"
 - date: 2026-09-22
   summary: "Keep secrets out of commits with dotenvx protect."
+  link: "dotenvx protect"
   url: "/docs/cli/protect/"
 - date: 2026-09-19
   summary: "Dotenv VSCode 1.3 adds decryption support."
+  link: "Dotenv VSCode 1.3"
   url: "/vscode"
 - date: 2026-09-17
   summary: "Dotenv 18 adds a CLI: dotenv run -- your-command."
+  link: "Dotenv 18"
   milestone: true
   url: "https://github.com/motdotla/dotenv"
 - date: 2026-09-16
@@ -128,100 +158,127 @@
   summary: "Control which team members can access each armored key with fine-grained access controls."
 - date: 2026-08-22
   summary: "Manage Dotenvx Armor teams, invitations, and key access through the dotenvx API."
+  link: "dotenvx API"
   url: "https://github.com/dotenvx/dotenvx/pull/954"
 - date: 2026-08-14
   summary: "Search dotenvx.com. Type / on any page."
+  link: "Search dotenvx.com"
   url: "/search"
 - date: 2026-08-10
   summary: "Type dx instead of dotenvx—dx encrypt, dx run, and more."
+  link: "Type dx"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2210-2026-08-10"
 - date: 2026-08-07
   summary: "Delete keys from .env files with dotenvx del."
+  link: "dotenvx del"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2200-2026-08-07"
 - date: 2026-08-05
   summary: "Dotenvx reaches 10M weekly npm installs."
   milestone: true
 - date: 2026-07-29
   summary: "Dotenv-expand 1000 adds command substitution and decryption."
+  link: "Dotenv-expand 1000"
   milestone: true
   url: "https://github.com/dotenvx/dotenv-expand/blob/master/CHANGELOG.md#100000-2026-07-29"
 - date: 2026-07-28
   summary: "Dotenvx takes over maintenance of react-native-dotenv."
+  link: "react-native-dotenv"
   url: "https://github.com/dotenvx/react-native-dotenv"
 - date: 2026-07-27
   summary: "Open armored key details in your browser."
+  link: "armored key details"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2190-2026-07-27"
 - date: 2026-07-27
   summary: "Dotenvx Armor records team activity and audit logs."
 - date: 2026-07-25
   summary: "Call the Dotenvx Armor API with dotenvx curl."
+  link: "dotenvx curl"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2180-2026-07-25"
 - date: 2026-07-22
   summary: "Dotenv hits 150M weekly npm installs."
   milestone: true
 - date: 2026-07-21
   summary: "Use Bitwarden secrets via bw:// references."
+  link: "bw:// references"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2170-2026-07-21"
 - date: 2026-07-20
   summary: "Use 1Password secrets via op:// references."
+  link: "op:// references"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2150-2026-07-20"
 - date: 2026-07-16
   summary: "Validate .env against .env.example before run."
+  link: "Validate .env"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2140-2026-07-16"
 - date: 2026-07-15
   summary: "Redact secrets from logs and agent output."
+  link: "Redact secrets"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2100-2026-07-15"
 - date: 2026-07-14
   summary: "Dotenvx ls gains progress updates and --json."
+  link: "Dotenvx ls"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#290-2026-07-14"
 - date: 2026-07-14
   summary: "Decrypt with private keys held in a software enclave."
+  link: "software enclave"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#280-2026-07-14"
 - date: 2026-07-13
   summary: "Store Dotenvx Armor tokens in your OS secret store."
+  link: "OS secret store"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#271-2026-07-13"
 - date: 2026-07-13
   summary: "Mask secret values in run, get, and decrypt output."
+  link: "Mask secret values"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#270-2026-07-13"
 - date: 2026-07-11
   summary: "Store private keys in OS-native secret stores."
+  link: "OS-native secret stores"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#250-2026-07-11"
 - date: 2026-07-10
   summary: "Load env files from a monorepo directory path."
+  link: "monorepo directory path"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#241-2026-07-10"
 - date: 2026-07-08
   summary: "Protect .env.keys with a local passphrase."
+  link: "local passphrase"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#230-2026-07-08"
 - date: 2026-07-06
   summary: "Keep values unencrypted with _PLAIN."
+  link: "_PLAIN"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#210-2026-07-02"
 - date: 2026-06-30
   summary: "Dotenvx reaches 30M monthly npm installs."
   milestone: true
 - date: 2026-06-30
   summary: "Dotenvx 2.0 ships on a cleaner primitives core."
+  link: "Dotenvx 2.0"
   milestone: true
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#200-2026-06-30"
 - date: 2026-06-24
   summary: "Dotenvx runs correctly in PowerShell."
+  link: "PowerShell"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1760-2026-06-24"
 - date: 2026-06-19
   summary: "Load encrypted env files natively in Next.js."
+  link: "Next.js"
   url: "/docs/nextjs"
 - date: 2026-06-16
   summary: "Dotenvx Armor is built directly into dotenvx."
+  link: "built directly into dotenvx"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1730-2026-06-16"
 - date: 2026-06-10
   summary: "Key Guard development begins for access approvals."
 - date: 2026-06-01
   summary: "SOC 2 Type 2 observation process starts."
+  link: "SOC 2 Type 2"
   milestone: true
   url: "https://trust.oneleet.com/dotenvx"
 - date: 2026-06-01
   summary: "Run Dotenvx Armor workflows with --token in CI and agents."
+  link: "--token"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1710-2026-06-01"
 - date: 2026-05-31
   summary: "Dotenvx Ops is renamed to Dotenvx Armor."
+  link: "Dotenvx Armor"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1700-2026-05-31"
 - date: 2026-05-15
   summary: "Change your organization avatar in Settings."
@@ -229,9 +286,11 @@
   summary: "Choose local or armored key storage on first create."
 - date: 2026-05-13
   summary: "New guide for encrypting secrets with Python uv."
+  link: "Python uv"
   url: "/docs/uv"
 - date: 2026-05-12
   summary: "Trust Center launches for security and compliance."
+  link: "Trust Center"
   milestone: true
   url: "https://trust.oneleet.com/dotenvx"
 - date: 2026-05-11
@@ -242,18 +301,22 @@
   summary: "Pick the right team when armoring keys across orgs."
 - date: 2026-05-07
   summary: "KEYSEE publishes whitepaper for public-key identity."
+  link: "whitepaper"
   url: "https://keysee.io/whitepaper.pdf"
 - date: 2026-05-06
   summary: "Armor up, down, push, pull, and move commands ship."
+  link: "Armor up, down, push, pull, and move"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1640-2026-04-27"
 - date: 2026-05-04
   summary: "KEYSEE releases deterministic public-key visuals."
+  link: "KEYSEE"
   url: "https://keysee.io/"
 - date: 2026-04-26
   summary: "Dotenv reaches 500M monthly npm installs."
   milestone: true
 - date: 2026-04-24
   summary: "Encrypted env files work in Cloudflare Workers."
+  link: "Cloudflare Workers"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1620-2026-04-23"
 - date: 2026-04-17
   summary: "Dotenvx Ops opens in beta for early teams."
@@ -262,9 +325,11 @@
   milestone: true
 - date: 2026-02-17
   summary: "Publish a guide for encrypted env with Next.js."
+  link: "encrypted env with Next.js"
   url: "/blog/2026/02/17/dotenvx-nextjs.html"
 - date: 2026-02-10
   summary: "Vestauth research begins on agent identity."
+  link: "Vestauth"
   url: "https://vestauth.com"
 - date: 2026-01-17
   summary: "Ops gateway starts with initial OpenAI support."
@@ -282,28 +347,34 @@
   milestone: true
 - date: 2025-02-20
   summary: "Dotenvx whitepaper draft is published."
+  link: "Dotenvx whitepaper"
   url: "/dotenvx.pdf"
 - date: 2025-02-07
   summary: "Decryption-at-access via main.get and main.set."
+  link: "main.get and main.set"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1350-2025-02-07"
 - date: 2025-01-01
   summary: "Dotenvx reaches 1M monthly npm installs."
   milestone: true
 - date: 2024-12-13
   summary: "Share one .env.keys file across monorepo apps."
+  link: "Share one .env.keys file"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1300-2024-12-13"
 - date: 2024-11-25
   summary: "Strict mode for safer CI missing-file handling."
+  link: "Strict mode"
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#1250-2024-11-25"
 - date: 2024-09-01
   summary: "Dotenvx reaches 500K monthly npm installs."
   milestone: true
 - date: 2024-07-11
   summary: "Dotenvx hits feature-complete across five commands."
+  link: "feature-complete"
   milestone: true
   url: "/blog/2024/07/11/feature-complete.html"
 - date: 2024-06-24
   summary: "Dotenvx 1.0 ships as next-gen config for dotenv."
+  link: "Dotenvx 1.0"
   milestone: true
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#100-2024-06-24"
 - date: 2024-05-09

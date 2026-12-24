@@ -8,15 +8,15 @@
 - date: 2026-12-09
   summary: "Log in to Dotenvx with an email link, alongside GitHub and Google."
 - date: 2026-12-08
-  summary: "Breaking in 3.0: command substitution is off by default. Opt in with exec = true, --exec, or DOTENV_EXEC=true."
+  summary: "Security, breaking: command substitution is off by default in 3.0. Opt in with exec = true, --exec, or DOTENV_EXEC=true."
   url: "/docs/cli/run-command-substitution/"
 - date: 2026-12-08
-  summary: "Every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
+  summary: "Security: every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
   url: "/docs/install/#verify"
 - date: 2026-12-08
   summary: "Turn off anonymous telemetry with dotenvx telemetry off or DO_NOT_TRACK=1."
 - date: 2026-12-05
-  summary: "Private keys go to your OS keychain by default, with .env.keys as the fallback in CI."
+  summary: "Security: private keys go to your OS keychain by default, with .env.keys as the fallback in CI."
   url: "/docs/custody/keyring/"
 - date: 2026-12-03
   summary: "Post-quantum encryption with ML-KEM-768: dotenvx encrypt --algo mlkem768."
@@ -62,13 +62,13 @@
 - date: 2026-10-13
   summary: "See key custody, access details, and infrastructure destinations together in Armor."
 - date: 2026-10-13
-  summary: "Safer file writes, symlink protection, and encryption cancellation."
+  summary: "Security: safer file writes, symlink protection, and encryption cancellation."
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2350-2026-10-13"
 - date: 2026-10-08
   summary: "Consistent private-key discovery across the CLI and Next.js with @dotenvx/providers."
   url: "/docs/custody/"
 - date: 2026-10-08
-  summary: "Dotenvx 2.34 removes the lock and unlock workflow."
+  summary: "Breaking: Dotenvx 2.34 removes the lock and unlock workflow."
   url: "https://github.com/dotenvx/dotenvx/blob/main/CHANGELOG.md#2340-2026-10-08"
 - date: 2026-10-06
   summary: "Next.js loads keys from Armor, OS secret stores, 1Password, and Bitwarden."
@@ -116,7 +116,7 @@
 - date: 2026-08-31
   summary: "Dotenvx adds -f .env,.env.production convenience"
 - date: 2026-08-27
-  summary: "Binaries now verified as part of dotenvx install.sh"
+  summary: "Security: binaries now verified as part of dotenvx install.sh"
 - date: 2026-08-27
   summary: "Dotenvx reaches 11M weekly npm installs."
   milestone: true

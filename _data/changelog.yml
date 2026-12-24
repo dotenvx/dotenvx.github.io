@@ -8,6 +8,9 @@
 - date: 2026-12-09
   summary: "Log in to Dotenvx with an email link, alongside GitHub and Google."
 - date: 2026-12-08
+  summary: "Breaking in 3.0: command substitution is off by default. Opt in with exec = true, --exec, or DOTENV_EXEC=true."
+  url: "/docs/cli/run-command-substitution/"
+- date: 2026-12-08
   summary: "Every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
   url: "/docs/install/#verify"
 - date: 2026-12-08

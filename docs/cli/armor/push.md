@@ -1,5 +1,5 @@
 ---
 title: push
 permalink: "/docs/cli/armor/push/"
-redirect_to: "/docs/cli/armor/up/"
+redirect_to: "/docs/cli/armor/introduction/#up"
 ---

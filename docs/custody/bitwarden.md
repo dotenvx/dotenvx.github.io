@@ -50,7 +50,7 @@ Dotenvx prompts to unlock your vault if needed, encrypts your .env file, and sto
 
 For .env.production, add `-f .env.production`.
 
-Already using .env.keys? Follow the [Bitwarden migration guide](/docs/cli/bitwarden-up/) to move your existing private key instead.
+Already using .env.keys? Follow the [Bitwarden migration guide](/docs/cli/bitwarden/#up) to move your existing private key instead.
 
 ## Run
 

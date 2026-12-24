@@ -1,29 +1,5 @@
 ---
-doc_type: cli
+title: "armor settings hostname"
 permalink: "/docs/cli/armor/settings-hostname/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
-title: armor settings hostname
-command: dotenvx armor settings hostname
-description: Print the configured Armor hostname.
-global_options: true
+redirect_to: "/docs/cli/armor/introduction/#settings-hostname"
 ---
-
-Print the Armor hostname.
-
-```console
-$ dotenvx armor settings hostname
-```
-{: copy="dotenvx armor settings hostname"}
-
-## Inspect the service address
-
-Read the configured hostname before choosing a service for login or logout.
-
-```console
-$ armor_host=$(dotenvx armor settings hostname)
-```
-{: copy="armor_host=$(dotenvx armor settings hostname)"}

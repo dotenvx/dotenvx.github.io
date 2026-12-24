@@ -38,7 +38,7 @@ $ dotenvx armor up
 {: copy="dotenvx encrypt
 dotenvx armor up"}
 
-Already using .env.keys? [armor up](/docs/cli/armor/up/) moves that existing key too.
+Already using .env.keys? [armor up](/docs/cli/armor/introduction/#up) moves that existing key too.
 
 ## Run
 

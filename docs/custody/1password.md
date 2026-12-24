@@ -45,7 +45,7 @@ Dotenvx encrypts your .env file and stores the private key in 1Password. Commit 
 
 For .env.production, add `-f .env.production`.
 
-Already using .env.keys? Follow the [1Password migration guide](/docs/cli/1password-up/) to move your existing private key instead.
+Already using .env.keys? Follow the [1Password migration guide](/docs/cli/1password/#up) to move your existing private key instead.
 
 ## Run
 

@@ -1,33 +1,5 @@
 ---
-doc_type: cli
+title: "armor settings token"
 permalink: "/docs/cli/armor/settings-token/"
-crumbs:
-- label: Docs
-  href: "/docs/introduction"
-- label: CLI
-  href: "/docs/cli"
-title: armor settings token
-command: dotenvx armor settings token
-description: Print your access token, masked by default.
-options_title: Options
-options:
-- title: armor settings token --unmask
-  href: "/docs/cli/armor/settings-token-unmask/"
-global_options: true
+redirect_to: "/docs/cli/armor/introduction/#settings-token"
 ---
-
-Print your masked access token.
-
-```console
-$ dotenvx armor settings token
-```
-{: copy="dotenvx armor settings token"}
-
-## --unmask
-
-With --unmask the command writes the full access token to stdout. Redirecting stdout here keeps the token out of the terminal.
-
-```console
-$ dotenvx armor settings token --unmask > /dev/null
-```
-{: copy="dotenvx armor settings token --unmask > /dev/null"}

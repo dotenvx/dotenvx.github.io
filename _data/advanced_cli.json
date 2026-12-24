@@ -458,49 +458,53 @@
   },
   {
     "label": "keyring up",
-    "href": "/docs/cli/keyring/up/"
+    "href": "/docs/cli/keyring/up/",
+    "section_href": "/docs/cli/keyring/#up"
   },
   {
     "label": "keyring up --file",
     "href": "/docs/cli/keyring/up-f/",
-    "section_href": "/docs/cli/keyring/up/#file--f"
+    "section_href": "/docs/cli/keyring/#up-file"
   },
   {
     "label": "keyring up --keys-file",
     "href": "/docs/cli/keyring/up-fk/",
-    "section_href": "/docs/cli/keyring/up/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/keyring/#up-keys-file"
   },
   {
     "label": "keyring down",
-    "href": "/docs/cli/keyring/down/"
+    "href": "/docs/cli/keyring/down/",
+    "section_href": "/docs/cli/keyring/#down"
   },
   {
     "label": "keyring down --file",
     "href": "/docs/cli/keyring-down-f/",
-    "section_href": "/docs/cli/keyring/down/#file--f"
+    "section_href": "/docs/cli/keyring/#down-file"
   },
   {
     "label": "keyring down --keys-file",
     "href": "/docs/cli/keyring-down-fk/",
-    "section_href": "/docs/cli/keyring/down/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/keyring/#down-keys-file"
   },
   {
     "label": "keyring list",
-    "href": "/docs/cli/keyring/list/"
+    "href": "/docs/cli/keyring/list/",
+    "section_href": "/docs/cli/keyring/#list"
   },
   {
     "label": "keyring list --pretty-print",
     "href": "/docs/cli/keyring/list-pretty-print/",
-    "section_href": "/docs/cli/keyring/list/#pretty-print"
+    "section_href": "/docs/cli/keyring/#list-pretty-print"
   },
   {
     "label": "keyring show",
-    "href": "/docs/cli/keyring/show/"
+    "href": "/docs/cli/keyring/show/",
+    "section_href": "/docs/cli/keyring/#show"
   },
   {
     "label": "keyring show --pretty-print",
     "href": "/docs/cli/keyring/show-pretty-print/",
-    "section_href": "/docs/cli/keyring/show/#pretty-print"
+    "section_href": "/docs/cli/keyring/#show-pretty-print"
   },
   {
     "label": "1password",
@@ -508,49 +512,53 @@
   },
   {
     "label": "1password up",
-    "href": "/docs/cli/1password-up/"
+    "href": "/docs/cli/1password-up/",
+    "section_href": "/docs/cli/1password/#up"
   },
   {
     "label": "1password up --file",
     "href": "/docs/cli/1password-up-f/",
-    "section_href": "/docs/cli/1password-up/#file--f"
+    "section_href": "/docs/cli/1password/#up-file"
   },
   {
     "label": "1password up --keys-file",
     "href": "/docs/cli/1password-up-fk/",
-    "section_href": "/docs/cli/1password-up/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/1password/#up-keys-file"
   },
   {
     "label": "1password down",
-    "href": "/docs/cli/1password-down/"
+    "href": "/docs/cli/1password-down/",
+    "section_href": "/docs/cli/1password/#down"
   },
   {
     "label": "1password down --file",
     "href": "/docs/cli/1password-down-f/",
-    "section_href": "/docs/cli/1password-down/#file--f"
+    "section_href": "/docs/cli/1password/#down-file"
   },
   {
     "label": "1password down --keys-file",
     "href": "/docs/cli/1password-down-fk/",
-    "section_href": "/docs/cli/1password-down/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/1password/#down-keys-file"
   },
   {
     "label": "1password list",
-    "href": "/docs/cli/1password/list/"
+    "href": "/docs/cli/1password/list/",
+    "section_href": "/docs/cli/1password/#list"
   },
   {
     "label": "1password list --pretty-print",
     "href": "/docs/cli/1password/list-pretty-print/",
-    "section_href": "/docs/cli/1password/list/#pretty-print"
+    "section_href": "/docs/cli/1password/#list-pretty-print"
   },
   {
     "label": "1password show",
-    "href": "/docs/cli/1password/show/"
+    "href": "/docs/cli/1password/show/",
+    "section_href": "/docs/cli/1password/#show"
   },
   {
     "label": "1password show --pretty-print",
     "href": "/docs/cli/1password/show-pretty-print/",
-    "section_href": "/docs/cli/1password/show/#pretty-print"
+    "section_href": "/docs/cli/1password/#show-pretty-print"
   },
   {
     "label": "bitwarden",
@@ -558,49 +566,53 @@
   },
   {
     "label": "bitwarden up",
-    "href": "/docs/cli/bitwarden-up/"
+    "href": "/docs/cli/bitwarden-up/",
+    "section_href": "/docs/cli/bitwarden/#up"
   },
   {
     "label": "bitwarden up --file",
     "href": "/docs/cli/bitwarden-up-f/",
-    "section_href": "/docs/cli/bitwarden-up/#file--f"
+    "section_href": "/docs/cli/bitwarden/#up-file"
   },
   {
     "label": "bitwarden up --keys-file",
     "href": "/docs/cli/bitwarden-up-fk/",
-    "section_href": "/docs/cli/bitwarden-up/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/bitwarden/#up-keys-file"
   },
   {
     "label": "bitwarden down",
-    "href": "/docs/cli/bitwarden-down/"
+    "href": "/docs/cli/bitwarden-down/",
+    "section_href": "/docs/cli/bitwarden/#down"
   },
   {
     "label": "bitwarden down --file",
     "href": "/docs/cli/bitwarden-down-f/",
-    "section_href": "/docs/cli/bitwarden-down/#file--f"
+    "section_href": "/docs/cli/bitwarden/#down-file"
   },
   {
     "label": "bitwarden down --keys-file",
     "href": "/docs/cli/bitwarden-down-fk/",
-    "section_href": "/docs/cli/bitwarden-down/#select-the-local-key-file--fk"
+    "section_href": "/docs/cli/bitwarden/#down-keys-file"
   },
   {
     "label": "bitwarden list",
-    "href": "/docs/cli/bitwarden/list/"
+    "href": "/docs/cli/bitwarden/list/",
+    "section_href": "/docs/cli/bitwarden/#list"
   },
   {
     "label": "bitwarden list --pretty-print",
     "href": "/docs/cli/bitwarden/list-pretty-print/",
-    "section_href": "/docs/cli/bitwarden/list/#pretty-print"
+    "section_href": "/docs/cli/bitwarden/#list-pretty-print"
   },
   {
     "label": "bitwarden show",
-    "href": "/docs/cli/bitwarden/show/"
+    "href": "/docs/cli/bitwarden/show/",
+    "section_href": "/docs/cli/bitwarden/#show"
   },
   {
     "label": "bitwarden show --pretty-print",
     "href": "/docs/cli/bitwarden/show-pretty-print/",
-    "section_href": "/docs/cli/bitwarden/show/#pretty-print"
+    "section_href": "/docs/cli/bitwarden/#show-pretty-print"
   },
   {
     "label": "armor",
@@ -608,166 +620,183 @@
   },
   {
     "label": "armor up",
-    "href": "/docs/cli/armor/up/"
+    "href": "/docs/cli/armor/up/",
+    "section_href": "/docs/cli/armor/introduction/#up"
   },
   {
     "label": "armor up --file",
     "href": "/docs/cli/armor/up-f/",
-    "section_href": "/docs/cli/armor/up/#file--f"
+    "section_href": "/docs/cli/armor/introduction/#up-file"
   },
   {
     "label": "armor up --token",
     "href": "/docs/cli/armor/up-token/",
-    "section_href": "/docs/cli/armor/up/#token"
+    "section_href": "/docs/cli/armor/introduction/#up-token"
   },
   {
     "label": "armor up --team",
     "href": "/docs/cli/armor/up-team/",
-    "section_href": "/docs/cli/armor/up/#team"
+    "section_href": "/docs/cli/armor/introduction/#up-team"
   },
   {
     "label": "armor down",
-    "href": "/docs/cli/armor/down/"
+    "href": "/docs/cli/armor/down/",
+    "section_href": "/docs/cli/armor/introduction/#down"
   },
   {
     "label": "armor down --file",
     "href": "/docs/cli/armor-down-f/",
-    "section_href": "/docs/cli/armor/down/#file--f"
+    "section_href": "/docs/cli/armor/introduction/#down-file"
   },
   {
     "label": "armor down --token",
     "href": "/docs/cli/armor-down-token/",
-    "section_href": "/docs/cli/armor/down/#token"
+    "section_href": "/docs/cli/armor/introduction/#down-token"
   },
   {
     "label": "armor down --team",
     "href": "/docs/cli/armor-down-team/",
-    "section_href": "/docs/cli/armor/down/#team"
+    "section_href": "/docs/cli/armor/introduction/#down-team"
   },
   {
     "label": "armor list",
-    "href": "/docs/cli/armor/list/"
+    "href": "/docs/cli/armor/list/",
+    "section_href": "/docs/cli/armor/introduction/#list"
   },
   {
     "label": "armor list --pretty-print",
     "href": "/docs/cli/armor/list-pretty-print/",
-    "section_href": "/docs/cli/armor/list/#pretty-print"
+    "section_href": "/docs/cli/armor/introduction/#list-pretty-print"
   },
   {
     "label": "armor list --token",
     "href": "/docs/cli/armor/list-token/",
-    "section_href": "/docs/cli/armor/list/#token"
+    "section_href": "/docs/cli/armor/introduction/#list-token"
   },
   {
     "label": "armor show",
-    "href": "/docs/cli/armor/show/"
+    "href": "/docs/cli/armor/show/",
+    "section_href": "/docs/cli/armor/introduction/#show"
   },
   {
     "label": "armor show --pretty-print",
     "href": "/docs/cli/armor/show-pretty-print/",
-    "section_href": "/docs/cli/armor/show/#pretty-print"
+    "section_href": "/docs/cli/armor/introduction/#show-pretty-print"
   },
   {
     "label": "armor show --token",
     "href": "/docs/cli/armor/show-token/",
-    "section_href": "/docs/cli/armor/show/#token"
+    "section_href": "/docs/cli/armor/introduction/#show-token"
   },
   {
     "label": "armor show --team",
     "href": "/docs/cli/armor/show-team/",
-    "section_href": "/docs/cli/armor/show/#team"
+    "section_href": "/docs/cli/armor/introduction/#show-team"
   },
   {
     "label": "armor open",
-    "href": "/docs/cli/armor/open/"
+    "href": "/docs/cli/armor/open/",
+    "section_href": "/docs/cli/armor/introduction/#open"
   },
   {
     "label": "armor open --file",
     "href": "/docs/cli/armor/open-f/",
-    "section_href": "/docs/cli/armor/open/#file--f"
+    "section_href": "/docs/cli/armor/introduction/#open-file"
   },
   {
     "label": "armor invite",
-    "href": "/docs/cli/armor/invite/"
+    "href": "/docs/cli/armor/invite/",
+    "section_href": "/docs/cli/armor/introduction/#invite"
   },
   {
     "label": "armor invite --team",
     "href": "/docs/cli/armor/invite-team/",
-    "section_href": "/docs/cli/armor/invite/#team"
+    "section_href": "/docs/cli/armor/introduction/#invite-team"
   },
   {
     "label": "armor invite --email",
     "href": "/docs/cli/armor/invite-email/",
-    "section_href": "/docs/cli/armor/invite/#email"
+    "section_href": "/docs/cli/armor/introduction/#invite-email"
   },
   {
     "label": "armor invite --token",
     "href": "/docs/cli/armor/invite-token/",
-    "section_href": "/docs/cli/armor/invite/#token"
+    "section_href": "/docs/cli/armor/introduction/#invite-token"
   },
   {
     "label": "armor login",
-    "href": "/docs/cli/armor/login/"
+    "href": "/docs/cli/armor/login/",
+    "section_href": "/docs/cli/armor/introduction/#login"
   },
   {
     "label": "armor login --hostname",
     "href": "/docs/cli/armor-login-hostname/",
-    "section_href": "/docs/cli/armor/login/#hostname"
+    "section_href": "/docs/cli/armor/introduction/#login-hostname"
   },
   {
     "label": "armor logout",
-    "href": "/docs/cli/armor/logout/"
+    "href": "/docs/cli/armor/logout/",
+    "section_href": "/docs/cli/armor/introduction/#logout"
   },
   {
     "label": "armor logout --hostname",
     "href": "/docs/cli/armor-logout-hostname/",
-    "section_href": "/docs/cli/armor/logout/#hostname"
+    "section_href": "/docs/cli/armor/introduction/#logout-hostname"
   },
   {
     "label": "armor status",
-    "href": "/docs/cli/armor/status/"
+    "href": "/docs/cli/armor/status/",
+    "section_href": "/docs/cli/armor/introduction/#status"
   },
   {
     "label": "armor settings",
-    "href": "/docs/cli/armor/settings/"
+    "href": "/docs/cli/armor/settings/",
+    "section_href": "/docs/cli/armor/introduction/#settings"
   },
   {
     "label": "armor settings username",
-    "href": "/docs/cli/armor/settings-username/"
+    "href": "/docs/cli/armor/settings-username/",
+    "section_href": "/docs/cli/armor/introduction/#settings-username"
   },
   {
     "label": "armor settings token",
-    "href": "/docs/cli/armor/settings-token/"
+    "href": "/docs/cli/armor/settings-token/",
+    "section_href": "/docs/cli/armor/introduction/#settings-token"
   },
   {
     "label": "armor settings token --unmask",
     "href": "/docs/cli/armor/settings-token-unmask/",
-    "section_href": "/docs/cli/armor/settings-token/#unmask"
+    "section_href": "/docs/cli/armor/introduction/#settings-token-unmask"
   },
   {
     "label": "armor settings device",
-    "href": "/docs/cli/armor/settings-device/"
+    "href": "/docs/cli/armor/settings-device/",
+    "section_href": "/docs/cli/armor/introduction/#settings-device"
   },
   {
     "label": "armor settings device --unmask",
     "href": "/docs/cli/armor/settings-device-unmask/",
-    "section_href": "/docs/cli/armor/settings-device/#unmask"
+    "section_href": "/docs/cli/armor/introduction/#settings-device-unmask"
   },
   {
     "label": "armor settings hostname",
-    "href": "/docs/cli/armor/settings-hostname/"
+    "href": "/docs/cli/armor/settings-hostname/",
+    "section_href": "/docs/cli/armor/introduction/#settings-hostname"
   },
   {
     "label": "armor settings path",
-    "href": "/docs/cli/armor/settings-path/"
+    "href": "/docs/cli/armor/settings-path/",
+    "section_href": "/docs/cli/armor/introduction/#settings-path"
   },
   {
     "label": "armor settings on",
-    "href": "/docs/cli/armor/settings-on/"
+    "href": "/docs/cli/armor/settings-on/",
+    "section_href": "/docs/cli/armor/introduction/#settings-on"
   },
   {
     "label": "armor settings off",
-    "href": "/docs/cli/armor/settings-off/"
+    "href": "/docs/cli/armor/settings-off/",
+    "section_href": "/docs/cli/armor/introduction/#settings-off"
   },
   {
     "label": "del KEY",

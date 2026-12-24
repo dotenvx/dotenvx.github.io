@@ -35,7 +35,7 @@ For .env.production, add `-f .env.production`.
 
 When no keyring is available, including in CI (any nonempty `CI` variable), Dotenvx stores the key in [.env.keys](/docs/custody/env-keys/) instead. Pass `--custody keyring` to require the keyring, or set `DOTENVX_NO_KEYRING=true` to turn it off.
 
-Already using .env.keys? Run [dotenvx keyring up](/docs/cli/keyring/up/) to move your existing private key instead.
+Already using .env.keys? Run [dotenvx keyring up](/docs/cli/keyring/#up) to move your existing private key instead.
 
 ## Run
 

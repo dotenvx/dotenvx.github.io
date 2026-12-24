@@ -1,3 +1,12 @@
+- date: 2026-12-23
+  summary: "Dotenvx Backup is in beta: an end-to-end encrypted copy of your private keys for $1/mo. Run dotenvx backup."
+  milestone: true
+  url: "/backup/"
+- date: 2026-12-18
+  summary: "Backup is double wrapped with ML-KEM-768 and secp256k1. Nothing on your laptop can decrypt it."
+  url: "/backup/"
+- date: 2026-12-09
+  summary: "Log in to Dotenvx with an email link, alongside GitHub and Google."
 - date: 2026-12-08
   summary: "Every Dotenvx 3 release is signed with Sigstore. Verify downloads with cosign."
   url: "/docs/install/#verify"

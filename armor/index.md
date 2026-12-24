@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 social_title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
-description: "Armor holds your Dotenvx private keys. Keys stay off laptops, and access ends when someone leaves."
+description: "Armor never sees your secrets. You hold the encrypted files, Armor holds the key, and access ends when someone leaves."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: single
@@ -66,11 +66,11 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 ## Trust
 
+**Custody**  
+Armor never sees your secrets. You hold the encrypted files, Armor holds the key. A thief needs both.
+
 **Security**  
 A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. secp256k1, the same curve as Bitcoin, with AES-256-GCM.
-
-**Custody**  
-You hold the encrypted files. Armor holds the key, and only for as long as you say.
 
 **SOC 2 Type II**  
 Dotenvx is SOC 2 Type II certified. Request the report and review our controls and policies in the [Trust Center](/trust/){: target="_blank" rel="noopener"}.

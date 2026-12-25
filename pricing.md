@@ -1,6 +1,6 @@
 ---
 title: Pricing
-description: "Dotenvx is free. Backup ✛ is $1/mo. Armor Small ⛨ is $10/mo for 10 users. Armor Big ⛨ is $100/mo for 100 users. Prices in USD, billed monthly."
+description: "Dotenvx is free. Backup ✛ is $1/mo. Armor ⛨ is $10/mo for 1 to 9 users. Armor Heavy ⛨ is $100/mo for 10 users and up. Prices in USD, billed monthly."
 permalink: /pricing/
 main_layout: single
 ---
@@ -53,8 +53,8 @@ An end-to-end encrypted copy of your private keys. Only you can decrypt it.
     <tr><th scope="col">Plan</th><th scope="col">Users</th><th scope="col">Price</th><th scope="col" class="main-action"></th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Armor Small&nbsp;⛨</th><td>10</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Small Buy link">Buy</a></td></tr>
-    <tr><th scope="row">Armor Big&nbsp;⛨</th><td>100</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Big Buy link">Buy</a></td></tr>
+    <tr><th scope="row">Armor&nbsp;⛨</th><td>1–9</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Armor Buy link">Buy</a></td></tr>
+    <tr><th scope="row">Armor Heavy&nbsp;⛨</th><td>10+</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Heavy Buy link">Buy</a></td></tr>
   </tbody>
 </table>
 

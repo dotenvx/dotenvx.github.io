@@ -82,4 +82,4 @@ Both plans include:
 
 ## Billing
 
-Prices are in USD and billed monthly. There are no annual plans. For more than 100 users, email [support@dotenvx.com](mailto:support@dotenvx.com).
+Prices are in USD and billed monthly. There are no annual plans.

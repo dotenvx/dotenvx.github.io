@@ -11,9 +11,9 @@ search: false
 
 > Leave Big Vault–Guided Dotenvx
 
-<button type="button" class="main-button" disabled>Coming soon</button>
+<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$1,000</span>
 
-For teams leaving Big Vault.
+For small teams leaving Big Vault. One time, done for you.
 
 ---
 
@@ -27,9 +27,17 @@ Escape moves your team off it and onto Dotenvx. We do the move with you, by hand
 
 ## How It Goes
 
-1. **Talk to us.** We learn how your secrets are set up today.
+1. **One call.** We learn how your secrets are set up today.
 2. **We move them.** Your secrets become encrypted `.env` files that live with your code. The keys go to [Armor]({{ '/armor/' | relative_url }}).
-3. **You cancel the old vault.** We stay until you can.
+3. **You flip the switch.** Then you cancel the old vault.
+
+---
+
+## $1,000, Once
+
+One price, one time. Big Vault bills you every month, so Escape pays for itself.
+
+After that you are on Armor: $10/mo for up to 9 people.
 
 ---
 

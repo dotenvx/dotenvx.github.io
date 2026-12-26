@@ -1,6 +1,6 @@
 ---
 title: Pricing
-description: "Dotenvx is free. Backup ✛ is $1/mo. Armor ⛨ is $10/mo for 1 to 9 users. Armor Heavy ⛨ is $100/mo for 10 users and up. Prices in USD, billed monthly."
+description: "Dotenvx is free. Backup ✛ is $1/mo. Armor ⛨ is $10/mo for 1 to 9 people. Armor Heavy ⛨ is $100/mo for 10 people and up. Prices in USD, billed monthly."
 permalink: /pricing/
 main_layout: single
 ---
@@ -50,7 +50,7 @@ An end-to-end encrypted copy of your private keys. Only you can decrypt it.
 
 <table class="main-data-table">
   <thead>
-    <tr><th scope="col">Plan</th><th scope="col">Users</th><th scope="col">Price</th><th scope="col" class="main-action"></th></tr>
+    <tr><th scope="col">Plan</th><th scope="col">People</th><th scope="col">Price</th><th scope="col" class="main-action"></th></tr>
   </thead>
   <tbody>
     <tr><th scope="row">Armor&nbsp;⛨</th><td>1–9</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Armor Buy link">Buy</a></td></tr>
@@ -67,11 +67,10 @@ Both plans include:
     <tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">Limit</th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Users</th><td>Members who can sign in</td><td>10 / 100</td></tr>
     <tr><th scope="row">Armored private keys</th><td>Private keys held in Armor, off your machine</td><td>Unlimited</td></tr>
-    <tr><th scope="row">Tokens</th><td>Access for CI, servers and agents. Not counted as users</td><td>Unlimited</td></tr>
+    <tr><th scope="row">Tokens</th><td>Access for CI, servers and agents. Not counted as people</td><td>Unlimited</td></tr>
     <tr><th scope="row">Offboarding</th><td>Remove someone and their access ends</td><td>Included</td></tr>
-    <tr><th scope="row">Per-key access</th><td>Grant each user only the private keys they need</td><td>Included</td></tr>
+    <tr><th scope="row">Per-key access</th><td>Grant each person only the private keys they need</td><td>Included</td></tr>
     <tr><th scope="row">Guard</th><td>Require approval before a private key is used</td><td>Included</td></tr>
     <tr><th scope="row">Infra sync</th><td>Push secrets to your hosting providers</td><td>Included</td></tr>
     <tr><th scope="row">Audit log</th><td>Every private key access, with weekly digests</td><td>90 days</td></tr>
@@ -82,4 +81,4 @@ Both plans include:
 
 ## Billing
 
-Prices are in USD and billed monthly. There are no annual plans.
+Prices are in USD and billed monthly. [Contact us](mailto:support@dotenvx.com) for annual plans.

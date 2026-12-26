@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} <span class="main-pill">$10/mo</span> <span class="main-pill">$100/mo</span>
+[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} <span class="main-pill">$10/mo</span>
 
 For software teams.
 
@@ -54,8 +54,8 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 <table class="main-data-table">
   <tbody>
-    <tr><th scope="row">Armor ⛨</th><td>1–9 users</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Armor Buy link">Buy</a></td></tr>
-    <tr><th scope="row">Armor Heavy ⛨</th><td>10+ users</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Heavy Buy link">Buy</a></td></tr>
+    <tr><th scope="row">Armor ⛨</th><td>1–9 people</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Armor Buy link">Buy</a></td></tr>
+    <tr><th scope="row">Armor Heavy ⛨</th><td>10+ people</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Heavy Buy link">Buy</a></td></tr>
   </tbody>
 </table>
 

@@ -11,7 +11,7 @@ search: false
 
 > Leave Big Vault–Guided Dotenvx
 
-<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$1,000</span>
+<button type="button" class="main-button" disabled>Coming later</button> <span class="main-pill">$1,000</span>
 
 For small teams leaving Big Vault. One time, done for you.
 

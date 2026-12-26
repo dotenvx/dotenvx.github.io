@@ -1,0 +1,50 @@
+---
+title: "Dotenvx Escape · Leave Big Vault–Guided Dotenvx"
+social_title: "Dotenvx Escape · Leave Big Vault–Guided Dotenvx"
+main_title: "Dotenvx Escape"
+description: "We move your team off Big Vault and onto Dotenvx, by hand, with you."
+permalink: /escape/
+main_layout: single
+noindex: true
+search: false
+---
+
+> Leave Big Vault–Guided Dotenvx
+
+<button type="button" class="main-button" disabled>Coming soon</button>
+
+For teams leaving Big Vault.
+
+---
+
+## Escape
+
+Big Vault rents your secrets back to you, by the seat, forever.
+
+Escape moves your team off it and onto Dotenvx. We do the move with you, by hand, until your team is running on it.
+
+---
+
+## How It Goes
+
+1. **Talk to us.** We learn how your secrets are set up today.
+2. **We move them.** Your secrets become encrypted `.env` files that live with your code. The keys go to [Armor]({{ '/armor/' | relative_url }}).
+3. **You cancel the old vault.** We stay until you can.
+
+---
+
+## Who You Get
+
+The people who built dotenv and Dotenvx. You talk to us, not a ticket queue.
+
+---
+
+## After Escape
+
+Own your secrets. Don't rent them.
+
+You hold the encrypted files. Armor holds the key. A thief needs both.
+
+---
+
+<a href="mailto:support@dotenvx.com?subject=Dotenvx%20Escape">support@dotenvx.com</a>

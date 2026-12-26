@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⌬" width="768" height="150"></p>
 
-<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$10/once</span>
+<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">10¢/build</span>
 
 For custom workflows.
 
@@ -41,8 +41,8 @@ Add what you need. Remove what you don't.
 
 <table class="main-data-table v2-prices">
   <tbody>
-    <tr><th scope="row">1Password</th><td>+ $10/once</td></tr>
-    <tr><th scope="row">Bitwarden</th><td>+ $10/once</td></tr>
+    <tr><th scope="row">1Password</th><td>+ add</td></tr>
+    <tr><th scope="row">Bitwarden</th><td>+ add</td></tr>
     <tr><th scope="row">Run</th><td>✓ included</td></tr>
     <tr><th scope="row">Expand</th><td>✓ included</td></tr>
     <tr><th scope="row">Exec</th><td>✓ included</td></tr>

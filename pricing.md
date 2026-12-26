@@ -1,6 +1,6 @@
 ---
 title: Pricing
-description: "Dotenvx is free. Backup ✛ is $1/mo. Armor ⛨ is $10/mo for 1 to 9 people. Armor Heavy ⛨ is $100/mo for 10 people and up. Prices in USD, billed monthly."
+description: "Dotenvx is free. Backup ✛ is $1/mo. Armor ⛨ is $10/mo for 1 to 9 people. Armor Heavy ⛨ is $100/mo for 10 people and up. Custom ⌬ is 10¢/build. Prices in USD. Backup and Armor are billed monthly."
 permalink: /pricing/
 main_layout: single
 ---
@@ -19,7 +19,7 @@ main_layout: single
     <tr><th scope="row">Dotenvx</th><td>Secrets safe to commit.</td><td>Free</td><td class="main-action"><a href="{{ '/docs/install/' | relative_url }}" data-umami-event="Pricing Products Dotenvx link">Install</a></td></tr>
     <tr><th scope="row">Backup&nbsp;✛</th><td>Keys safely backed up.</td><td>$1/mo</td><td class="main-action">Coming soon</td></tr>
     <tr><th scope="row">Armor&nbsp;⛨</th><td>Keys off your machine.</td><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Products Armor link">Learn more</a></td></tr>
-    <tr><th scope="row">Custom&nbsp;⌬</th><td>Builds cut to fit.</td><td>—</td><td class="main-action">Coming soon</td></tr>
+    <tr><th scope="row">Custom&nbsp;⌬</th><td>Builds cut to fit.</td><td>10¢/build</td><td class="main-action">Coming soon</td></tr>
   </tbody>
 </table>
 
@@ -81,4 +81,4 @@ Both plans include:
 
 ## Billing
 
-Prices are in USD and billed monthly. [Contact us](mailto:support@dotenvx.com) for annual plans.
+Prices are in USD. Backup and Armor are billed monthly. [Contact us](mailto:support@dotenvx.com) for annual plans.

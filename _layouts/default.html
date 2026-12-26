@@ -2,6 +2,7 @@
 {% assign main_path_prefix = page.url | slice: 0, 6 %}
 {% if main_path_prefix == '/docs/' %}{% assign main_docs_section = true %}{% endif %}
 {% if page.url == '/armor/' or page.url == '/pricing/' %}{% assign main_armor_section = true %}{% endif %}
+{% if page.url == '/backup/' %}{% assign main_backup_section = true %}{% endif %}
 {% assign main_whitepaper_url = '/whitepaper.pdf' | relative_url %}
 {% assign main_github_url = 'https://github.com/dotenvx' %}
 {% assign main_layout = page.main_layout | default: 'columns' %}
@@ -18,7 +19,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/button.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/main-mode.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
-<body{% if main_about_section or main_docs_section or main_armor_section %} class="main-has-subnav"{% endif %}>
+<body{% if main_about_section or main_docs_section or main_armor_section or main_backup_section %} class="main-has-subnav"{% endif %}>
   <header class="main-header">
     <div class="main-nav">
       <a class="main-nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
@@ -29,7 +30,7 @@
         <a href="{{ '/docs/install/' | relative_url }}"{% if page.url == '/docs/install/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Install link">Install</a>
         <a href="{{ '/docs/' | relative_url }}"{% if page.url == '/docs/' %} aria-current="page"{% elsif main_docs_section and page.url != '/docs/install/' %} aria-current="location"{% endif %}>Docs</a>
         <details class="main-menu">
-          <summary{% if main_armor_section or page.url == '/backup/' %} aria-current="location"{% endif %}>Products<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <summary{% if main_armor_section or main_backup_section %} aria-current="location"{% endif %}>Products<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="main-menu-box">
             <p><a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% elsif main_armor_section %} aria-current="location"{% endif %} data-umami-event="Primary Nav Armor link">Armor <span aria-hidden="true">⛨</span></a></p>
             <p><a href="{{ '/backup/' | relative_url }}"{% if page.url == '/backup/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Backup link">Backup <span aria-hidden="true">&#x271B;&#xFE0E;</span></a></p>
@@ -62,6 +63,11 @@
     <nav class="main-subnav" aria-label="Armor">
       <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% endif %}>Overview</a>
       <a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Subnav Buy link">Buy</a>
+    </nav>
+    {% elsif main_backup_section %}
+    <nav class="main-subnav" aria-label="Backup">
+      <a href="{{ '/backup/' | relative_url }}" aria-current="page">Overview</a>
+      <span>Coming soon</span>
     </nav>
     {% elsif main_docs_section %}
     <nav class="main-subnav" aria-label="Docs sections">

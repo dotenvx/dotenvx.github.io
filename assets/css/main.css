@@ -124,7 +124,8 @@ body:not(.main-has-subnav) > .main-header {
   font-size: 0.8125rem;
 }
 
-.main-subnav a { white-space: nowrap; }
+.main-subnav :is(a, span) { white-space: nowrap; }
+.main-subnav span { color: var(--syntax); }
 
 .main-nav-mode, .main-nav-search, .main-footer button {
   border: 0;

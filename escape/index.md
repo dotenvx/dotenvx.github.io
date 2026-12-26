@@ -50,6 +50,8 @@ One price, one time. Big Vault bills you every month, so Escape pays for itself.
 
 After that you are on Armor: $10/mo for up to 9 people.
 
+Need more? Extra work is quoted up front, at a fixed price.
+
 ---
 
 ## Who You Get

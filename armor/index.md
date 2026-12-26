@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} <span class="main-pill">$10/mo</span>
+[Buy](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Buy link"} <span class="main-pill">$10/mo</span> <span class="main-pill">$100/mo</span>
 
 For software teams.
 

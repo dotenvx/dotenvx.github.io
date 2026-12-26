@@ -6,25 +6,30 @@ description: "Take only what you need. Dotenvx Custom builds are made from primi
 permalink: /custom/
 main_layout: single
 code_highlighting: true
-waitlist_product: custom
 ---
 
 > Forged to Order–Composable Dotenvx
 
-<p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⬢" width="768" height="150"></p>
+<p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⌬" width="768" height="150"></p>
 
-[Sign Up](#early-access){: data-waitlist-open="custom" data-umami-event="Custom Signup link"} • <span class="main-pill">$10/once</span> • Coming Soon
+<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$10/once</span>
+
+For individuals and software teams.
+
+<a href="{{ '/trust/' | relative_url }}" data-umami-event="Custom SOC 2 badge"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="AICPA SOC 2 Type II" width="48" height="48"></a>
 
 ---
 
 ## Usage
 
 ```console
-$ dotenvx custom --add
-$ dotenvx custom --remove
+$ dotenvx custom --add 1password
+$ dotenvx custom --remove telemetry
 ```
-{: copy="dotenvx custom --add
-dotenvx custom --remove"}
+{: copy="dotenvx custom --add 1password
+dotenvx custom --remove telemetry"}
+
+Adds or removes features in your Dotenvx build.
 
 ---
 
@@ -56,4 +61,8 @@ Add what you need. Remove what you don't.
   </tbody>
 </table>
 
-{% include components/waitlist-signup.html product="custom" label="Dotenvx Custom" modal=true %}
+---
+
+## Screenshots
+
+Dotenvx Custom screenshots coming soon.

@@ -33,6 +33,17 @@ Escape moves your team off it and onto Dotenvx. We do the move with you, by hand
 
 ---
 
+## What's Included
+
+- **A kickoff call** with the people who built dotenv and Dotenvx.
+- **A full inventory.** Every project, every environment, every secret you have in Big Vault.
+- **The move, done for you.** Your secrets come out of Big Vault and into encrypted `.env` files in your repos.
+- **Armor, set up.** Your keys armored, your team invited, access by person.
+- **A switch-over plan** for your CI and deploys, and we are on the call when you flip it.
+- **A direct line to us** from the first call until the old vault is canceled.
+
+---
+
 ## $1,000, Once
 
 One price, one time. Big Vault bills you every month, so Escape pays for itself.

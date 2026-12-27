@@ -114,13 +114,7 @@ Dotenvx uses these Armor endpoints to implement Armor-backed commands. Prefer th
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/armor/push</code></td><td>Push a private key to Armor.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/armor/pull</code></td><td>Pull a private key from Armor.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/armor/move</code></td><td>Move an armored key to another team.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/backup</code></td><td>Back up an encrypted project snapshot.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/sync</code></td><td>Synchronize an encrypted project snapshot.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/synchronization/:id</code></td><td>Return one synchronization.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/rotate</code></td><td>Run a passcard rotation.</td></tr>
-          <tr><td><code>POST</code></td><td><code>/api/rotate/connect</code></td><td>Connect credentials used by a passcard rotation.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code> / <code>DELETE</code></td><td><code>/api/logout</code></td><td>Revoke the current Armor token.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/observe</code></td><td>Deprecated observation endpoint; retained as a no-op for older clients.</td></tr>
         </tbody>
 {% endcapture %}
 {% include components/design-table.html class="design-table-wrap--fill design-api-table" content=protocol_api %}

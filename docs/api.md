@@ -117,8 +117,6 @@ Dotenvx uses these Armor endpoints to implement Armor-backed commands. Prefer th
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/backup</code></td><td>Back up an encrypted project snapshot.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/sync</code></td><td>Synchronize an encrypted project snapshot.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/synchronization/:id</code></td><td>Return one synchronization.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/get</code></td><td>Read the value referenced by a Dotenvx URI.</td></tr>
-          <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/set</code></td><td>Write the value referenced by a Dotenvx URI.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code></td><td><code>/api/rotate</code></td><td>Run a passcard rotation.</td></tr>
           <tr><td><code>POST</code></td><td><code>/api/rotate/connect</code></td><td>Connect credentials used by a passcard rotation.</td></tr>
           <tr><td><code>GET</code> / <code>POST</code> / <code>DELETE</code></td><td><code>/api/logout</code></td><td>Revoke the current Armor token.</td></tr>

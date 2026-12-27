@@ -40,13 +40,13 @@ projects:
     href: https://crates.io/crates/dotenvx-primitives
     summary: provides Dotenvx primitives for Rust.
   - name: KEYSEE⎔
-    href: https://keysee.io
+    href: https://keysee.dotenvx.com
     summary: turns public keys into deterministic visuals.
 papers:
   - name: "Dotenvx: Reducing Secrets Risk with Cryptographic Separation"
     href: /whitepaper.pdf
   - name: "KEYSEE⎔: Deterministic Visual Identity for Public Keys"
-    href: https://keysee.io/whitepaper.pdf
+    href: https://keysee.dotenvx.com/whitepaper.pdf
 talks:
   - name: How HTTP Message Signatures Remove the Need for API Keys
     href: https://www.youtube.com/watch?v=CDXFEbqLsB0

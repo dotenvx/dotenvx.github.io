@@ -302,7 +302,7 @@
 - date: 2026-05-07
   summary: "KEYSEE publishes whitepaper for public-key identity."
   link: "whitepaper"
-  url: "https://keysee.io/whitepaper.pdf"
+  url: "https://keysee.dotenvx.com/whitepaper.pdf"
 - date: 2026-05-06
   summary: "Armor up, down, push, pull, and move commands ship."
   link: "Armor up, down, push, pull, and move"
@@ -310,7 +310,7 @@
 - date: 2026-05-04
   summary: "KEYSEE releases deterministic public-key visuals."
   link: "KEYSEE"
-  url: "https://keysee.io/"
+  url: "https://keysee.dotenvx.com/"
 - date: 2026-04-26
   summary: "Dotenv reaches 500M monthly npm installs."
   milestone: true

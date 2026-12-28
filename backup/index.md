@@ -41,8 +41,4 @@ For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter yo
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/backup/1-backup.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/1-backup.png' | relative_url }}" alt="Terminal running dotenvx backup, choosing a Backup password, and backing up 6 private keys" width="2000" height="576" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/backup/2-backup-page.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/2-backup-page.png' | relative_url }}" alt="Dotenvx Backup page showing 6 private keys, a mark for each day with the backup days lit, and the restore command" width="2000" height="1678" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/backup/3-restore.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/3-restore.png' | relative_url }}" alt="Terminal on a new machine restoring 6 private keys from Backup, then running the app" width="2000" height="916" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/backup/1-agents-happen.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/1-agents-happen.png' | relative_url }}" alt="An agent deletes 6 private keys and says sorry, dotenvx can't find the private key, and dotenvx restore brings all 6 back. Agents happen. Backup ✛ $1/mo." width="2400" height="1260" loading="lazy"></a></p>

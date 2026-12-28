@@ -174,7 +174,7 @@ body:not(.main-has-subnav) > .main-header {
 .main-nav-actions .main-menu-box { inset-inline: auto 0; }
 .main-menu-box p { margin: 0; }
 /* The whole row is the link, not just its words. */
-.main-nav .main-menu-box a { display: block; padding: 0.3rem 0.9rem; }
+.main-nav .main-menu-box a { display: block; padding: 0.15rem 0.9rem; }
 .main-menu-box a:hover { background: light-dark(#f4f4f5, #141414); }
 .main-menu-box a:focus-visible { outline-offset: -2px; }
 .main-menu-box hr { margin: 0.5rem 0; border: 0; border-top: 1px solid var(--line); }
@@ -229,7 +229,7 @@ body:not(.main-has-subnav) > .main-header {
   .main-nav-actions { gap: 0.75rem; }
   .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem clamp(0.6rem, 3vw, 1.5rem); }
   .main-nav-links .main-menu-box { inset-inline: auto 0; }
-  .main-nav .main-menu-box a { padding-block: 0; line-height: 48px; }
+  .main-nav .main-menu-box a { min-height: 0; padding-block: 0; line-height: 40px; }
   .main-subnav {
     justify-content: flex-start;
     column-gap: clamp(0.25rem, 1.5vw, 0.75rem);

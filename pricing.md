@@ -13,14 +13,14 @@ main_layout: single
 
 <table class="main-data-table">
   <thead>
-    <tr><th scope="col">Product</th><th scope="col">For</th><th scope="col">Price</th><th scope="col" class="main-action"></th></tr>
+    <tr><th scope="col">Product</th><th scope="col">Price</th><th scope="col" class="main-action"></th></tr>
   </thead>
   <tbody>
-    <tr><th scope="row">Dotenvx</th><td>Individuals, software teams, and enterprises</td><td>Free</td><td class="main-action"><a href="{{ '/docs/install/' | relative_url }}" data-umami-event="Pricing Products Dotenvx link">Install</a></td></tr>
-    <tr><th scope="row">Armor&nbsp;⛨</th><td>Software teams</td><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Armor Start Trial link">Start Trial</a></td></tr>
-    <tr><th scope="row">Armor Heavy&nbsp;⛨</th><td>Teams of 10+</td><td>$100/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Heavy Start Trial link">Start Trial</a></td></tr>
-    <tr><th scope="row">Backup&nbsp;✛</th><td>Individuals</td><td>$1/mo</td><td class="main-action"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Backup Coming Soon link">Coming Soon</a></td></tr>
-    <tr><th scope="row">Custom&nbsp;⌬</th><td>Custom workflows</td><td>10¢/build</td><td class="main-action"><a href="{{ '/custom/' | relative_url }}" data-umami-event="Pricing Custom Coming Soon link">Coming Soon</a></td></tr>
+    <tr><th scope="row">Dotenvx<br><span style="font-weight: 400;">For individuals, software teams, and enterprises</span></th><td>Free</td><td class="main-action"><a href="{{ '/docs/install/' | relative_url }}" data-umami-event="Pricing Products Dotenvx link">Install</a></td></tr>
+    <tr><th scope="row">Armor&nbsp;⛨<br><span style="font-weight: 400;">For software teams</span></th><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Armor Start Trial link">Start Trial</a></td></tr>
+    <tr><th scope="row">Armor Heavy&nbsp;⛨<br><span style="font-weight: 400;">For teams of 10+</span></th><td>$100/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Heavy Start Trial link">Start Trial</a></td></tr>
+    <tr><th scope="row">Backup&nbsp;✛<br><span style="font-weight: 400;">For individuals</span></th><td>$1/mo</td><td class="main-action"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Backup Coming Soon link">Coming Soon</a></td></tr>
+    <tr><th scope="row">Custom&nbsp;⌬<br><span style="font-weight: 400;">For custom workflows</span></th><td>10¢/build</td><td class="main-action"><a href="{{ '/custom/' | relative_url }}" data-umami-event="Pricing Custom Coming Soon link">Coming Soon</a></td></tr>
   </tbody>
 </table>
 

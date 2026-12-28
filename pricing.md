@@ -5,7 +5,7 @@ permalink: /pricing/
 main_layout: single
 ---
 
-> Start free. Pay only to protect your keys.
+> Heavy Metal Security–Lightweight Pricing
 
 ---
 

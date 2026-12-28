@@ -2,6 +2,7 @@
 title: API
 description: API endpoints for Dotenvx Armor, Backup, and Custom.
 permalink: /docs/api/
+main_layout: wide
 ---
 
 

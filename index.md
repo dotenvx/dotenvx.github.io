@@ -45,10 +45,6 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 ---
 
-## Screenshots
+## Screenshot
 
 <p><a href="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}" alt="A plain .env, the same .env encrypted with Dotenvx, and the encrypted .env committed in a repo. Go ahead. Commit it." width="2400" height="1260" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/home/2-repo-file.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/2-repo-file.png' | relative_url }}" alt="An encrypted .env open in a GitHub repo, next to the rest of the code" width="2000" height="1168" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/home/3-claude-code.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/3-claude-code.png' | relative_url }}" alt="Claude Code reading an encrypted .env and starting the app with dotenvx run" width="2000" height="1252" loading="lazy"></a></p>

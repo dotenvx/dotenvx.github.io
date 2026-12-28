@@ -225,7 +225,7 @@ body:not(.main-has-subnav) > .main-header {
   }
   .main-nav :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; }
   .main-nav-actions { gap: 0.75rem; }
-  .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .main-nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: 0.25rem clamp(0.6rem, 3vw, 1.5rem); }
   .main-nav-links .main-menu-box { inset-inline: auto 0; }
   .main-nav-links a:is([data-umami-event="Primary Nav Armor link"], [data-umami-event="Primary Nav Backup link"], [data-umami-event="Primary Nav Custom link"]) { display: inline-block; line-height: 44px; }
   .main-subnav {

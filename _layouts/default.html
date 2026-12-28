@@ -1,7 +1,7 @@
 <!doctype html>
 {% assign main_path_prefix = page.url | slice: 0, 6 %}
 {% if main_path_prefix == '/docs/' %}{% assign main_docs_section = true %}{% endif %}
-{% if page.url == '/armor/' or page.url == '/pricing/' %}{% assign main_armor_section = true %}{% endif %}
+{% if page.url == '/armor/' %}{% assign main_armor_section = true %}{% endif %}
 {% if page.url == '/backup/' %}{% assign main_backup_section = true %}{% endif %}
 {% if page.url == '/custom/' %}{% assign main_custom_section = true %}{% endif %}
 {% assign main_whitepaper_url = '/whitepaper.pdf' | relative_url %}
@@ -37,6 +37,7 @@
             <p><a href="{{ '/custom/' | relative_url }}"{% if page.url == '/custom/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Custom link">Custom <span aria-hidden="true">&#x232C;&#xFE0E;</span></a></p>
           </div>
         </details>
+        <a href="{{ '/pricing/' | relative_url }}"{% if page.url == '/pricing/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Pricing link">Pricing</a>
         <details class="main-menu">
           <summary{% if main_about_section %} aria-current="location"{% endif %}>Updates<svg class="main-menu-caret" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="main-menu-box">
@@ -61,17 +62,17 @@
     {% elsif main_armor_section %}
     <nav class="main-subnav" aria-label="Armor">
       <a href="{{ '/armor/' | relative_url }}"{% if page.url == '/armor/' %} aria-current="page"{% endif %}>Overview</a>
-      <a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Subnav Buy link">Buy</a>
+      <a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Subnav Start Trial link">Start Trial</a>
     </nav>
     {% elsif main_backup_section %}
     <nav class="main-subnav" aria-label="Backup">
       <a href="{{ '/backup/' | relative_url }}" aria-current="page">Overview</a>
-      <span>Coming soon</span>
+      <span>Coming Soon</span>
     </nav>
     {% elsif main_custom_section %}
     <nav class="main-subnav" aria-label="Custom">
       <a href="{{ '/custom/' | relative_url }}" aria-current="page">Overview</a>
-      <span>Coming soon</span>
+      <span>Coming Soon</span>
     </nav>
     {% elsif main_docs_section %}
     <nav class="main-subnav" aria-label="Docs sections">

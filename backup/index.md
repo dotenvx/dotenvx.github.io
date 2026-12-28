@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/backup.png' | relative_url }}" alt="BACKUP ✚" width="768" height="150"></p>
 
-<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">$1/mo</span>
+<button type="button" class="main-button" disabled>Coming Soon</button> <span class="main-pill">$1/mo</span>
 
 For individuals.
 

@@ -44,7 +44,8 @@ pre {
 .main-menu { position: relative; }
 .main-menu > summary { display: inline-flex; align-items: center; gap: 2px; list-style: none; cursor: pointer; }
 .main-menu > summary::-webkit-details-marker { display: none; }
-.main-menu-box { position: absolute; z-index: 1; min-width: max-content; padding: 0 0.75em; border: 1px solid #ccc; background: Canvas; }
+.main-menu-box { position: absolute; z-index: 1; min-width: max-content; border: 1px solid #ccc; background: Canvas; }
+.main-menu-box a { display: block; padding: 0 0.75em; }
 
 /* Classic tables, the look of <table border="1" cellpadding="4"> in an unstyled page. */
 table { border: 1px outset #808080; border-spacing: 2px; }

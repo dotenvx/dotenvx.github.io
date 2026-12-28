@@ -2,7 +2,7 @@
 doc_type: cli
 requires_v3: true
 title: custom
-main_title: "$ dotenvx custom"
+main_title: "$ dx custom"
 description: Customize your Dotenvx build. Add or remove features.
 permalink: "/docs/cli/custom/"
 command: dotenvx custom

@@ -46,10 +46,10 @@ On your workstation, install Dotenvx and sign in:
 
 ```console
 $ curl -sfS https://dotenvx.sh | sh
-$ dotenvx armor login
+$ dx armor login
 ```
 {: copy="curl -sfS https://dotenvx.sh | sh
-dotenvx armor login"}
+dx armor login"}
 
 Create .env.production with this demonstration startup value:
 
@@ -60,11 +60,11 @@ DEPLOYMENT_CHECK="armor-production-ready"
 Encrypt it with its key in .env.keys, then move its private key into your production team. Replace YOUR_PRODUCTION_TEAM with the team's slug:
 
 ```console
-$ dotenvx encrypt -f .env.production --custody env-keys
-$ dotenvx armor up -f .env.production --team YOUR_PRODUCTION_TEAM
+$ dx encrypt -f .env.production --custody env-keys
+$ dx armor up -f .env.production --team YOUR_PRODUCTION_TEAM
 ```
-{: copy="dotenvx encrypt -f .env.production --custody env-keys
-dotenvx armor up -f .env.production --team YOUR_PRODUCTION_TEAM"}
+{: copy="dx encrypt -f .env.production --custody env-keys
+dx armor up -f .env.production --team YOUR_PRODUCTION_TEAM"}
 
 Armor up removes the local key after a successful upload. Earlier copies of that key remain usable. Keep remaining .env.keys files out of Git and the image.
 

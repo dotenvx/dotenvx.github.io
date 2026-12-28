@@ -19,9 +19,9 @@ BUILD_TOKEN="example-build-token"
 ```
 
 ```console
-$ dotenvx encrypt -f .env.build --custody env-keys
+$ dx encrypt -f .env.build --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.build --custody env-keys"}
+{: copy="dx encrypt -f .env.build --custody env-keys"}
 
 Create build.js. This demonstrates consuming a build secret without writing it into an artifact:
 

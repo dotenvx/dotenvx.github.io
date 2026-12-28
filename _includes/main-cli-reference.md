@@ -22,6 +22,7 @@
 {% assign reference_language = page.command_language | default: 'javascript' %}
 {% include components/design-codeblock.html value=command language=reference_language copy_text=command %}
 {% else %}
+{% assign command = command | replace_first: 'dotenvx ', 'dx ' %}
 {% assign command_display = command %}
 {% unless page.command_prompt == false %}{% assign command_display = command | prepend: '$ ' %}{% endunless %}
 {% include components/design-codeblock.html value=command_display format='cli' copy_text=command %}

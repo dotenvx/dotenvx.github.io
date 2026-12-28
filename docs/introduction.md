@@ -16,9 +16,9 @@ redirect_from:
 <div markdown="block">
 
 ```console
-$ dotenvx help
+$ dx help
 ```
-{: copy="dotenvx help"}
+{: copy="dx help"}
 
 - [Install]({{ '/docs/install/' | relative_url }})
 - [Quickstart]({{ '/docs/quickstart/' | relative_url }})

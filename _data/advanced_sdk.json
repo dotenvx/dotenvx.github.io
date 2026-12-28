@@ -64,22 +64,6 @@
     "href": "/docs/sdk/nodejs/config-resolve-references/"
   },
   {
-    "label": "Node.js config no1Password",
-    "href": "/docs/sdk/nodejs/config-no-1password/"
-  },
-  {
-    "label": "Node.js config noBitwarden",
-    "href": "/docs/sdk/nodejs/config-no-bitwarden/"
-  },
-  {
-    "label": "Node.js config noArmor",
-    "href": "/docs/sdk/nodejs/config-no-armor/"
-  },
-  {
-    "label": "Node.js config noNative",
-    "href": "/docs/sdk/nodejs/config-no-native/"
-  },
-  {
     "label": "Node.js config token",
     "href": "/docs/sdk/nodejs/config-token/"
   },

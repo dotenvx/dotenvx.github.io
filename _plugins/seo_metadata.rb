@@ -18,7 +18,7 @@ module Jekyll
         if page.url.start_with?("/docs/cli/") && page.data["doc_type"] == "cli"
           command = page.data.fetch("command_heading", page.data["command"])
           if command
-            page.data["cli_heading"] = command
+            page.data["cli_heading"] = command.sub(/\Adotenvx(?= )/, "dx")
             page.data["seo_title"] = "$ #{command} · Dotenvx Docs"
           end
         end

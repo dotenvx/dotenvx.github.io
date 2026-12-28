@@ -14,11 +14,11 @@ Give each service its own encrypted file and key. For this example, create .env.
 Encrypt both. Store their keys in .env.keys:
 
 ```console
-$ dotenvx encrypt -f .env.api --custody env-keys
-$ dotenvx encrypt -f .env.worker --custody env-keys
+$ dx encrypt -f .env.api --custody env-keys
+$ dx encrypt -f .env.worker --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.api --custody env-keys
-dotenvx encrypt -f .env.worker --custody env-keys"}
+{: copy="dx encrypt -f .env.api --custody env-keys
+dx encrypt -f .env.worker --custody env-keys"}
 
 Change the main Dockerfile's COPY instruction to:
 

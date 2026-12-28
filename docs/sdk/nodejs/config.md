@@ -44,10 +44,6 @@ console.log(result.parsed.HELLO)
 | [quiet](/docs/sdk/nodejs/config-quiet/) | Suppress the injection summary. |
 | [logLevel](/docs/sdk/nodejs/config-log-level/) | Control SDK diagnostic output. |
 | [resolveReferences](/docs/sdk/nodejs/config-resolve-references/) | Opt in to resolving secret references. |
-| [no1Password](/docs/sdk/nodejs/config-no-1password/) | Disable 1Password resolution for this call. |
-| [noBitwarden](/docs/sdk/nodejs/config-no-bitwarden/) | Disable Bitwarden resolution for this call. |
-| [noArmor](/docs/sdk/nodejs/config-no-armor/) | Disable Armor lookups for this call. |
-| [noNative](/docs/sdk/nodejs/config-no-native/) | Disable OS secret-store custody for this call. |
 | [token](/docs/sdk/nodejs/config-token/) | Supply an Armor token for delegated custody. |
 
 Unknown option names and invalid option types throw TypeError.

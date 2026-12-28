@@ -48,9 +48,9 @@ HELLO="Secret"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt --custody env-keys
+$ dx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt --custody env-keys"}
+{: copy="dx encrypt --custody env-keys"}
 
 The --custody env-keys flag stores the private key in .env.keys. Your .env contains encrypted values; .env.keys unlocks them.
 
@@ -157,21 +157,21 @@ Share access with Dotenvx Armor ⛨
 Log in, armor your development key, and invite your teammate:
 
 ```console
-$ dotenvx login
-$ dotenvx armor up
-$ dotenvx armor invite
+$ dx login
+$ dx armor up
+$ dx armor invite
 ```
-{: copy="dotenvx login
-dotenvx armor up
-dotenvx armor invite"}
+{: copy="dx login
+dx armor up
+dx armor invite"}
 
 Your teammate accepts the invitation, pulls the repository, installs Dotenvx, and logs in on their machine. They let Dotenvx retrieve the app’s key on the host before Compose starts:
 
 ```console
-$ DOTENV_PRIVATE_KEY="$(dotenvx keypair DOTENV_PRIVATE_KEY)" \
+$ DOTENV_PRIVATE_KEY="$(dx keypair DOTENV_PRIVATE_KEY)" \
   docker compose up --build
 ```
-{: copy="DOTENV_PRIVATE_KEY=\"$(dotenvx keypair DOTENV_PRIVATE_KEY)\" \
+{: copy="DOTENV_PRIVATE_KEY=\"$(dx keypair DOTENV_PRIVATE_KEY)\" \
   docker compose up --build"}
 
 Armor authentication stays on the host. The compose.yaml environment mapping passes only the app’s private key into the container, where Dotenvx decrypts .env. The assignment lasts for this command; no export or cleanup is needed. This syntax uses Bash or Zsh.
@@ -179,10 +179,10 @@ Armor authentication stays on the host. The compose.yaml environment mapping pas
 Use the same handoff when removing the stopped container and network:
 
 ```console
-$ DOTENV_PRIVATE_KEY="$(dotenvx keypair DOTENV_PRIVATE_KEY)" \
+$ DOTENV_PRIVATE_KEY="$(dx keypair DOTENV_PRIVATE_KEY)" \
   docker compose down
 ```
-{: copy="DOTENV_PRIVATE_KEY=\"$(dotenvx keypair DOTENV_PRIVATE_KEY)\" \
+{: copy="DOTENV_PRIVATE_KEY=\"$(dx keypair DOTENV_PRIVATE_KEY)\" \
   docker compose down"}
 
 [**Share a private key** Alternative →](/docs/docker-compose/share-private-key/){: .side-path}
@@ -199,11 +199,11 @@ HELLO="Production"
 Encrypt it, then move the key into Armor ⛨:
 
 ```console
-$ dotenvx encrypt -f .env.production
-$ dotenvx armor up -f .env.production
+$ dx encrypt -f .env.production
+$ dx armor up -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production
-dotenvx armor up -f .env.production"}
+{: copy="dx encrypt -f .env.production
+dx armor up -f .env.production"}
 
 `armor up` moves the private key into Armor. Create an automation token for your production team in Armor.
 

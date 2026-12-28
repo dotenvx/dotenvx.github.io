@@ -14,9 +14,9 @@ Share the encrypted .env file through git and the development private key throug
 Retrieve the key:
 
 ```console
-$ dotenvx keypair DOTENV_PRIVATE_KEY
+$ dx keypair DOTENV_PRIVATE_KEY
 ```
-{: copy="dotenvx keypair DOTENV_PRIVATE_KEY"}
+{: copy="dx keypair DOTENV_PRIVATE_KEY"}
 
 Your teammate puts the value in an ignored .env.keys file:
 

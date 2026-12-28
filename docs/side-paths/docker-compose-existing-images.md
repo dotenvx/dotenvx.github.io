@@ -13,7 +13,7 @@ Using existing images with separate Compose files and an include block? Install 
 
 ## Why encrypted values reach the container
 
-dotenvx run decrypts values into the environment of the command it launches. It does not decrypt files on disk and encrypt them again afterward. If a service uses env_file: .env.keeper, Compose still reads that file's encrypted contents directly.
+dx run decrypts values into the environment of the command it launches. It does not decrypt files on disk and encrypt them again afterward. If a service uses env_file: .env.keeper, Compose still reads that file's encrypted contents directly.
 
 Remove encrypted files from each service's env_file setting and from any include-level env_file setting. Use the mappings below to supply decrypted values. Compose's environment mapping explicitly selects what reaches each container; it does not forward the host's entire environment.
 
@@ -41,13 +41,13 @@ HELLO="Scrutiny"
 Encrypt each file. Store their keys in .env.keys:
 
 ```console
-$ dotenvx encrypt -f .env.keeper --custody env-keys
-$ dotenvx encrypt -f .env.trek --custody env-keys
-$ dotenvx encrypt -f .env.scrutiny --custody env-keys
+$ dx encrypt -f .env.keeper --custody env-keys
+$ dx encrypt -f .env.trek --custody env-keys
+$ dx encrypt -f .env.scrutiny --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.keeper --custody env-keys
-dotenvx encrypt -f .env.trek --custody env-keys
-dotenvx encrypt -f .env.scrutiny --custody env-keys"}
+{: copy="dx encrypt -f .env.keeper --custody env-keys
+dx encrypt -f .env.trek --custody env-keys
+dx encrypt -f .env.scrutiny --custody env-keys"}
 
 If your files are already encrypted, use them and their existing keys. Keep .env.keys* in .gitignore and commit only the encrypted configuration files.
 
@@ -100,9 +100,9 @@ Create compose.sh beside compose.yaml:
 set -eu
 cd "$(dirname "$0")"
 
-KEEPER_HELLO="$(dotenvx get HELLO -f .env.keeper --overload --strict)"
-TREK_HELLO="$(dotenvx get HELLO -f .env.trek --overload --strict)"
-SCRUTINY_HELLO="$(dotenvx get HELLO -f .env.scrutiny --overload --strict)"
+KEEPER_HELLO="$(dx get HELLO -f .env.keeper --overload --strict)"
+TREK_HELLO="$(dx get HELLO -f .env.trek --overload --strict)"
+SCRUTINY_HELLO="$(dx get HELLO -f .env.scrutiny --overload --strict)"
 export KEEPER_HELLO TREK_HELLO SCRUTINY_HELLO
 
 exec docker compose "$@"
@@ -110,7 +110,7 @@ exec docker compose "$@"
 
 Each get reads one encrypted file using its matching key from .env.keys. --overload makes that file's value take precedence over an existing host variable named HELLO. --strict and set -e stop the script before Compose starts if a lookup or decryption fails.
 
-The host uses distinct names, KEEPER_HELLO, TREK_HELLO, and SCRUTINY_HELLO. Each container still receives the name its application expects: HELLO. Loading all three files into one dotenvx run would produce only one shared HELLO value; include does not give that host variable a separate value per service.
+The host uses distinct names, KEEPER_HELLO, TREK_HELLO, and SCRUTINY_HELLO. Each container still receives the name its application expects: HELLO. Loading all three files into one dx run would produce only one shared HELLO value; include does not give that host variable a separate value per service.
 
 For real variables such as DATABASE_URL or API_KEY, add one lookup and export per service and map each prefixed name back to the application's original name. List every variable the container needs. The private keys stay on the host, and the encrypted files stay encrypted on disk.
 

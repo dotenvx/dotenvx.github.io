@@ -9,7 +9,7 @@
 {% assign main_layout = page.main_layout | default: 'columns' %}
 {% if main_layout == 'columns' or main_layout == 'two-columns' %}{% assign main_multicolumn = true %}{% endif %}
 {% if page.url == '/blog/' or page.main_blog_post %}{% assign main_blog_section = true %}{% endif %}
-{% if page.url == '/about/' or page.url == '/changelog/' or page.url == '/newsletter/' or main_blog_section %}{% assign main_about_section = true %}{% endif %}
+{% if page.url == '/about/' or page.url == '/pulse/' or page.url == '/changelog/' or page.url == '/newsletter/' or main_blog_section %}{% assign main_about_section = true %}{% endif %}
 <html lang="{{ site.lang | default: 'en' }}">
 <head>
   {% include layouts/meta.html %}
@@ -47,6 +47,7 @@
     </div>
     {% if main_about_section %}
     <nav class="main-subnav" aria-label="About">
+      <a href="{{ '/pulse/' | relative_url }}"{% if page.url == '/pulse/' %} aria-current="page"{% endif %}>Pulse</a>
       <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% elsif page.main_blog_post %} aria-current="location"{% endif %}>Blog</a>
       <a href="{{ '/newsletter/' | relative_url }}"{% if page.url == '/newsletter/' %} aria-current="page"{% endif %}>Newsletter</a>
       <a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>Changelog</a>

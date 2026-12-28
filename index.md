@@ -17,7 +17,7 @@ For individuals, software teams, and enterprises.
 
 [![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx)
 
-Latest: [{{ site.data.latest_release }}]({{ '/changelog/' | relative_url }}){: data-umami-event="Homepage Latest link"}
+{% if site.data.pulse.line %}<a href="{{ '/pulse/' | relative_url }}" aria-label="Pulse" data-umami-event="Homepage Pulse wave"><svg class="main-pulse" viewBox="0 0 210 22" width="210" height="22" aria-hidden="true"><path d="{{ site.data.pulse.line }}" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>&nbsp; {% else %}Latest: {% endif %}[{{ site.data.latest_release }}]({{ '/pulse/' | relative_url }}){: data-umami-event="Homepage Latest link"}{% if site.data.pulse.latest_date %}, {{ site.data.pulse.latest_date | date: "%b&nbsp;%-d" }}{% endif %}
 
 ---
 

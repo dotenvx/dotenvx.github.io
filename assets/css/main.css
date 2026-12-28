@@ -482,6 +482,9 @@ body.overflow-hidden { overflow: hidden; }
   height: auto;
 }
 
+/* The homepage's square wave, in the text color. */
+.main .main-pulse { width: min(210px, 50%); height: auto; color: var(--ink); vertical-align: middle; }
+
 /* A grid screenshot's panels, one at a time, with room around them to click and close. */
 :root:has(.main-panels[open]) { overflow: hidden; }
 .main-panels {

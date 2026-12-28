@@ -45,6 +45,6 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 ---
 
-## Screenshot
+## Screenshots
 
 <p><a href="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}" alt="A plain .env, the same .env encrypted with Dotenvx, and the encrypted .env committed in a repo. Go ahead. Commit it." width="2400" height="1260" loading="lazy"></a></p>

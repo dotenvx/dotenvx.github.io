@@ -114,7 +114,7 @@ Dir[File.expand_path("../docs/cli/**/*.md", __dir__)].each do |source|
   html = Nokogiri::HTML(File.read(File.join(root, path, "index.html")))
   heading = html.at_css("h1")
   heading&.css('[aria-hidden="true"]')&.remove
-  expected_heading = command
+  expected_heading = command.sub(/\Adotenvx(?= )/, "dx")
   expected_title = "$ #{command} · Dotenvx Docs"
   actual = heading&.text&.strip
   errors << "#{path}: expected H1 #{expected_heading.inspect}, got #{actual.inspect}" unless actual == expected_heading

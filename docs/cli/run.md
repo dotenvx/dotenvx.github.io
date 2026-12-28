@@ -85,18 +85,18 @@ console.log(`Hello ${process.env.HELLO}`)
 Encrypt your .env file. Your secrets stay safely encrypted at rest.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ◈ encrypted .env (03F 90F) — private key stored in Keychain
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 And then decrypt and inject them at runtime - just in time.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ⟐ injected env (14) from .env (03F 90F) — private key stored in Keychain
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 This works cross-platform across plaintext and encrypted .env files.
 
@@ -124,11 +124,11 @@ HELLO=local
 ```
 
 ```console
-$ dotenvx run -f .env.local,.env -- node index.js
+$ dx run -f .env.local,.env -- node index.js
 ⟐ injected env (1) from .env.local; .env
 Hello local
 ```
-{: copy="dotenvx run -f .env.local,.env -- node index.js"}
+{: copy="dx run -f .env.local,.env -- node index.js"}
 
 ## File directories
 
@@ -136,91 +136,91 @@ Pass a directory to `-f` to load its `.env`. For example, run the root app from 
 
 ```console
 $ mkdir -p apps/web
-$ (cd apps/web && dotenvx run -f ../.. -- node ../../index.js)
+$ (cd apps/web && dx run -f ../.. -- node ../../index.js)
 ⟐ injected env (1) from ../../.env
 Hello World
 ```
 {: copy="mkdir -p apps/web
-(cd apps/web && dotenvx run -f ../.. -- node ../../index.js)"}
+(cd apps/web && dx run -f ../.. -- node ../../index.js)"}
 
 ## `--keys-file` (-fk)
 
 By default, Dotenvx looks for `.env.keys` beside the env file. Use `-fk` to select a different key file or its directory. In this example, encrypt the sample file with `--custody env-keys`, then move the generated key file into a private directory.
 
 ```console
-$ dotenvx encrypt --custody env-keys
+$ dx encrypt --custody env-keys
 $ mkdir -p private
 $ mv .env.keys private/.env.keys
-$ dotenvx run -fk private -- node index.js
+$ dx run -fk private -- node index.js
 ```
-{: copy="dotenvx encrypt --custody env-keys
+{: copy="dx encrypt --custody env-keys
 mkdir -p private
 mv .env.keys private/.env.keys
-dotenvx run -fk private -- node index.js"}
+dx run -fk private -- node index.js"}
 
 ## `--env` (-e)
 
 Supply an assignment directly. Quote the entire assignment when the value contains spaces. The inline assignment below supplies `HELLO` before the file is loaded.
 
 ```console
-$ dotenvx run -e 'HELLO=from the command' -f .env -- node index.js
+$ dx run -e 'HELLO=from the command' -f .env -- node index.js
 ⟐ injected env (1) from .env
 Hello from the command
 ```
-{: copy="dotenvx run -e 'HELLO=from the command' -f .env -- node index.js"}
+{: copy="dx run -e 'HELLO=from the command' -f .env -- node index.js"}
 
 ## Environment Variable Precedence
 
 An inherited value takes precedence over an env file by default. Here the shell sets `HELLO` for just this invocation:
 
 ```console
-$ HELLO=host dotenvx run -- node index.js
+$ HELLO=host dx run -- node index.js
 ⟐ injected env (0) from .env
 Hello host
 ```
-{: copy="HELLO=host dotenvx run -- node index.js"}
+{: copy="HELLO=host dx run -- node index.js"}
 
 ## `--overload` (-o)
 
 Allow values from the env file to replace inherited values. Compare this result with the preceding example, using the same `.env`.
 
 ```console
-$ HELLO=host dotenvx run --overload -- node index.js
+$ HELLO=host dx run --overload -- node index.js
 ⟐ injected env (1) from .env
 Hello World
 ```
-{: copy="HELLO=host dotenvx run --overload -- node index.js"}
+{: copy="HELLO=host dx run --overload -- node index.js"}
 
 ## `--strict`
 
 Stop before launching the child if loading fails, including when an explicitly selected env file is missing or a value cannot be decrypted. With no `.env.missing` file, this command exits with status 1.
 
 ```console
-$ dotenvx run --strict -f .env.missing -- node index.js
+$ dx run --strict -f .env.missing -- node index.js
 ```
-{: copy="dotenvx run --strict -f .env.missing -- node index.js"}
+{: copy="dx run --strict -f .env.missing -- node index.js"}
 
 ## `--ignore`
 
 Ignore named error codes. Here the missing file is optional and the inline assignment supplies the value. To ignore multiple codes, list them after `--ignore` before the `--` separator.
 
 ```console
-$ dotenvx run -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE -- node index.js
+$ dx run -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE -- node index.js
 ⟐ injected env (1)
 Hello fallback
 ```
-{: copy="dotenvx run -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE -- node index.js"}
+{: copy="dx run -e HELLO=fallback -f .env.missing --ignore=MISSING_ENV_FILE -- node index.js"}
 
 ## `--convention`
 
 Select a file-loading convention by name. `nextjs` and `flow` are available.
 
 ```console
-$ dotenvx run --convention=nextjs -- node index.js
+$ dx run --convention=nextjs -- node index.js
 ⟐ injected env (1) from .env
 Hello World
 ```
-{: copy="dotenvx run --convention=nextjs -- node index.js"}
+{: copy="dx run --convention=nextjs -- node index.js"}
 
 ## Next.js file loading
 
@@ -232,11 +232,11 @@ HELLO="development local"
 ```
 
 ```console
-$ NODE_ENV=development dotenvx run --convention=nextjs -- node index.js
+$ NODE_ENV=development dx run --convention=nextjs -- node index.js
 ⟐ injected env (1) from .env.development.local; .env
 Hello development local
 ```
-{: copy="NODE_ENV=development dotenvx run --convention=nextjs -- node index.js"}
+{: copy="NODE_ENV=development dx run --convention=nextjs -- node index.js"}
 
 ## Flow file loading
 
@@ -248,67 +248,67 @@ HELLO="production local"
 ```
 
 ```console
-$ DOTENV_ENV=production dotenvx run --convention=flow -- node index.js
+$ DOTENV_ENV=production dx run --convention=flow -- node index.js
 ⟐ injected env (1) from .env.production.local; .env
 Hello production local
 ```
-{: copy="DOTENV_ENV=production dotenvx run --convention=flow -- node index.js"}
+{: copy="DOTENV_ENV=production dx run --convention=flow -- node index.js"}
 
 ## `--token` (Armor)
 
 The [Armor token option](/docs/cli/run-token/) supplies a token for retrieving armored private keys. The standalone guide shows this invocation with the token already supplied by the deployment environment.
 
 ```console
-$ dotenvx run --token "$DOTENVX_ARMOR_TOKEN" -- node index.js
+$ dx run --token "$DOTENVX_ARMOR_TOKEN" -- node index.js
 ```
-{: copy="dotenvx run --token \"$DOTENVX_ARMOR_TOKEN\" -- node index.js"}
+{: copy="dx run --token \"$DOTENVX_ARMOR_TOKEN\" -- node index.js"}
 
 ## `--quiet` (-q)
 
 Suppress informational diagnostics while preserving child output.
 
 ```console
-$ dotenvx --quiet run -- node index.js
+$ dx --quiet run -- node index.js
 Hello World
 ```
-{: copy="dotenvx --quiet run -- node index.js"}
+{: copy="dx --quiet run -- node index.js"}
 
 ## `--verbose` (-v)
 
 Show which files were loaded. Diagnostics go to stderr.
 
 ```console
-$ dotenvx --verbose run -- node index.js
+$ dx --verbose run -- node index.js
 ```
-{: copy="dotenvx --verbose run -- node index.js"}
+{: copy="dx --verbose run -- node index.js"}
 
 ## `--debug` (-d)
 
 Show additional precedence and custody details, including the child executable.
 
 ```console
-$ dotenvx --debug run -- node index.js
+$ dx --debug run -- node index.js
 ```
-{: copy="dotenvx --debug run -- node index.js"}
+{: copy="dx --debug run -- node index.js"}
 
 ## `--log-level` (-l)
 
 Choose `error`, `warn`, `info`, `verbose`, or `debug`. At `warn`, a successful load prints the app’s greeting without an informational injection summary.
 
 ```console
-$ dotenvx --log-level warn run -- node index.js
+$ dx --log-level warn run -- node index.js
 Hello World
 ```
-{: copy="dotenvx --log-level warn run -- node index.js"}
+{: copy="dx --log-level warn run -- node index.js"}
 
 ## `--help` (-h)
 
 Show the arguments and available options for `run` in the installed build.
 
 ```console
-$ dotenvx run --help
+$ dx run --help
 ```
-{: copy="dotenvx run --help"}
+{: copy="dx run --help"}
 
 ## Variable Expansion
 
@@ -321,11 +321,11 @@ API_URL="https://${HOST}/api"
 ```
 
 ```console
-$ dotenvx run -- printenv API_URL
+$ dx run -- printenv API_URL
 ⟐ injected env (2) from .env
 https://localhost/api
 ```
-{: copy="dotenvx run -- printenv API_URL"}
+{: copy="dx run -- printenv API_URL"}
 
 ## Default Values
 
@@ -338,11 +338,11 @@ DATABASE_HOST=${DB_HOST:-localhost}
 ```
 
 ```console
-$ dotenvx run -- printenv DATABASE_HOST
+$ dx run -- printenv DATABASE_HOST
 ⟐ injected env (2) from .env
 localhost
 ```
-{: copy="dotenvx run -- printenv DATABASE_HOST"}
+{: copy="dx run -- printenv DATABASE_HOST"}
 
 ## Alternate Values
 
@@ -355,11 +355,11 @@ LOG_LEVEL=${NODE_ENV:+error}
 ```
 
 ```console
-$ dotenvx run -- printenv LOG_LEVEL
+$ dx run -- printenv LOG_LEVEL
 ⟐ injected env (2) from .env
 error
 ```
-{: copy="dotenvx run -- printenv LOG_LEVEL"}
+{: copy="dx run -- printenv LOG_LEVEL"}
 
 ## Interpolation Syntax
 
@@ -372,11 +372,11 @@ RESULT="${EMPTY:-empty}|${EMPTY-fallback}|${EMPTY:+nonempty}|${EMPTY+set}"
 ```
 
 ```console
-$ dotenvx run -- printenv RESULT
+$ dx run -- printenv RESULT
 ⟐ injected env (2) from .env
 empty|||set
 ```
-{: copy="dotenvx run -- printenv RESULT"}
+{: copy="dx run -- printenv RESULT"}
 
 ## Command Substitution
 
@@ -388,21 +388,21 @@ DATABASE_URL="postgres://$(printf demo)@localhost/my_database"
 ```
 
 ```console
-$ dotenvx run --exec -- printenv DATABASE_URL
+$ dx run --exec -- printenv DATABASE_URL
 ⟐ injected env (1) from .env
 postgres://demo@localhost/my_database
 ```
-{: copy="dotenvx run --exec -- printenv DATABASE_URL"}
+{: copy="dx run --exec -- printenv DATABASE_URL"}
 
 Without `--exec` the value loads as text and Dotenvx prints an `EXEC_DISABLED` warning.
 
 ```console
-$ dotenvx run -- printenv DATABASE_URL
+$ dx run -- printenv DATABASE_URL
 ⚠ [EXEC_DISABLED] DATABASE_URL contains $(...) and was loaded as text. fix: [add exec = true to Dotenv.toml or pass --exec]
 ⟐ injected env (1) from .env
 postgres://$(printf demo)@localhost/my_database
 ```
-{: copy="dotenvx run -- printenv DATABASE_URL"}
+{: copy="dx run -- printenv DATABASE_URL"}
 
 ## `--exec`
 {: #exec}
@@ -438,9 +438,9 @@ Escape a literal with `\$(`. `ESC=\$(date)` loads as the text `$(date)`, with or
 Load `$(...)` as text, even when `Dotenv.toml` or `DOTENV_EXEC` turns it on.
 
 ```console
-$ dotenvx run --no-exec -- printenv DATABASE_URL
+$ dx run --no-exec -- printenv DATABASE_URL
 ```
-{: copy="dotenvx run --no-exec -- printenv DATABASE_URL"}
+{: copy="dx run --no-exec -- printenv DATABASE_URL"}
 
 ## `--no-expand`
 {: #no-expand}
@@ -448,9 +448,9 @@ $ dotenvx run --no-exec -- printenv DATABASE_URL
 Load `${VAR}` references as text. Variable expansion is on by default. `--expand` turns it back on when `DOTENV_EXPAND=false` or `expand = false` in `Dotenv.toml` turned it off.
 
 ```console
-$ dotenvx run --no-expand -- printenv DATABASE_URL
+$ dx run --no-expand -- printenv DATABASE_URL
 ```
-{: copy="dotenvx run --no-expand -- printenv DATABASE_URL"}
+{: copy="dx run --no-expand -- printenv DATABASE_URL"}
 
 ## Multiline
 
@@ -463,43 +463,43 @@ second line"
 ```
 
 ```console
-$ dotenvx run -- printenv MESSAGE
+$ dx run -- printenv MESSAGE
 ⟐ injected env (1) from .env
 first line
 second line
 ```
-{: copy="dotenvx run -- printenv MESSAGE"}
+{: copy="dx run -- printenv MESSAGE"}
 
 ## Shell Expansion
 
 Single-quote the script passed to `sh -c` so the child shell expands `$HELLO` after injection. Double quotes around the variable inside the script preserve spaces.
 
 ```console
-$ dotenvx run -- sh -c 'echo "Hello $HELLO"'
+$ dx run -- sh -c 'echo "Hello $HELLO"'
 ⟐ injected env (1) from .env
 Hello World
 ```
-{: copy="dotenvx run -- sh -c 'echo \"Hello $HELLO\"'"}
+{: copy="dx run -- sh -c 'echo \"Hello $HELLO\"'"}
 
 ## Contextual Help
 
 If a selected file is missing, the diagnostic identifies the file. Select a file that exists or create it with the intended values, then retry. This example first reproduces the error and then loads the sample file.
 
 ```console
-$ dotenvx run --strict -f .env.missing -- node index.js || dotenvx run -f .env -- node index.js
+$ dx run --strict -f .env.missing -- node index.js || dx run -f .env -- node index.js
 ```
-{: copy="dotenvx run --strict -f .env.missing -- node index.js || dotenvx run -f .env -- node index.js"}
+{: copy="dx run --strict -f .env.missing -- node index.js || dx run -f .env -- node index.js"}
 
 ## Private keys at runtime
 
 For the default encrypted `.env`, inject its matching `DOTENV_PRIVATE_KEY` through your host’s secret settings. The same run command works when the key is stored locally in `.env.keys`. To try the local path, encrypt the sample file with `--custody env-keys` first.
 
 ```console
-$ dotenvx encrypt
-$ dotenvx run -- node index.js
+$ dx encrypt
+$ dx run -- node index.js
 ```
-{: copy="dotenvx encrypt
-dotenvx run -- node index.js"}
+{: copy="dx encrypt
+dx run -- node index.js"}
 
 ## Production env files
 
@@ -511,11 +511,11 @@ HELLO=production
 ```
 
 ```console
-$ DOTENV_FILE=.env.production dotenvx run -- node index.js
+$ DOTENV_FILE=.env.production dx run -- node index.js
 ⟐ injected env (1) from .env.production
 Hello production
 ```
-{: copy="DOTENV_FILE=.env.production dotenvx run -- node index.js"}
+{: copy="DOTENV_FILE=.env.production dx run -- node index.js"}
 
 ## CI env files
 
@@ -527,11 +527,11 @@ HELLO=ci
 ```
 
 ```console
-$ DOTENV_FILE=.env.ci dotenvx run -- node index.js
+$ DOTENV_FILE=.env.ci dx run -- node index.js
 ⟐ injected env (1) from .env.ci
 Hello ci
 ```
-{: copy="DOTENV_FILE=.env.ci dotenvx run -- node index.js"}
+{: copy="DOTENV_FILE=.env.ci dx run -- node index.js"}
 
 ## Combine multiple env files
 
@@ -543,11 +543,11 @@ HELLO=production
 ```
 
 ```console
-$ DOTENV_FILE=.env.production,.env dotenvx run -- node index.js
+$ DOTENV_FILE=.env.production,.env dx run -- node index.js
 ⟐ injected env (1) from .env.production; .env
 Hello production
 ```
-{: copy="DOTENV_FILE=.env.production,.env dotenvx run -- node index.js"}
+{: copy="DOTENV_FILE=.env.production,.env dx run -- node index.js"}
 
 ## Validate with Dotenv.toml
 
@@ -562,7 +562,7 @@ type = "port"
 ```
 
 ```console
-$ PORT=not-a-port dotenvx run -- node index.js
+$ PORT=not-a-port dx run -- node index.js
 ☠ [INVALID_ENV] PORT must be a valid integer per Dotenv.toml
 ```
-{: copy="PORT=not-a-port dotenvx run -- node index.js"}
+{: copy="PORT=not-a-port dx run -- node index.js"}

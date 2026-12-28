@@ -25,13 +25,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 
 ```go
@@ -55,6 +55,6 @@ func main() {
 ```
 
 ```console
-$ dotenvx run -- go run main.go
+$ dx run -- go run main.go
 ```
-{: copy="dotenvx run -- go run main.go"}
+{: copy="dx run -- go run main.go"}

@@ -25,13 +25,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 
 ```csharp
@@ -40,6 +40,6 @@ Console.WriteLine($"Hello {hello}");
 ```
 
 ```console
-$ dotenvx run -- dotnet run
+$ dx run -- dotnet run
 ```
-{: copy="dotenvx run -- dotnet run"}
+{: copy="dx run -- dotnet run"}

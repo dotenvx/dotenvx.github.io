@@ -16,30 +16,30 @@ requires_v3: true
 Show whether anonymous telemetry is on.
 
 ```console
-$ dotenvx telemetry
+$ dx telemetry
 telemetry on
 ```
-{: copy="dotenvx telemetry"}
+{: copy="dx telemetry"}
 
 ## off
 
 Turn telemetry off for this machine. The setting is saved in your Dotenvx config folder.
 
 ```console
-$ dotenvx telemetry off
+$ dx telemetry off
 telemetry off (DOTENVX_NO_TELEMETRY=true in ~/.config/dotenvx/.env)
 ```
-{: copy="dotenvx telemetry off"}
+{: copy="dx telemetry off"}
 
 ## on
 
 Turn telemetry back on.
 
 ```console
-$ dotenvx telemetry on
+$ dx telemetry on
 telemetry on
 ```
-{: copy="dotenvx telemetry on"}
+{: copy="dx telemetry on"}
 
 ## Other ways to turn it off
 

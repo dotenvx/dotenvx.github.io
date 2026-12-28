@@ -33,8 +33,8 @@ Update the filenames in your scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run --strict -- node server.cjs",
-    "start": "dotenvx run -f .env.production --strict -- node server.cjs"
+    "dev": "dx run --strict -- node server.cjs",
+    "start": "dx run -f .env.production --strict -- node server.cjs"
   }
 }
 ```

@@ -77,9 +77,9 @@ HELLO="Secret"
 Encrypt it with a single command.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 The values become ciphertext and only your private key can unlock them.
 
@@ -140,25 +140,25 @@ Have teammates? Share access with Dotenvx Armor ⛨
 Log in to Dotenvx.
 
 ```console
-$ dotenvx login
+$ dx login
 ◉ logged in (username)
 ```
-{: copy="dotenvx login" class="design-codeblock--nowrap"}
+{: copy="dx login" class="design-codeblock--nowrap"}
 
 Create the Armored Key ⛨
 
 ```console
-$ dotenvx armor up
+$ dx armor up
 ```
-{: copy="dotenvx armor up" class="design-codeblock--nowrap"}
+{: copy="dx armor up" class="design-codeblock--nowrap"}
 
 Invite your teammate.
 
 ```console
-$ dotenvx armor invite
+$ dx armor invite
 ⛨ invited person@example.com to team
 ```
-{: copy="dotenvx armor invite" class="design-codeblock--nowrap"}
+{: copy="dx armor invite" class="design-codeblock--nowrap"}
 
 They can now pull (git), decrypt, and run.
 
@@ -186,11 +186,11 @@ HELLO="Production"
 Encrypt it, then move the key into Armor ⛨
 
 ```console
-$ dotenvx encrypt -f .env.production
-$ dotenvx armor up -f .env.production
+$ dx encrypt -f .env.production
+$ dx armor up -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production
-dotenvx armor up -f .env.production"}
+{: copy="dx encrypt -f .env.production
+dx armor up -f .env.production"}
 
 `armor up` moves the private key into Armor. Create an automation token for your production team in Armor and set it as DOTENVX_ARMOR_TOKEN in your Vercel project's environment variables.
 

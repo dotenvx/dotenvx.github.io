@@ -22,10 +22,10 @@ global_options: true
 ---
 
 ```console
-$ dotenvx del HELLO
+$ dx del HELLO
 ◇ removed HELLO (.env)
 ```
-{: copy="dotenvx del HELLO"}
+{: copy="dx del HELLO"}
 
 Try each example in a separate, empty directory using a POSIX shell. All values below are sample data.
 
@@ -35,13 +35,13 @@ Delete a key by name. Inspect the file afterwards to see the remaining assignmen
 
 ```console
 $ printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
-$ dotenvx del HELLO
+$ dx del HELLO
 ◇ removed HELLO (.env)
 $ cat .env
 PORT=3000
 ```
 {: copy="printf '%s\n' 'HELLO=World' 'PORT=3000' > .env
-dotenvx del HELLO
+dx del HELLO
 cat .env"}
 
 ## `--file` (-f)
@@ -51,15 +51,15 @@ Choose the env file to edit. Deleting a key from the production file leaves the 
 ```console
 $ echo 'HELLO=World' > .env
 $ echo 'HELLO=production' > .env.production
-$ dotenvx del HELLO -f .env.production
+$ dx del HELLO -f .env.production
 ◇ removed HELLO (.env.production)
-$ dotenvx get HELLO
+$ dx get HELLO
 World
 ```
 {: copy="echo 'HELLO=World' > .env
 echo 'HELLO=production' > .env.production
-dotenvx del HELLO -f .env.production
-dotenvx get HELLO"}
+dx del HELLO -f .env.production
+dx get HELLO"}
 
 ## Missing key
 
@@ -67,14 +67,14 @@ Deleting an absent key from an existing file reports no change. You can repeat t
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx del HELLO
+$ dx del HELLO
 ◇ removed HELLO (.env)
-$ dotenvx del HELLO
+$ dx del HELLO
 ○ no change (.env)
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx del HELLO
-dotenvx del HELLO"}
+dx del HELLO
+dx del HELLO"}
 
 ## `--quiet` (-q)
 
@@ -82,11 +82,11 @@ Suppress informational diagnostics.
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx --quiet del HELLO
+$ dx --quiet del HELLO
 $ cat .env
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx --quiet del HELLO
+dx --quiet del HELLO
 cat .env"}
 
 ## `--verbose` (-v)
@@ -95,11 +95,11 @@ Show loading details on stderr.
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx --verbose del HELLO
+$ dx --verbose del HELLO
 $ cat .env
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx --verbose del HELLO
+dx --verbose del HELLO
 cat .env"}
 
 ## `--debug` (-d)
@@ -108,11 +108,11 @@ Show diagnostic details on stderr.
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx --debug del HELLO
+$ dx --debug del HELLO
 $ cat .env
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx --debug del HELLO
+dx --debug del HELLO
 cat .env"}
 
 ## `--log-level` (-l)
@@ -121,11 +121,11 @@ Select `error`, `warn`, `info`, `verbose`, or `debug`. At `warn`, routine inform
 
 ```console
 $ echo 'HELLO=World' > .env
-$ dotenvx --log-level warn del HELLO
+$ dx --log-level warn del HELLO
 $ cat .env
 ```
 {: copy="echo 'HELLO=World' > .env
-dotenvx --log-level warn del HELLO
+dx --log-level warn del HELLO
 cat .env"}
 
 ## `--help` (-h)
@@ -133,6 +133,6 @@ cat .env"}
 List the arguments and flags available in your installed build.
 
 ```console
-$ dotenvx del --help
+$ dx del --help
 ```
-{: copy="dotenvx del --help"}
+{: copy="dx del --help"}

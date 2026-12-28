@@ -21,9 +21,9 @@ Armor is included in every Dotenvx install.
 Log in to your Armor account.
 
 ```console
-$ dotenvx login
+$ dx login
 ```
-{: copy="dotenvx login"}
+{: copy="dx login"}
 
 Sign in on each machine that needs access.
 
@@ -32,11 +32,11 @@ Sign in on each machine that needs access.
 Encrypt, then move the key into Armor with `armor up`.
 
 ```console
-$ dotenvx encrypt
-$ dotenvx armor up
+$ dx encrypt
+$ dx armor up
 ```
-{: copy="dotenvx encrypt
-dotenvx armor up"}
+{: copy="dx encrypt
+dx armor up"}
 
 Already using .env.keys? [armor up](/docs/cli/armor/introduction/#up) moves that existing key too.
 
@@ -45,10 +45,10 @@ Already using .env.keys? [armor up](/docs/cli/armor/introduction/#up) moves that
 When you run your app, Dotenvx gets the private key from Armor and loads your decrypted environment variables.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ⟐ injected env (3) from .env (031 F20) — private key stored in Armor ⛨
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 That’s it! Your app now loads encrypted secrets with Armor managing access to the private key.
 

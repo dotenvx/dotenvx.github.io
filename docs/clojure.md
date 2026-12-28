@@ -24,13 +24,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 
 ```clojure
@@ -38,6 +38,6 @@ Then inject your encrypted secrets at runtime with `dotenvx run`.
 ```
 
 ```console
-$ dotenvx run -- clojure -M index.clj
+$ dx run -- clojure -M index.clj
 ```
-{: copy="dotenvx run -- clojure -M index.clj"}
+{: copy="dx run -- clojure -M index.clj"}

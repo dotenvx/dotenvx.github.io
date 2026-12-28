@@ -26,13 +26,13 @@ related:
 Keep an end-to-end encrypted copy of your private keys. Only you can decrypt it. Backup is in beta and costs $1/mo.
 
 ```console
-$ dotenvx backup
+$ dx backup
 ```
-{: copy="dotenvx backup"}
+{: copy="dx backup"}
 
-`dotenvx backup` is the one Backup command. Each run takes this machine from wherever it is to backed up:
+`dx backup` is the one Backup command. Each run takes this machine from wherever it is to backed up:
 
-| This machine | What `dotenvx backup` does |
+| This machine | What `dx backup` does |
 | --- | --- |
 | No Backup yet | Opens the checkout, waits for payment, then sets up and backs up. |
 | Paid, not set up here | Logs in, asks for your Backup password, then backs up. |
@@ -44,7 +44,7 @@ $ dotenvx backup
 Run it in a terminal. It opens the checkout in your browser and waits.
 
 ```console
-$ dotenvx backup
+$ dx backup
 ◌ already have Backup? press ctrl+c and run [dotenvx login] first
 ◌ opened checkout [https://backup.dotenvx.com/buy?checkout=...]
 ✛ Backup active (you@example.com)
@@ -54,11 +54,11 @@ $ dotenvx backup
 ✛ locked your Backup (end-to-end encrypted)
 ✛ backed up 3 private keys (Backup)
 ```
-{: copy="dotenvx backup"}
+{: copy="dx backup"}
 
 You pay first. There is no account to create before the checkout. Afterwards you log in with the email you paid with.
 
-The checkout expires after 30 minutes. If it does, the command stops with `CHECKOUT_EXPIRED`. Run `dotenvx backup` again.
+The checkout expires after 30 minutes. If it does, the command stops with `CHECKOUT_EXPIRED`. Run `dx backup` again.
 
 ## Your Backup password
 
@@ -78,13 +78,13 @@ Backup covers the private keys in:
 
 Armor private keys belong to a team and stay out of Backup.
 
-Once Backup is set up, `dotenvx encrypt` backs up each new private key right away. Run `dotenvx backup` any time to back up everything again.
+Once Backup is set up, `dx encrypt` backs up each new private key right away. Run `dx backup` any time to back up everything again.
 
 ```console
-$ dotenvx backup
+$ dx backup
 ✛ backed up 4 private keys (Backup)
 ```
-{: copy="dotenvx backup"}
+{: copy="dx backup"}
 
 With nothing to back up it prints `○ no private keys to back up`.
 
@@ -93,7 +93,7 @@ With nothing to back up it prints `○ no private keys to back up`.
 Run the same command on a new machine. It asks for your Backup password and restores your private keys to the OS keyring.
 
 ```console
-$ dotenvx backup
+$ dx backup
 ◌ log in to set up Backup on this machine
 ◉ logged in
 ◌ restoring Backup to this machine
@@ -101,7 +101,7 @@ $ dotenvx backup
 ✛ unlocked your Backup (end-to-end encrypted)
 ✛ restored 3 private keys (Keychain)
 ```
-{: copy="dotenvx backup"}
+{: copy="dx backup"}
 
 Restoring needs a login from the last hour. If yours is older, the command logs you in again first.
 
@@ -117,7 +117,7 @@ Backup needs an OS keyring. Where there is none, such as most CI runners, it sto
 
 ## Without a terminal
 
-In a script, CI job, or coding agent there is no terminal to open a browser or type a password. `dotenvx backup` adapts:
+In a script, CI job, or coding agent there is no terminal to open a browser or type a password. `dx backup` adapts:
 
 - It prints the checkout link instead of opening it: `◌ open [url] to get Backup — $1/mo`.
 - It waits for payment, prints `✛ Backup active (email)`, then stops and exits `0`.
@@ -133,22 +133,22 @@ If the machine needs a login and there is no terminal, the command exits `1` wit
 Use a different Backup host. This is for self-hosted and local development setups.
 
 ```console
-$ dotenvx backup --hostname http://backup.localhost:3000
+$ dx backup --hostname http://backup.localhost:3000
 ```
-{: copy="dotenvx backup --hostname http://backup.localhost:3000"}
+{: copy="dx backup --hostname http://backup.localhost:3000"}
 
-`DOTENVX_BACKUP_HOSTNAME` sets the same value. Without either, Backup follows the service this machine is logged in to with [`dotenvx login --hostname`](/docs/cli/login/#hostname), and otherwise uses `https://backup.dotenvx.com`.
+`DOTENVX_BACKUP_HOSTNAME` sets the same value. Without either, Backup follows the service this machine is logged in to with [`dx login --hostname`](/docs/cli/login/#hostname), and otherwise uses `https://backup.dotenvx.com`.
 
 ## Errors
 
 | Error | What happened | Fix |
 | --- | --- | --- |
-| `CHECKOUT_EXPIRED` | The checkout was not paid within 30 minutes. | Run `dotenvx backup` again. |
-| `WRONG_PASSWORD` | That password did not unlock your Backup. | Run `dotenvx backup` again with the right password. |
-| `PASSWORD_MISMATCH` | The two new passwords did not match. Nothing was set up. | Run `dotenvx backup` again. |
-| `PASSWORD_REQUIRED` | No password was given. | Run `dotenvx backup` in a terminal. |
+| `CHECKOUT_EXPIRED` | The checkout was not paid within 30 minutes. | Run `dx backup` again. |
+| `WRONG_PASSWORD` | That password did not unlock your Backup. | Run `dx backup` again with the right password. |
+| `PASSWORD_MISMATCH` | The two new passwords did not match. Nothing was set up. | Run `dx backup` again. |
+| `PASSWORD_REQUIRED` | No password was given. | Run `dx backup` in a terminal. |
 | `KEYRING_FAILED` | The OS keyring is unavailable or its Backup entries are not valid. | Run on a machine with an OS keyring. |
-| `BACKUP_KEYS_MISMATCH` | This machine's Backup keyring entries belong to a different Backup account. | Follow the fix the error prints, then run `dotenvx backup`. |
-| `ARMOR_UNREACHABLE` | The Dotenvx service could not be reached. | Check your network, then run `dotenvx backup` again. |
+| `BACKUP_KEYS_MISMATCH` | This machine's Backup keyring entries belong to a different Backup account. | Follow the fix the error prints, then run `dx backup`. |
+| `ARMOR_UNREACHABLE` | The Dotenvx service could not be reached. | Check your network, then run `dx backup` again. |
 
 See all [error codes](/docs/errors/).

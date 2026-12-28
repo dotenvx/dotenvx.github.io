@@ -11,7 +11,7 @@ side_path_kind: Alternative
 
 Tokens for uploading source maps or accessing private services belong in Node.js build scripts or your backend. Leave off the VITE_ prefix, and never copy them into Vite's define option or application code.
 
-For example, add a build-only token to .env.production alongside your public configuration, then run dotenvx encrypt -f .env.production again.
+For example, add a build-only token to .env.production alongside your public configuration, then run dx encrypt -f .env.production again.
 
 ```dotenv
 # Build tooling only. Replace this example value with your token.
@@ -23,7 +23,7 @@ Run your tool through Dotenvx so it receives the decrypted environment:
 ```json
 {
   "scripts": {
-    "upload:sourcemaps": "dotenvx run -f .env.production -- node scripts/upload-sourcemaps.cjs"
+    "upload:sourcemaps": "dx run -f .env.production -- node scripts/upload-sourcemaps.cjs"
   }
 }
 ```

@@ -35,8 +35,8 @@ Use these scripts, keeping your other scripts and removing the Node server start
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- astro dev",
-    "build": "dotenvx run -f .env.production --strict -- astro build",
+    "dev": "dx run -- astro dev",
+    "build": "dx run -f .env.production --strict -- astro build",
     "preview": "astro preview"
   }
 }

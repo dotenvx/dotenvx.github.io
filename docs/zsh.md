@@ -21,15 +21,15 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with dotenvx run.
+Then inject your encrypted secrets at runtime with dx run.
 
 ```console
-$ dotenvx run --quiet -- zsh -c 'echo Hello $HELLO'
+$ dx run --quiet -- zsh -c 'echo Hello $HELLO'
 ```
-{: copy="dotenvx run --quiet -- zsh -c 'echo Hello $HELLO'"}
+{: copy="dx run --quiet -- zsh -c 'echo Hello $HELLO'"}

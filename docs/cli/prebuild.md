@@ -22,7 +22,7 @@ command: dotenvx prebuild
 global_options: true
 ---
 
-Deprecated. Use [`dotenvx protect --docker`](/docs/cli/protect-docker/) instead. The build check is unchanged; `prebuild` remains available with a deprecation warning.
+Deprecated. Use [`dx protect --docker`](/docs/cli/protect-docker/) instead. The build check is unchanged; `prebuild` remains available with a deprecation warning.
 
 ```docker
 # Dockerfile
@@ -35,7 +35,7 @@ CMD ["dotenvx", "run", "--", "node", "index.js"]
 ```
 {: copy="# Dockerfile"}
 
-Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dotenvx protect --docker](/docs/cli/protect-docker/) instead.
+Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dx protect --docker](/docs/cli/protect-docker/) instead.
 
 ## Check a Docker build context
 
@@ -43,20 +43,20 @@ In an empty directory, create a dummy plaintext env file and check the directory
 
 ```console
 $ echo DEMO_NAME=sample > .env
-$ dotenvx prebuild
+$ dx prebuild
 ```
 {: copy="echo DEMO_NAME=sample > .env
-dotenvx prebuild"}
+dx prebuild"}
 
 ## Choose a directory
 
-Check the directory you intend to use as the Docker build context. This example uses the legacy spelling. The current replacement is dotenvx protect --docker.
+Check the directory you intend to use as the Docker build context. This example uses the legacy spelling. The current replacement is dx protect --docker.
 
 ```console
 $ mkdir -p app
 $ echo DEMO_NAME=sample > app/.env
-$ dotenvx prebuild app
+$ dx prebuild app
 ```
 {: copy="mkdir -p app
 echo DEMO_NAME=sample > app/.env
-dotenvx prebuild app"}
+dx prebuild app"}

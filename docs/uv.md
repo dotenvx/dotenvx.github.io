@@ -48,9 +48,9 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 

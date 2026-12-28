@@ -24,13 +24,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 ```kotlin
 fun main() {
@@ -42,7 +42,7 @@ fun main() {
 ```console
 $ kotlinc index.kt -include-runtime -d index.jar
 
-$ dotenvx run -- java -jar index.jar
+$ dx run -- java -jar index.jar
 ```
 {: copy="kotlinc index.kt -include-runtime -d index.jar
-dotenvx run -- java -jar index.jar"}
+dx run -- java -jar index.jar"}

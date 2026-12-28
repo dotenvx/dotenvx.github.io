@@ -11,33 +11,33 @@ options:
 ---
 
 ```console
-$ dotenvx update
+$ dx update
 ```
-{: copy="dotenvx update"}
+{: copy="dx update"}
 
 ## Check the installed version
 
 Run this before and after updating to see the version on your PATH. Update preserves the installed feature set.
 
 ```console
-$ dotenvx --version
+$ dx --version
 ```
-{: copy="dotenvx --version"}
+{: copy="dx --version"}
 
 ## --hostname
 
 Choose the service to request the update from. Replace the example URL with your service URL.
 
 ```console
-$ dotenvx update --hostname https://armor.example.com
+$ dx update --hostname https://armor.example.com
 ```
-{: copy="dotenvx update --hostname https://armor.example.com"}
+{: copy="dx update --hostname https://armor.example.com"}
 
 ## Global logging options
 
 The global flags -v (--verbose), -d (--debug), and -l (--log-level) control diagnostics. The log levels are error, warn, info, verbose, and debug. Request verbose diagnostics during an update:
 
 ```console
-$ dotenvx update --log-level verbose
+$ dx update --log-level verbose
 ```
-{: copy="dotenvx update --log-level verbose"}
+{: copy="dx update --log-level verbose"}

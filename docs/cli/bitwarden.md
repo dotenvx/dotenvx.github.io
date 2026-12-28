@@ -18,11 +18,11 @@ options:
 ---
 
 ```console
-$ dotenvx bitwarden --help
+$ dx bitwarden --help
 ```
-{: copy="dotenvx bitwarden --help"}
+{: copy="dx bitwarden --help"}
 
-Requires the bitwarden build feature. Add it with [dotenvx custom --add](/docs/cli/custom-add/).
+Requires the bitwarden build feature. Add it with [dx custom --add](/docs/cli/custom-add/).
 
 | Command | What it does |
 | --- | --- |
@@ -37,9 +37,9 @@ Requires the bitwarden build feature. Add it with [dotenvx custom --add](/docs/c
 Move a private key from .env.keys into the secret store.
 
 ```console
-$ dotenvx bitwarden up
+$ dx bitwarden up
 ```
-{: copy="dotenvx bitwarden up"}
+{: copy="dx bitwarden up"}
 
 ### --file (-f)
 {: #up-file}
@@ -47,9 +47,9 @@ $ dotenvx bitwarden up
 Move the private key for a specific encrypted env file from the local key file into Bitwarden. This example selects the key for .env.staging.
 
 ```console
-$ dotenvx bitwarden up -f .env.staging
+$ dx bitwarden up -f .env.staging
 ```
-{: copy="dotenvx bitwarden up -f .env.staging"}
+{: copy="dx bitwarden up -f .env.staging"}
 
 ### Select the local key file (-fk)
 {: #up-keys-file}
@@ -57,9 +57,9 @@ $ dotenvx bitwarden up -f .env.staging
 Read the private key from a separate local key file. Use a path outside the repository when keeping keys separate from your project.
 
 ```console
-$ dotenvx bitwarden up -fk ../project.keys
+$ dx bitwarden up -fk ../project.keys
 ```
-{: copy="dotenvx bitwarden up -fk ../project.keys"}
+{: copy="dx bitwarden up -fk ../project.keys"}
 
 ## bitwarden down
 {: #down}
@@ -67,19 +67,19 @@ $ dotenvx bitwarden up -fk ../project.keys
 Move a private key from Bitwarden into your OS keyring.
 
 ```console
-$ dotenvx bitwarden down
+$ dx bitwarden down
 ```
-{: copy="dotenvx bitwarden down"}
+{: copy="dx bitwarden down"}
 
 ### --file (-f)
 {: #down-file}
 
-Move the private key for a specific encrypted env file from Bitwarden into your OS keyring. To export it to .env.keys afterward, run [dotenvx keyring down](/docs/cli/keyring/#down). This example selects the key for .env.staging.
+Move the private key for a specific encrypted env file from Bitwarden into your OS keyring. To export it to .env.keys afterward, run [dx keyring down](/docs/cli/keyring/#down). This example selects the key for .env.staging.
 
 ```console
-$ dotenvx bitwarden down -f .env.staging
+$ dx bitwarden down -f .env.staging
 ```
-{: copy="dotenvx bitwarden down -f .env.staging"}
+{: copy="dx bitwarden down -f .env.staging"}
 
 ### Select the local key file (-fk)
 {: #down-keys-file}
@@ -87,9 +87,9 @@ $ dotenvx bitwarden down -f .env.staging
 Write the private key to a separate local key file. Use a path outside the repository when keeping keys separate from your project.
 
 ```console
-$ dotenvx bitwarden down -fk ../project.keys
+$ dx bitwarden down -fk ../project.keys
 ```
-{: copy="dotenvx bitwarden down -fk ../project.keys"}
+{: copy="dx bitwarden down -fk ../project.keys"}
 
 ## bitwarden list
 {: #list}
@@ -97,9 +97,9 @@ $ dotenvx bitwarden down -fk ../project.keys
 List stored project keys.
 
 ```console
-$ dotenvx bitwarden list
+$ dx bitwarden list
 ```
-{: copy="dotenvx bitwarden list"}
+{: copy="dx bitwarden list"}
 
 ### --pretty-print
 {: #list-pretty-print}
@@ -107,9 +107,9 @@ $ dotenvx bitwarden list
 Indent the JSON listing to inspect the stored project keys.
 
 ```console
-$ dotenvx bitwarden list --pretty-print
+$ dx bitwarden list --pretty-print
 ```
-{: copy="dotenvx bitwarden list --pretty-print"}
+{: copy="dx bitwarden list --pretty-print"}
 
 ## bitwarden show
 {: #show}
@@ -117,9 +117,9 @@ $ dotenvx bitwarden list --pretty-print
 Print a stored keypair.
 
 ```console
-$ dotenvx bitwarden show "$DOTENV_PUBLIC_KEY"
+$ dx bitwarden show "$DOTENV_PUBLIC_KEY"
 ```
-{: copy="dotenvx bitwarden show \"$DOTENV_PUBLIC_KEY\""}
+{: copy="dx bitwarden show \"$DOTENV_PUBLIC_KEY\""}
 
 Replace DOTENV_PUBLIC_KEY with the public key of the stored keypair. The JSON output includes its private key.
 
@@ -129,9 +129,9 @@ Replace DOTENV_PUBLIC_KEY with the public key of the stored keypair. The JSON ou
 Supply the public key of the pair you want to retrieve. Replace the example identifier with that public key. Redirecting stdout keeps the private key out of the terminal.
 
 ```console
-$ dotenvx bitwarden show example-public-key > /dev/null
+$ dx bitwarden show example-public-key > /dev/null
 ```
-{: copy="dotenvx bitwarden show example-public-key > /dev/null"}
+{: copy="dx bitwarden show example-public-key > /dev/null"}
 
 ### --pretty-print
 {: #show-pretty-print}
@@ -139,6 +139,6 @@ $ dotenvx bitwarden show example-public-key > /dev/null
 Request indented JSON. To inspect its field names without displaying their values, pipe the result to jq.
 
 ```console
-$ dotenvx bitwarden show example-public-key --pretty-print | jq -r 'keys[]'
+$ dx bitwarden show example-public-key --pretty-print | jq -r 'keys[]'
 ```
-{: copy="dotenvx bitwarden show example-public-key --pretty-print | jq -r 'keys[]'"}
+{: copy="dx bitwarden show example-public-key --pretty-print | jq -r 'keys[]'"}

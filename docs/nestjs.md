@@ -81,9 +81,9 @@ Update these scripts in package.json, keeping your other scripts:
 {
   "scripts": {
     "build": "nest build",
-    "start": "dotenvx run -- nest start",
-    "start:dev": "dotenvx run -- nest start --watch",
-    "start:prod": "dotenvx run -f .env.production --strict -- node dist/main.js"
+    "start": "dx run -- nest start",
+    "start:dev": "dx run -- nest start --watch",
+    "start:prod": "dx run -f .env.production --strict -- node dist/main.js"
   }
 }
 ```

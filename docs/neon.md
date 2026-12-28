@@ -111,9 +111,9 @@ redacted = false
 Encrypt it.
 
 ```console
-$ dotenvx encrypt -f .env.production --custody env-keys
+$ dx encrypt -f .env.production --custody env-keys
 ```
-{: copy="dotenvx encrypt -f .env.production --custody env-keys"}
+{: copy="dx encrypt -f .env.production --custody env-keys"}
 
 The connection strings and keys are now encrypted, and you have a `.env.keys` file. Ciphertext below is abbreviated. The branch name and service URLs stay readable, so pull requests show which branch a file points to.
 
@@ -146,11 +146,11 @@ Every Neon branch has its own connection strings, Auth URLs and storage keys. Cr
 ```console
 $ neon branches create --name preview
 $ neon env pull --branch preview --file .env.preview
-$ dotenvx encrypt -f .env.preview --custody env-keys
+$ dx encrypt -f .env.preview --custody env-keys
 ```
 {: copy="neon branches create --name preview
 neon env pull --branch preview --file .env.preview
-dotenvx encrypt -f .env.preview --custody env-keys"}
+dx encrypt -f .env.preview --custody env-keys"}
 
 Each file gets its own key pair, so a preview key cannot decrypt production.
 
@@ -179,14 +179,14 @@ console.log(`Hello ${process.env.NEON_BRANCH} at ${now.toISOString()}`)
 Run it against either branch.
 
 ```console
-$ dotenvx run -f .env.preview -- node index.js
+$ dx run -f .env.preview -- node index.js
 Hello preview at 2026-10-26T20:48:09.360Z
 
-$ dotenvx run -f .env.production -- node index.js
+$ dx run -f .env.production -- node index.js
 Hello main at 2026-10-26T20:48:11.968Z
 ```
-{: copy="dotenvx run -f .env.preview -- node index.js
-dotenvx run -f .env.production -- node index.js"}
+{: copy="dx run -f .env.preview -- node index.js
+dx run -f .env.production -- node index.js"}
 
 ## Commit
 
@@ -210,9 +210,9 @@ Store `.env.keys` somewhere safe like [1Password](/docs/1password/) or [Armor](/
 Set `DOTENV_PRIVATE_KEY_PRODUCTION` on your host and start your app with `--strict`, to stop the boot if a key is missing:
 
 ```console
-$ dotenvx run -f .env.production --strict -- node index.js
+$ dx run -f .env.production --strict -- node index.js
 ```
-{: copy="dotenvx run -f .env.production --strict -- node index.js"}
+{: copy="dx run -f .env.production --strict -- node index.js"}
 
 See the [platform guides](/docs/guides/#platforms) for where each host keeps the private key.
 
@@ -223,11 +223,11 @@ See the [platform guides](/docs/guides/#platforms) for where each host keeps the
 ```json
 {
   "scripts": {
-    "env:production": "neon env pull --branch main --file .env.production && dotenvx encrypt -f .env.production",
-    "env:preview": "neon env pull --branch preview --file .env.preview && dotenvx encrypt -f .env.preview"
+    "env:production": "neon env pull --branch main --file .env.production && dx encrypt -f .env.production",
+    "env:preview": "neon env pull --branch preview --file .env.preview && dx encrypt -f .env.preview"
   }
 }
 ```
 {: .design-codeblock--nowrap copy="false"}
 
-`dotenvx encrypt` reuses the existing key in `.env.keys`, so your deployed private keys keep working.
+`dx encrypt` reuses the existing key in `.env.keys`, so your deployed private keys keep working.

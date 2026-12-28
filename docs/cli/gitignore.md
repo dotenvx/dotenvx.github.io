@@ -23,12 +23,12 @@ global_options: true
 ---
 
 ```console
-$ dotenvx gitignore
+$ dx gitignore
 ▣ ignored .env* (.gitignore)
 ```
-{: copy="dotenvx gitignore"}
+{: copy="dx gitignore"}
 
-Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dotenvx protect](/docs/cli/protect/) instead.
+Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dx protect](/docs/cli/protect/) instead.
 
 ## Ignore env files
 
@@ -37,12 +37,12 @@ Try the default pattern in a fresh Git repository. Ask Git which rule matches th
 ```console
 $ git init -q
 $ touch .env.local
-$ dotenvx gitignore
+$ dx gitignore
 $ git check-ignore -v .env.local
 ```
 {: copy="git init -q
 touch .env.local
-dotenvx gitignore
+dx gitignore
 git check-ignore -v .env.local"}
 
 ## --pattern
@@ -52,10 +52,10 @@ In a separate empty repository, ignore only the key filename. Quote wildcard pat
 ```console
 $ git init -q
 $ touch .env.keys
-$ dotenvx gitignore --pattern '.env.keys'
+$ dx gitignore --pattern '.env.keys'
 $ git check-ignore -v .env.keys
 ```
 {: copy="git init -q
 touch .env.keys
-dotenvx gitignore --pattern '.env.keys'
+dx gitignore --pattern '.env.keys'
 git check-ignore -v .env.keys"}

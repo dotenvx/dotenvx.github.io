@@ -56,7 +56,7 @@ redacted = true
 ```
 
 ```console
-$ dotenvx run -- agent -p --force 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --output-format text
+$ dx run -- agent -p --force 'Run `dx get HELLO` and echo back just Hello VALUE' --output-format text
 Hello [REDACTED]
 ```
-{: copy="dotenvx run -- agent -p --force 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --output-format text"}
+{: copy="dx run -- agent -p --force 'Run `dx get HELLO` and echo back just Hello VALUE' --output-format text"}

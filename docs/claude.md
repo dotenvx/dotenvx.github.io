@@ -56,7 +56,7 @@ redacted = true
 ```
 
 ```console
-$ dotenvx run -- claude -p 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --dangerously-skip-permissions
+$ dx run -- claude -p 'Run `dx get HELLO` and echo back just Hello VALUE' --dangerously-skip-permissions
 Hello [REDACTED]
 ```
-{: copy="dotenvx run -- claude -p 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --dangerously-skip-permissions"}
+{: copy="dx run -- claude -p 'Run `dx get HELLO` and echo back just Hello VALUE' --dangerously-skip-permissions"}

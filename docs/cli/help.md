@@ -17,13 +17,13 @@ command: dotenvx --help
 Display the available commands for your build:
 
 ```console
-$ dotenvx --help
+$ dx --help
 ```
-{: copy="dotenvx --help"}
+{: copy="dx --help"}
 
 Display help for a specific command:
 
 ```console
-$ dotenvx run --help
+$ dx run --help
 ```
-{: copy="dotenvx run --help"}
+{: copy="dx run --help"}

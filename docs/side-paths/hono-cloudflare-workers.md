@@ -46,7 +46,7 @@ Update your dev script:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run --strict -- wrangler dev"
+    "dev": "dx run --strict -- wrangler dev"
   }
 }
 ```

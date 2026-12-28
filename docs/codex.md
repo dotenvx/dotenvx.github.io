@@ -56,7 +56,7 @@ redacted = true
 ```
 
 ```console
-$ dotenvx run -- codex exec 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --skip-git-repo-check
+$ dx run -- codex exec 'Run `dx get HELLO` and echo back just Hello VALUE' --skip-git-repo-check
 Hello [REDACTED]
 ```
-{: copy="dotenvx run -- codex exec 'Run `dotenvx get HELLO` and echo back just Hello VALUE' --skip-git-repo-check"}
+{: copy="dx run -- codex exec 'Run `dx get HELLO` and echo back just Hello VALUE' --skip-git-repo-check"}

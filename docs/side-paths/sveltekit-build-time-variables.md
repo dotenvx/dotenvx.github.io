@@ -25,7 +25,7 @@ Keep the same $app/env/private import. Update the build script to decrypt .env.p
 ```json
 {
   "scripts": {
-    "build": "dotenvx run -f .env.production --strict -- vite build"
+    "build": "dx run -f .env.production --strict -- vite build"
   }
 }
 ```

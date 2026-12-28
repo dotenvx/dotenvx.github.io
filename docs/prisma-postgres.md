@@ -56,9 +56,9 @@ If you already have a database, [copy its direct connection string](https://www.
 Encrypt the file. The `--custody env-keys` flag stores the private key in `.env.keys`.
 
 ```console
-$ dotenvx encrypt --custody env-keys
+$ dx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt --custody env-keys"}
+{: copy="dx encrypt --custody env-keys"}
 
 The connection string and the claim link are now ciphertext. Ciphertext below is abbreviated.
 
@@ -97,11 +97,11 @@ console.log(`Hello Prisma Postgres at ${now}`)
 Run it. Dotenvx decrypts `DATABASE_URL` and passes it to the process.
 
 ```console
-$ dotenvx run -- node index.mjs
+$ dx run -- node index.mjs
 ⟐ injected env (3) from .env (02D E42) — private key stored in .env.keys
 Hello Prisma Postgres at 2026-12-09 11:51:33.492148+00
 ```
-{: copy="dotenvx run -- node index.mjs"}
+{: copy="dx run -- node index.mjs"}
 
 Other clients that read `DATABASE_URL`, such as `pg`, run the same way.
 
@@ -110,10 +110,10 @@ Other clients that read `DATABASE_URL`, such as `pg`, run the same way.
 A database from `create-db` is temporary. The command prints the date on which it is deleted unless you claim it. Print the claim link and open it in your browser.
 
 ```console
-$ dotenvx get CLAIM_URL
+$ dx get CLAIM_URL
 https://create-db.prisma.io/claim?projectID=proj_...
 ```
-{: copy="dotenvx get CLAIM_URL"}
+{: copy="dx get CLAIM_URL"}
 
 ## Commit
 
@@ -134,21 +134,21 @@ Store `.env.keys` somewhere safe like [1Password](/docs/1password/) or [Armor](/
 
 ## Production
 
-Give production its own database and its own file. Copy the direct connection string of your production database from the Prisma Console and write it with `dotenvx set`, which encrypts the value before it reaches the file.
+Give production its own database and its own file. Copy the direct connection string of your production database from the Prisma Console and write it with `dx set`, which encrypts the value before it reaches the file.
 
 ```console
-$ dotenvx set DATABASE_URL "postgres://USER:PASSWORD@db.prisma.io:5432/postgres?sslmode=require" -f .env.production --custody env-keys
+$ dx set DATABASE_URL "postgres://USER:PASSWORD@db.prisma.io:5432/postgres?sslmode=require" -f .env.production --custody env-keys
 ```
-{: .design-codeblock--nowrap copy="dotenvx set DATABASE_URL \"postgres://USER:PASSWORD@db.prisma.io:5432/postgres?sslmode=require\" -f .env.production --custody env-keys"}
+{: .design-codeblock--nowrap copy="dx set DATABASE_URL \"postgres://USER:PASSWORD@db.prisma.io:5432/postgres?sslmode=require\" -f .env.production --custody env-keys"}
 
 `.env.production` gets its own key pair, so the key for `.env` cannot decrypt production. Check the connection, then commit the file.
 
 ```console
-$ dotenvx run -f .env.production -- node index.mjs
+$ dx run -f .env.production -- node index.mjs
 $ git add -f .env.production
 $ git commit -m "encrypt prisma postgres production env"
 ```
-{: copy="dotenvx run -f .env.production -- node index.mjs
+{: copy="dx run -f .env.production -- node index.mjs
 git add -f .env.production
 git commit -m \"encrypt prisma postgres production env\""}
 
@@ -157,19 +157,19 @@ git commit -m \"encrypt prisma postgres production env\""}
 Set `DOTENV_PRIVATE_KEY_PRODUCTION` on your host and start your app with `--strict`, to stop the boot if a key is missing:
 
 ```console
-$ dotenvx run -f .env.production --strict -- node index.mjs
+$ dx run -f .env.production --strict -- node index.mjs
 ```
-{: copy="dotenvx run -f .env.production --strict -- node index.mjs"}
+{: copy="dx run -f .env.production --strict -- node index.mjs"}
 
 See the [platform guides](/docs/guides/#platforms) for where each host keeps the private key.
 
 ## Refresh credentials
 
-Run `dotenvx set` again after you generate a new connection string in the Prisma Console.
+Run `dx set` again after you generate a new connection string in the Prisma Console.
 
 ```console
-$ dotenvx set DATABASE_URL "postgres://USER:NEW_PASSWORD@db.prisma.io:5432/postgres?sslmode=require" -f .env.production
+$ dx set DATABASE_URL "postgres://USER:NEW_PASSWORD@db.prisma.io:5432/postgres?sslmode=require" -f .env.production
 ```
-{: .design-codeblock--nowrap copy="dotenvx set DATABASE_URL \"postgres://USER:NEW_PASSWORD@db.prisma.io:5432/postgres?sslmode=require\" -f .env.production"}
+{: .design-codeblock--nowrap copy="dx set DATABASE_URL \"postgres://USER:NEW_PASSWORD@db.prisma.io:5432/postgres?sslmode=require\" -f .env.production"}
 
-`dotenvx set` reuses the existing key in `.env.keys`, so your deployed private keys keep working.
+`dx set` reuses the existing key in `.env.keys`, so your deployed private keys keep working.

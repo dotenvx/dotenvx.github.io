@@ -21,10 +21,10 @@ Keep the encrypted `.env` in your project. Keep the private key in `.env.keys`.
 Encrypt your `.env` with `--custody env-keys`:
 
 ```console
-$ dotenvx encrypt --custody env-keys
+$ dx encrypt --custody env-keys
 ◈ encrypted .env (02F 50C) — private key stored in .env.keys
 ```
-{: copy="dotenvx encrypt --custody env-keys"}
+{: copy="dx encrypt --custody env-keys"}
 
 Dotenvx saves the private key in `.env.keys`, next to your encrypted `.env`. Without the flag, Dotenvx uses your [OS keyring](/docs/custody/keyring/) and falls back to `.env.keys` when no keyring is available, such as in CI.
 
@@ -35,9 +35,9 @@ Add `.env.keys` to `.gitignore`. Commit `.env`, but keep `.env.keys` private and
 Dotenvx reads `.env.keys` automatically.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 Replace `node index.js` with your app's command.
 
@@ -46,10 +46,10 @@ Replace `node index.js` with your app's command.
 For `.env.production`, use:
 
 ```console
-$ dotenvx encrypt -f .env.production --custody env-keys
-$ dotenvx run -f .env.production -- node index.js
+$ dx encrypt -f .env.production --custody env-keys
+$ dx run -f .env.production -- node index.js
 ```
-{: copy="dotenvx encrypt -f .env.production --custody env-keys
-dotenvx run -f .env.production -- node index.js"}
+{: copy="dx encrypt -f .env.production --custody env-keys
+dx run -f .env.production -- node index.js"}
 
 The key is named `DOTENV_PRIVATE_KEY_PRODUCTION`. See the [file format](/docs/env-keys-file/) for more.

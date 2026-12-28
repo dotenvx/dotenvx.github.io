@@ -21,17 +21,17 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 ```
 
 ```console
-$ dotenvx run --strict -- cargo run
+$ dx run --strict -- cargo run
 Hello Secret
 ```
-{: copy="dotenvx run --strict -- cargo run"}
+{: copy="dx run --strict -- cargo run"}
 
 For production, install the CLI on the host and wrap your compiled binary:
 
 ```console
-$ dotenvx run -f .env.production --strict -- ./hello-rust
+$ dx run -f .env.production --strict -- ./hello-rust
 Hello Production
 ```
-{: copy="dotenvx run -f .env.production --strict -- ./hello-rust"}
+{: copy="dx run -f .env.production --strict -- ./hello-rust"}
 
 This uses the CLI's key resolution. The Rust code only reads the resulting environment; it does not call dotenvx_official::load. See [CLI run](/docs/cli/run/) for its options.

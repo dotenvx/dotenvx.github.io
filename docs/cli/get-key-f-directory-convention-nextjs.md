@@ -26,8 +26,8 @@ The directory becomes the base for every file in the convention:
 ```console
 $ cd apps/web
 
-$ dotenvx get HELLO -f ../.. --convention=nextjs
+$ dx get HELLO -f ../.. --convention=nextjs
 development local
 ```
 {: copy="cd apps/web
-dotenvx get HELLO -f ../.. --convention=nextjs"}
+dx get HELLO -f ../.. --convention=nextjs"}

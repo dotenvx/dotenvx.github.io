@@ -24,15 +24,15 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets in cron jobs with `dotenvx run`.
+Then inject your encrypted secrets in cron jobs with `dx run`.
 
 ```crontab
 # run every day at 8am
-0 8 * * * dotenvx run -- /path/to/myscript.sh
+0 8 * * * dx run -- /path/to/myscript.sh
 ```

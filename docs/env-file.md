@@ -204,9 +204,9 @@ More recently, dotenvx pioneered encryption support for .env files. Built by the
 Already using .env? Encrypt it without changing how your app reads configuration.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 Load the encrypted file with Dotenvx at runtime. Your app still reads its configuration from environment variables.
 

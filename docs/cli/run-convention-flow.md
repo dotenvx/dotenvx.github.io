@@ -27,7 +27,7 @@ $ echo "HELLO=local" > .env.local
 $ echo "HELLO=env" > .env
 $ echo "console.log('Hello ' + process.env.HELLO)" > index.js
 
-$ NODE_ENV=development dotenvx run --convention=flow -- node index.js
+$ NODE_ENV=development dx run --convention=flow -- node index.js
 ⟐ injected env (1) from .env.development.local, .env.development, .env.local, .env
 Hello development local
 ```
@@ -36,24 +36,24 @@ echo \"HELLO=development\" > .env.development
 echo \"HELLO=local\" > .env.local
 echo \"HELLO=env\" > .env
 echo \"console.log('Hello ' + process.env.HELLO)\" > index.js
-NODE_ENV=development dotenvx run --convention=flow -- node index.js"}
+NODE_ENV=development dx run --convention=flow -- node index.js"}
 
 You can also set `DOTENV_CONFIG_CONVENTION=flow`.
 
 ```console
-$ NODE_ENV=development DOTENV_CONFIG_CONVENTION=flow dotenvx run -- node index.js
+$ NODE_ENV=development DOTENV_CONFIG_CONVENTION=flow dx run -- node index.js
 ⟐ injected env (1) from .env.development.local, .env.development, .env.local, .env
 Hello development local
 ```
-{: copy="NODE_ENV=development DOTENV_CONFIG_CONVENTION=flow dotenvx run -- node index.js"}
+{: copy="NODE_ENV=development DOTENV_CONFIG_CONVENTION=flow dx run -- node index.js"}
 
 [dotenv-flow env load order](https://www.npmjs.com/package/dotenv-flow)
 
 Further, we recommend using `DOTENV_ENV` over `NODE_ENV` – as dotenvx works everywhere, not just node.
 
 ```console
-$ DOTENV_ENV=development dotenvx run --convention=flow -- node index.js
+$ DOTENV_ENV=development dx run --convention=flow -- node index.js
 ⟐ injected env (1) from .env.development.local, .env.development, .env.local, .env
 Hello development local
 ```
-{: copy="DOTENV_ENV=development dotenvx run --convention=flow -- node index.js"}
+{: copy="DOTENV_ENV=development dx run --convention=flow -- node index.js"}

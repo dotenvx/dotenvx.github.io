@@ -74,9 +74,9 @@ HELLO="Secret"
 Run this in the directory containing the file:
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 Dotenvx replaces the values with ciphertext and adds the public key.
 
@@ -86,9 +86,9 @@ Dotenvx replaces the values with ciphertext and adds the public key.
 Set a new value without decrypting the whole file:
 
 ```console
-$ dotenvx set HELLO "Updated secret"
+$ dx set HELLO "Updated secret"
 ```
-{: copy="dotenvx set HELLO \"Updated secret\""}
+{: copy="dx set HELLO \"Updated secret\""}
 
 Dotenvx encrypts the new value using the file's public key.
 
@@ -116,9 +116,9 @@ console.log(process.env.HELLO)
 ```
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 With the matching private key available, the app prints `Secret`. Decryption happens at runtime; the .env file stays encrypted.
 
@@ -130,13 +130,13 @@ Locally, dotenvx can read the private key from `.env.keys`. In deployment, suppl
 Use a separate encrypted file and key pair for each environment.
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dx encrypt -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dx encrypt -f .env.production"}
 
 `.env.production` uses `DOTENV_PUBLIC_KEY_PRODUCTION` and `DOTENV_PRIVATE_KEY_PRODUCTION`.
 
 ```console
-$ dotenvx run -f .env.production -- node index.js
+$ dx run -f .env.production -- node index.js
 ```
-{: copy="dotenvx run -f .env.production -- node index.js"}
+{: copy="dx run -f .env.production -- node index.js"}

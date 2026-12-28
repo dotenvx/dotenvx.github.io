@@ -101,9 +101,9 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run --strict -- react-router dev",
+    "dev": "dx run --strict -- react-router dev",
     "build": "react-router build",
-    "start": "dotenvx run -f .env.production --strict -- react-router-serve ./build/server/index.js"
+    "start": "dx run -f .env.production --strict -- react-router-serve ./build/server/index.js"
   }
 }
 ```

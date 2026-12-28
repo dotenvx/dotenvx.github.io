@@ -96,7 +96,7 @@ Update the dev script in your existing package.json:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- wrangler dev"
+    "dev": "dx run -- wrangler dev"
   }
 }
 ```
@@ -202,8 +202,8 @@ Add the deploy script to your existing package.json, keeping the dev script from
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- wrangler dev",
-    "deploy": "bash -c 'dotenvx_secrets=\"$(dotenvx get -f .env.production --strict)\" && wrangler deploy --secrets-file <(printf \"%s\" \"$dotenvx_secrets\")'"
+    "dev": "dx run -- wrangler dev",
+    "deploy": "bash -c 'dotenvx_secrets=\"$(dx get -f .env.production --strict)\" && wrangler deploy --secrets-file <(printf \"%s\" \"$dotenvx_secrets\")'"
   }
 }
 ```

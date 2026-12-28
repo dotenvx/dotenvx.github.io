@@ -37,12 +37,12 @@ See [Encryption Formats](/docs/encryption-formats/) for the complete [Classic](/
 
 ## Generating
 
-It's auto-generated when running [`dotenvx set KEY value`](/docs/cli/set).
+It's auto-generated when running [`dx set KEY value`](/docs/cli/set).
 
 ```console
-$ dotenvx set HELLO World
+$ dx set HELLO World
 ```
-{: copy="dotenvx set HELLO World"}
+{: copy="dx set HELLO World"}
 
 Do not commit `.env.keys` to source code. Keep them somewhere safe like 1Password or [Armor ⛨](/armor).
 

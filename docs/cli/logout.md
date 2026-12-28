@@ -13,33 +13,33 @@ options:
 Log out of Dotenvx.
 
 ```console
-$ dotenvx logout
+$ dx logout
 ```
-{: copy="dotenvx logout"}
+{: copy="dx logout"}
 
 ## --hostname
 
 Sign out of the service you used for login. Replace the example URL with that service URL.
 
 ```console
-$ dotenvx logout --hostname https://armor.example.com
+$ dx logout --hostname https://armor.example.com
 ```
-{: copy="dotenvx logout --hostname https://armor.example.com"}
+{: copy="dx logout --hostname https://armor.example.com"}
 
 ## Check for a saved token
 
-After signing out, run token with stdout redirected. With no saved token, RC8 exits with status 1 and suggests running dotenvx login.
+After signing out, run token with stdout redirected. With no saved token, RC8 exits with status 1 and suggests running dx login.
 
 ```console
-$ dotenvx token > /dev/null
+$ dx token > /dev/null
 ```
-{: copy="dotenvx token > /dev/null"}
+{: copy="dx token > /dev/null"}
 
 ## Global logging options
 
 The global flags -v (--verbose), -d (--debug), and -l (--log-level) control diagnostics. The log levels are error, warn, info, verbose, and debug. This displays the options for logout.
 
 ```console
-$ dotenvx logout --help
+$ dx logout --help
 ```
-{: copy="dotenvx logout --help"}
+{: copy="dx logout --help"}

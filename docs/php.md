@@ -25,13 +25,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 
 ```php
@@ -41,6 +41,6 @@ echo "Hello {$_SERVER['HELLO']}\n";
 ```
 
 ```console
-$ dotenvx run -- php index.php
+$ dx run -- php index.php
 ```
-{: copy="dotenvx run -- php index.php"}
+{: copy="dx run -- php index.php"}

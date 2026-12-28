@@ -18,9 +18,9 @@ Add 1Password to your Dotenvx installation.
 {% include v3-requirement.md %}
 
 ```console
-$ dotenvx custom --add 1password
+$ dx custom --add 1password
 ```
-{: copy="dotenvx custom --add 1password"}
+{: copy="dx custom --add 1password"}
 
 Set up [1Password CLI](https://developer.1password.com/docs/cli/get-started/) (op version 2).
 
@@ -37,9 +37,9 @@ Sign in on each machine that needs access.
 From the project directory containing your .env file, encrypt with `--custody 1password`.
 
 ```console
-$ dotenvx encrypt --custody 1password
+$ dx encrypt --custody 1password
 ```
-{: copy="dotenvx encrypt --custody 1password"}
+{: copy="dx encrypt --custody 1password"}
 
 Dotenvx encrypts your .env file and stores the private key in 1Password. Commit the encrypted .env file with your code.
 
@@ -52,9 +52,9 @@ Already using .env.keys? Follow the [1Password migration guide](/docs/cli/1passw
 When you run your app, Dotenvx reads the private key through the signed-in 1Password CLI and loads your decrypted environment variables.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 Run from the same project directory. Replace node index.js with your app’s start command.
 

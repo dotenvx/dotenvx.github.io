@@ -14,8 +14,8 @@ The main guide reads HELLO at request time. If your app needs values during the 
 ```json
 {
   "scripts": {
-    "build": "dotenvx run -f .env.production --strict -- vite build",
-    "start": "dotenvx run -f .env.production --strict -- node .output/server/index.mjs"
+    "build": "dx run -f .env.production --strict -- vite build",
+    "start": "dx run -f .env.production --strict -- node .output/server/index.mjs"
   }
 }
 ```

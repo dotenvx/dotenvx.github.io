@@ -10,9 +10,9 @@ global_options: true
 Remove the installed Dotenvx executable.
 
 ```console
-$ dotenvx uninstall
+$ dx uninstall
 ```
-{: copy="dotenvx uninstall"}
+{: copy="dx uninstall"}
 
 ## Check which executable is on your PATH
 
@@ -28,6 +28,6 @@ $ command -v dotenvx
 The global flags -v (--verbose), -d (--debug), and -l (--log-level) control diagnostics. The log levels are error, warn, info, verbose, and debug. To request verbose diagnostics while removing the executable, run:
 
 ```console
-$ dotenvx uninstall --log-level verbose
+$ dx uninstall --log-level verbose
 ```
-{: copy="dotenvx uninstall --log-level verbose"}
+{: copy="dx uninstall --log-level verbose"}

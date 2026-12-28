@@ -61,7 +61,7 @@ Then, in your `package.json`, modify your start script.
 ```json
 {
   "scripts": {
-    "start": "dotenvx run -- pm2-runtime start ecosystem.config.js --env production"
+    "start": "dx run -- pm2-runtime start ecosystem.config.js --env production"
   },
   "dependencies": {
     "@dotenvx/dotenvx": "^3.0.0",
@@ -103,7 +103,7 @@ Modify your start script to load your `.env.production` file.
 ```json
 {
   "scripts": {
-    "start": "dotenvx run -f .env.production -- pm2-runtime start ecosystem.config.js --env production"
+    "start": "dx run -f .env.production -- pm2-runtime start ecosystem.config.js --env production"
   },
   ...
 }

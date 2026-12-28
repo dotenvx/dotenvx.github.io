@@ -41,7 +41,7 @@ $ echo "HELLO=op://Personal/hello/password" > .env
 Run your command with the secret resolved from 1Password.
 
 ```console
-$ dotenvx run -- sh -c 'echo Hello $HELLO'
+$ dx run -- sh -c 'echo Hello $HELLO'
 Hello World
 ```
-{: copy="dotenvx run -- sh -c 'echo Hello $HELLO'"}
+{: copy="dx run -- sh -c 'echo Hello $HELLO'"}

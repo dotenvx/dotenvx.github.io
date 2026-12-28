@@ -18,9 +18,9 @@ Add Bitwarden to your Dotenvx installation.
 {% include v3-requirement.md %}
 
 ```console
-$ dotenvx custom --add bitwarden
+$ dx custom --add bitwarden
 ```
-{: copy="dotenvx custom --add bitwarden"}
+{: copy="dx custom --add bitwarden"}
 
 Install the [Bitwarden CLI](https://bitwarden.com/help/cli/) (`bw`).
 
@@ -42,9 +42,9 @@ Sign in on each machine that needs access.
 From the project directory containing your .env file, encrypt with `--custody bitwarden`.
 
 ```console
-$ dotenvx encrypt --custody bitwarden
+$ dx encrypt --custody bitwarden
 ```
-{: copy="dotenvx encrypt --custody bitwarden"}
+{: copy="dx encrypt --custody bitwarden"}
 
 Dotenvx prompts to unlock your vault if needed, encrypts your .env file, and stores the private key in Bitwarden. Commit the encrypted .env file with your code.
 
@@ -57,9 +57,9 @@ Already using .env.keys? Follow the [Bitwarden migration guide](/docs/cli/bitwar
 When you run your app, Dotenvx reads the private key through `bw` and loads your decrypted environment variables.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 For noninteractive use, provide an unlocked `BW_SESSION`. Replace node index.js with your app’s start command.
 

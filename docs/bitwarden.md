@@ -43,7 +43,7 @@ The reference format is `bw://<item>/<field>`. Use an item name or ID with the `
 Run your command with the secret resolved from Bitwarden. If the vault is locked, Bitwarden prompts you to unlock it.
 
 ```console
-$ dotenvx run -- sh -c 'echo Password loaded: ${PASSWORD:+yes}'
+$ dx run -- sh -c 'echo Password loaded: ${PASSWORD:+yes}'
 Password loaded: yes
 ```
-{: copy="dotenvx run -- sh -c 'echo Password loaded: ${PASSWORD:+yes\}'"}
+{: copy="dx run -- sh -c 'echo Password loaded: ${PASSWORD:+yes\}'"}

@@ -14,7 +14,7 @@ For a static site, decrypt your production file while generating pages:
 ```json
 {
   "scripts": {
-    "generate": "dotenvx run -f .env.production --strict -- nuxt generate"
+    "generate": "dx run -f .env.production --strict -- nuxt generate"
   }
 }
 ```

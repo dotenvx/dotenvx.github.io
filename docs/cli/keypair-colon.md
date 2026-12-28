@@ -22,9 +22,9 @@ crumbs:
 $ echo "HELLO=World" > .env
 $ dotenx encrypt
 
-$ dotenvx keypair --format colon
+$ dx keypair --format colon
 DOTENV_PUBLIC_KEY:<publicKey> DOTENV_PRIVATE_KEY:<privateKey>
 ```
 {: copy="echo \"HELLO=World\" > .env
 dotenx encrypt
-dotenvx keypair --format colon"}
+dx keypair --format colon"}

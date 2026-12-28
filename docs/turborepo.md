@@ -17,9 +17,9 @@ search_boost: 35
 Keep the environment file beside the workspace that uses it and encrypt it.
 
 ```console
-$ dotenvx encrypt -f apps/web/.env
+$ dx encrypt -f apps/web/.env
 ```
-{: copy="dotenvx encrypt -f apps/web/.env"}
+{: copy="dx encrypt -f apps/web/.env"}
 
 Commit `apps/web/.env`, but never commit `apps/web/.env.keys`.
 
@@ -28,9 +28,9 @@ Commit `apps/web/.env`, but never commit `apps/web/.env.keys`.
 Point `-f` at the workspace directory and run Turbo through dotenvx.
 
 ```console
-$ dotenvx run -f apps/web -- npx turbo dev --filter=web
+$ dx run -f apps/web -- npx turbo dev --filter=web
 ```
-{: copy="dotenvx run -f apps/web -- npx turbo dev --filter=web"}
+{: copy="dx run -f apps/web -- npx turbo dev --filter=web"}
 
 Dotenvx resolves `apps/web/.env`, decrypts it, and injects its values into the Turbo process.
 
@@ -41,7 +41,7 @@ Keep the same command in the root package scripts if the team runs it frequently
 ```json
 {
   "scripts": {
-    "dev:web": "dotenvx run -f apps/web -- turbo dev --filter=web"
+    "dev:web": "dx run -f apps/web -- turbo dev --filter=web"
   }
 }
 ```

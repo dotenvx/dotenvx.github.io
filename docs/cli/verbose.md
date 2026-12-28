@@ -17,8 +17,8 @@ redirect_from:
 Show loading details on stderr.
 
 ```console
-$ dotenvx --verbose run -- node index.js
+$ dx --verbose run -- node index.js
 ```
-{: copy="dotenvx --verbose run -- node index.js"}
+{: copy="dx --verbose run -- node index.js"}
 
 The -v alias is equivalent. Diagnostics omit secret values. This option applies to every command.

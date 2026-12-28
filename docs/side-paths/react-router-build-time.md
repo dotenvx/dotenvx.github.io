@@ -14,8 +14,8 @@ The main guide reads HELLO at request time. If your app needs values during the 
 ```json
 {
   "scripts": {
-    "build": "dotenvx run -f .env.production --strict -- react-router build",
-    "start": "dotenvx run -f .env.production --strict -- react-router-serve ./build/server/index.js"
+    "build": "dx run -f .env.production --strict -- react-router build",
+    "start": "dx run -f .env.production --strict -- react-router-serve ./build/server/index.js"
   }
 }
 ```

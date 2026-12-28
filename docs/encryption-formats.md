@@ -325,8 +325,8 @@ Previously committed ciphertext remains protected by its original algorithm.
 Select the algorithm with `--algo` when `encrypt` or `set` creates a new keypair:
 
 ```console
-$ dotenvx encrypt --algo mlkem768
+$ dx encrypt --algo mlkem768
 ```
-{: copy="dotenvx encrypt --algo mlkem768"}
+{: copy="dx encrypt --algo mlkem768"}
 
 `--algo` selects the cryptography, while `--format 3` selects the representation. ML-KEM supports format 3 only. After that, `encrypt`, `set`, `get`, and `run` follow the algorithm declared by the public key or ciphertext, so no flag is needed. `--algo` does not convert an already encrypted file. See [encrypt --algo](/docs/cli/encrypt/#algo).

@@ -28,16 +28,16 @@ global_options: true
 Run once to protect existing and future repositories on this machine:
 
 ```console
-$ dotenvx protect
+$ dx protect
 ⛉ protection: full (.env*, .env.keys*)
 ```
-{: copy="dotenvx protect"}
+{: copy="dx protect"}
 
 That's it! Attempts to add unencrypted .env secrets to a commit by you (or your coding agent) will be blocked. It even works if your coding agent attempts git add -f.
 
 {% include components/design-video.html mp4="https://github.com/user-attachments/assets/da8da6ec-7acb-4d37-8283-7bf3e7856ac3" hide_title=true %}
 
-Watch dotenvx protect in action above.
+Watch dx protect in action above.
 
 Under the hood, this uses a Git filter to check env files before they're staged, letting encrypted files through unchanged. It's installed globally for your Git user, so it works across existing and future repositories on this machine.
 
@@ -59,7 +59,7 @@ Under the hood, this uses a Git filter to check env files before they're staged,
     <span class="design-list-meta">Yes</span>
   </li>
   <li>
-    <span class="design-list-label">Can I check <strong>Docker builds</strong> with dotenvx protect --docker?</span>
+    <span class="design-list-label">Can I check <strong>Docker builds</strong> with dx protect --docker?</span>
     <span class="design-list-meta">Yes</span>
   </li>
 {% endcapture %}
@@ -86,10 +86,10 @@ From an empty test directory, create a dummy plaintext env file. The check exits
 
 ```console
 $ echo DEMO=sample > .env
-$ dotenvx protect --docker
+$ dx protect --docker
 ```
 {: copy="echo DEMO=sample > .env
-dotenvx protect --docker"}
+dx protect --docker"}
 
 ## Exclude a file from the build context
 
@@ -97,10 +97,10 @@ In the same test directory, add the filename to .dockerignore and repeat the che
 
 ```console
 $ echo .env >> .dockerignore
-$ dotenvx protect --docker
+$ dx protect --docker
 ```
 {: copy="echo .env >> .dockerignore
-dotenvx protect --docker"}
+dx protect --docker"}
 
 ## Check a specific directory
 
@@ -109,8 +109,8 @@ Pass the directory after --docker. From an empty parent directory, this checks t
 ```console
 $ mkdir -p app
 $ echo DEMO=sample > app/.env
-$ dotenvx protect --docker app
+$ dx protect --docker app
 ```
 {: copy="mkdir -p app
 echo DEMO=sample > app/.env
-dotenvx protect --docker app"}
+dx protect --docker app"}

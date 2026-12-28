@@ -34,42 +34,42 @@ options:
 ---
 
 ```console
-$ dotenvx ls
+$ dx ls
 ├─ .env.production
 ├─ .env
 └─ apps
    └─ backend
       └─ .env
 ```
-{: copy="dotenvx ls"}
+{: copy="dx ls"}
 
 Pass a directory to list `.env` files under that path.
 
 ```console
-$ dotenvx ls apps/backend
+$ dx ls apps/backend
 └─ .env
 ```
-{: copy="dotenvx ls apps/backend"}
+{: copy="dx ls apps/backend"}
 
 ## JSON output
 
 Use `--json` to print matching `.env` files as a JSON array of absolute filepaths.
 
 ```console
-$ dotenvx ls --json
+$ dx ls --json
 [
   "/path/to/project/.env",
   "/path/to/project/apps/backend/.env"
 ]
 ```
-{: copy="dotenvx ls --json"}
+{: copy="dx ls --json"}
 
 Progress and summary details are written to stderr, so stdout can be safely piped to another command or file.
 
 ```console
-$ dotenvx ls --json > dotenv-files.json
+$ dx ls --json > dotenv-files.json
 ```
-{: copy="dotenvx ls --json > dotenv-files.json"}
+{: copy="dx ls --json > dotenv-files.json"}
 
 ## Search a directory
 
@@ -78,35 +78,35 @@ Start in an empty directory. Pass the project directory to search its subdirecto
 ```console
 $ mkdir -p demo/backend
 $ touch demo/.env.local demo/backend/.env.production
-$ dotenvx ls demo
+$ dx ls demo
 ```
 {: copy="mkdir -p demo/backend
 touch demo/.env.local demo/backend/.env.production
-dotenvx ls demo"}
+dx ls demo"}
 
 ## --file (-f)
 
 Quote a pattern to let Dotenvx match it. This selects production files in the demo tree.
 
 ```console
-$ dotenvx ls demo -f '.env.production'
+$ dx ls demo -f '.env.production'
 ```
-{: copy="dotenvx ls demo -f '.env.production'"}
+{: copy="dx ls demo -f '.env.production'"}
 
 ## Exclude a filename (-ef)
 
 Exclude local overrides from the listing.
 
 ```console
-$ dotenvx ls demo -ef '.env.local'
+$ dx ls demo -ef '.env.local'
 ```
-{: copy="dotenvx ls demo -ef '.env.local'"}
+{: copy="dx ls demo -ef '.env.local'"}
 
 ## Read paths in a script
 
 Pipe the JSON array straight to jq. Each result is an absolute path.
 
 ```console
-$ dotenvx ls demo --json | jq -r '.[]'
+$ dx ls demo --json | jq -r '.[]'
 ```
-{: copy="dotenvx ls demo --json | jq -r '.[]'"}
+{: copy="dx ls demo --json | jq -r '.[]'"}

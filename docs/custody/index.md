@@ -24,17 +24,17 @@ options:
 ## <span id="native">Keyring</span>
 {: #keyring}
 
-By default, `dotenvx encrypt` stores a new private key in your OS keyring:
+By default, `dx encrypt` stores a new private key in your OS keyring:
 
 - macOS Keychain
 - Windows Credential Manager
 - Linux Secret Service
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ◈ encrypted .env (039 D06) — private key stored in Keychain
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 Commit the encrypted `.env` with your code. The private key stays on your machine, under your user account. Falls back to `.env.keys` when no keyring is available, such as in CI.
 
@@ -43,14 +43,14 @@ Commit the encrypted `.env` with your code. The private key stays on your machin
 ## Armor ⛨
 {: #armor}
 
-Encrypt, then run `dotenvx armor up` to keep your and your team’s private keys off device.
+Encrypt, then run `dx armor up` to keep your and your team’s private keys off device.
 
 ```console
-$ dotenvx encrypt
-$ dotenvx armor up
+$ dx encrypt
+$ dx armor up
 ```
-{: copy="dotenvx encrypt
-dotenvx armor up"}
+{: copy="dx encrypt
+dx armor up"}
 
 When you run your app with Dotenvx, it requests key access from Armor.
 
@@ -67,4 +67,4 @@ Store keys in a `.env.keys` file or a password manager your organization already
 - <span id="password-managers"></span>[1Password](/docs/custody/1password/)
 - [Bitwarden](/docs/custody/bitwarden/)
 
-Each custodian has `up` and `down` commands to move an existing key in or out, such as `dotenvx keyring up` or `dotenvx 1password up`.
+Each custodian has `up` and `down` commands to move an existing key in or out, such as `dx keyring up` or `dx 1password up`.

@@ -107,10 +107,10 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- vite dev",
+    "dev": "dx run -- vite dev",
     "build": "vite build",
-    "preview": "dotenvx run -- vite preview",
-    "start": "dotenvx run -f .env.production --strict -- node build"
+    "preview": "dx run -- vite preview",
+    "start": "dx run -f .env.production --strict -- node build"
   }
 }
 ```

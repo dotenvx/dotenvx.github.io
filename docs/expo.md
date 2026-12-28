@@ -91,11 +91,11 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "start": "dotenvx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start",
-    "android": "dotenvx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --android",
-    "ios": "dotenvx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --ios",
-    "web": "dotenvx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --web",
-    "export": "dotenvx run -e EXPO_NO_DOTENV=1 -f .env.production --strict -- expo export"
+    "start": "dx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start",
+    "android": "dx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --android",
+    "ios": "dx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --ios",
+    "web": "dx run -e EXPO_NO_DOTENV=1 -f .env --strict -- expo start --web",
+    "export": "dx run -e EXPO_NO_DOTENV=1 -f .env.production --strict -- expo export"
   }
 }
 ```

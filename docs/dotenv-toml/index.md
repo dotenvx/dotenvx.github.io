@@ -27,10 +27,10 @@ PORT = { type = "port", redacted = false }
 Dotenvx returns the values with your policies applied.
 
 ```console
-$ dotenvx get DATABASE_URL PORT
+$ dx get DATABASE_URL PORT
 {"DATABASE_URL":"[REDACTED]","PORT":"3000"}
 ```
-{: copy="dotenvx get DATABASE_URL PORT"}
+{: copy="dx get DATABASE_URL PORT"}
 
 Your agent can read the configuration requirements without access to secret values. Dotenvx validates the configuration and applies policy-based redaction to sensitive values in command output.
 
@@ -64,9 +64,9 @@ The root settings make both variables required and redacted by default. `PORT` o
 ### Encrypt
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 Dotenvx encrypts `DATABASE_URL` and leaves `PORT` readable. Keep your private key separate from Git.
 
@@ -75,17 +75,17 @@ Dotenvx encrypts `DATABASE_URL` and leaves `PORT` readable. Keep your private ke
 Dotenvx validates resolved values before running your app.
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 Replace `node index.js` with your app's command. Try `PORT=not-a-port` in `.env` to see strict validation stop startup. Change it back to `3000`.
 
 ```console
-$ PORT=not-a-port dotenvx run -- node index.js
+$ PORT=not-a-port dx run -- node index.js
 ☠ [INVALID_ENV] PORT must be a valid integer per Dotenv.toml
 ```
-{: copy="PORT=not-a-port dotenvx run -- node index.js"}
+{: copy="PORT=not-a-port dx run -- node index.js"}
 
 The app receives the real database URL. Dotenvx redacts it in matching terminal output. Commit `Dotenv.toml` alongside the encrypted `.env` file.
 
@@ -272,7 +272,7 @@ There is no default upper bound for integers. Ports have a minimum of `0` and a 
 
 ### Validation and errors
 
-`strict = true` stops `dotenvx run` on value-validation failures. The default, `strict = false`, reports warnings. CLI `--strict` also stops on loading errors.
+`strict = true` stops `dx run` on value-validation failures. The default, `strict = false`, reports warnings. CLI `--strict` also stops on loading errors.
 
 Invalid syntax or settings report `MALFORMED_DOTENVX_TOML`. Value-validation failures report `INVALID_ENV`. Storage validation through primitives reports `INVALID_STORAGE`.
 
@@ -330,7 +330,7 @@ type = "port"
 storage = "plaintext"
 ```
 
-The root `storage` setting supplies the default. Variable and file tables can override it. Run `dotenvx encrypt` to apply the storage policy to your `.env` file. At startup, `dotenvx run` validates resolved values.
+The root `storage` setting supplies the default. Variable and file tables can override it. Run `dx encrypt` to apply the storage policy to your `.env` file. At startup, `dx run` validates resolved values.
 
 Storage and redaction policies are independent. Use `redacted = true` to hide sensitive values in output. Keep private keys separate from Git.
 
@@ -351,7 +351,7 @@ Without it, a value containing `$(...)` loads as text with an `EXEC_DISABLED` wa
 
 ## Telemetry
 
-Add `telemetry = false` at the root to opt this project out of anonymous telemetry. See [`dotenvx telemetry`](/docs/cli/telemetry/).
+Add `telemetry = false` at the root to opt this project out of anonymous telemetry. See [`dx telemetry`](/docs/cli/telemetry/).
 
 ## File overrides
 
@@ -386,26 +386,26 @@ The policy format can name combinations of environment files.
 profiles.production = [".env.production", ".env"]
 ```
 
-Profiles contain exact filenames. Profile names must be nonempty and unique. Select these files from the CLI with `dotenvx run -f .env.production -f .env -- node index.js`.
+Profiles contain exact filenames. Profile names must be nonempty and unique. Select these files from the CLI with `dx run -f .env.production -f .env -- node index.js`.
 
 ## Commands
 
 Create `Dotenv.toml` in your project root, then encrypt and run your app.
 
 ```console
-$ dotenvx encrypt
-$ dotenvx run -- node index.js
+$ dx encrypt
+$ dx run -- node index.js
 ```
-{: copy="dotenvx encrypt
-dotenvx run -- node index.js"}
+{: copy="dx encrypt
+dx run -- node index.js"}
 
 Use `-f` to select a specific environment file and apply its [file overrides](/docs/dotenv-toml/#file-overrides).
 
 ```console
-$ dotenvx encrypt -f .env.production
-$ dotenvx run -f .env.production -- node index.js
+$ dx encrypt -f .env.production
+$ dx run -f .env.production -- node index.js
 ```
-{: copy="dotenvx encrypt -f .env.production
-dotenvx run -f .env.production -- node index.js"}
+{: copy="dx encrypt -f .env.production
+dx run -f .env.production -- node index.js"}
 
 Dotenvx validates resolved values before starting the command. With `strict = true`, validation failures stop startup.

@@ -17,8 +17,8 @@ redirect_from:
 Choose the diagnostic log level.
 
 ```console
-$ dotenvx --log-level warn run -- node index.js
+$ dx --log-level warn run -- node index.js
 ```
-{: copy="dotenvx --log-level warn run -- node index.js"}
+{: copy="dx --log-level warn run -- node index.js"}
 
 Accepted levels are error, warn, info, verbose, and debug. The -l alias is equivalent. This option applies to every command.

@@ -100,10 +100,10 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- astro dev",
+    "dev": "dx run -- astro dev",
     "build": "astro build",
-    "preview": "dotenvx run -- astro preview",
-    "start": "dotenvx run -f .env.production --strict -- node dist/server/entry.mjs"
+    "preview": "dx run -- astro preview",
+    "start": "dx run -f .env.production --strict -- node dist/server/entry.mjs"
   }
 }
 ```

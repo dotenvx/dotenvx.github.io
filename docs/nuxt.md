@@ -110,9 +110,9 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- nuxt dev",
+    "dev": "dx run -- nuxt dev",
     "build": "nuxt build --preset node-server",
-    "start": "dotenvx run -f .env.production --strict -- node .output/server/index.mjs"
+    "start": "dx run -f .env.production --strict -- node .output/server/index.mjs"
   }
 }
 ```

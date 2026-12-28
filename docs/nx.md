@@ -44,9 +44,9 @@ npm ls nx dotenv-expand"}
 Keep the environment file beside the Nx application and encrypt it. Replace `app` with your project's name and directory.
 
 ```console
-$ dotenvx encrypt -f apps/app/.env
+$ dx encrypt -f apps/app/.env
 ```
-{: copy="dotenvx encrypt -f apps/app/.env"}
+{: copy="dx encrypt -f apps/app/.env"}
 
 Commit `apps/app/.env` and the updated package files, but never commit `apps/app/.env.keys`.
 
@@ -87,9 +87,9 @@ Without a private key, encrypted values remain ciphertext; this setup does not f
 To let dotenvx load and decrypt a specific application's environment before Nx starts, use:
 
 ```console
-$ dotenvx run -f apps/app -- npx nx serve app
+$ dx run -f apps/app -- npx nx serve app
 ```
-{: copy="dotenvx run -f apps/app -- npx nx serve app"}
+{: copy="dx run -f apps/app -- npx nx serve app"}
 
 This alternative does not require the dependency override. Its injected values become inherited environment variables and take precedence over values Nx loads afterward.
 

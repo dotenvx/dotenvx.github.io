@@ -18,11 +18,11 @@ options:
 ---
 
 ```console
-$ dotenvx 1password --help
+$ dx 1password --help
 ```
-{: copy="dotenvx 1password --help"}
+{: copy="dx 1password --help"}
 
-Requires the 1password build feature. Add it with [dotenvx custom --add](/docs/cli/custom-add/).
+Requires the 1password build feature. Add it with [dx custom --add](/docs/cli/custom-add/).
 
 | Command | What it does |
 | --- | --- |
@@ -37,9 +37,9 @@ Requires the 1password build feature. Add it with [dotenvx custom --add](/docs/c
 Move a private key from .env.keys into the secret store.
 
 ```console
-$ dotenvx 1password up
+$ dx 1password up
 ```
-{: copy="dotenvx 1password up"}
+{: copy="dx 1password up"}
 
 ### --file (-f)
 {: #up-file}
@@ -47,9 +47,9 @@ $ dotenvx 1password up
 Move the private key for a specific encrypted env file from the local key file into 1Password. This example selects the key for .env.staging.
 
 ```console
-$ dotenvx 1password up -f .env.staging
+$ dx 1password up -f .env.staging
 ```
-{: copy="dotenvx 1password up -f .env.staging"}
+{: copy="dx 1password up -f .env.staging"}
 
 ### Select the local key file (-fk)
 {: #up-keys-file}
@@ -57,9 +57,9 @@ $ dotenvx 1password up -f .env.staging
 Read the private key from a separate local key file. Use a path outside the repository when keeping keys separate from your project.
 
 ```console
-$ dotenvx 1password up -fk ../project.keys
+$ dx 1password up -fk ../project.keys
 ```
-{: copy="dotenvx 1password up -fk ../project.keys"}
+{: copy="dx 1password up -fk ../project.keys"}
 
 ## 1password down
 {: #down}
@@ -67,19 +67,19 @@ $ dotenvx 1password up -fk ../project.keys
 Move a private key from 1Password into your OS keyring.
 
 ```console
-$ dotenvx 1password down
+$ dx 1password down
 ```
-{: copy="dotenvx 1password down"}
+{: copy="dx 1password down"}
 
 ### --file (-f)
 {: #down-file}
 
-Move the private key for a specific encrypted env file from 1Password into your OS keyring. To export it to .env.keys afterward, run [dotenvx keyring down](/docs/cli/keyring/#down). This example selects the key for .env.staging.
+Move the private key for a specific encrypted env file from 1Password into your OS keyring. To export it to .env.keys afterward, run [dx keyring down](/docs/cli/keyring/#down). This example selects the key for .env.staging.
 
 ```console
-$ dotenvx 1password down -f .env.staging
+$ dx 1password down -f .env.staging
 ```
-{: copy="dotenvx 1password down -f .env.staging"}
+{: copy="dx 1password down -f .env.staging"}
 
 ### Select the local key file (-fk)
 {: #down-keys-file}
@@ -87,9 +87,9 @@ $ dotenvx 1password down -f .env.staging
 Write the private key to a separate local key file. Use a path outside the repository when keeping keys separate from your project.
 
 ```console
-$ dotenvx 1password down -fk ../project.keys
+$ dx 1password down -fk ../project.keys
 ```
-{: copy="dotenvx 1password down -fk ../project.keys"}
+{: copy="dx 1password down -fk ../project.keys"}
 
 ## 1password list
 {: #list}
@@ -97,9 +97,9 @@ $ dotenvx 1password down -fk ../project.keys
 List stored project keys.
 
 ```console
-$ dotenvx 1password list
+$ dx 1password list
 ```
-{: copy="dotenvx 1password list"}
+{: copy="dx 1password list"}
 
 ### --pretty-print
 {: #list-pretty-print}
@@ -107,9 +107,9 @@ $ dotenvx 1password list
 Indent the JSON listing to inspect the stored project keys.
 
 ```console
-$ dotenvx 1password list --pretty-print
+$ dx 1password list --pretty-print
 ```
-{: copy="dotenvx 1password list --pretty-print"}
+{: copy="dx 1password list --pretty-print"}
 
 ## 1password show
 {: #show}
@@ -117,9 +117,9 @@ $ dotenvx 1password list --pretty-print
 Print a stored keypair.
 
 ```console
-$ dotenvx 1password show "$DOTENV_PUBLIC_KEY"
+$ dx 1password show "$DOTENV_PUBLIC_KEY"
 ```
-{: copy="dotenvx 1password show \"$DOTENV_PUBLIC_KEY\""}
+{: copy="dx 1password show \"$DOTENV_PUBLIC_KEY\""}
 
 Replace DOTENV_PUBLIC_KEY with the public key of the stored keypair. The JSON output includes its private key.
 
@@ -129,9 +129,9 @@ Replace DOTENV_PUBLIC_KEY with the public key of the stored keypair. The JSON ou
 Supply the public key of the pair you want to retrieve. Replace the example identifier with that public key. Redirecting stdout keeps the private key out of the terminal.
 
 ```console
-$ dotenvx 1password show example-public-key > /dev/null
+$ dx 1password show example-public-key > /dev/null
 ```
-{: copy="dotenvx 1password show example-public-key > /dev/null"}
+{: copy="dx 1password show example-public-key > /dev/null"}
 
 ### --pretty-print
 {: #show-pretty-print}
@@ -139,6 +139,6 @@ $ dotenvx 1password show example-public-key > /dev/null
 Request indented JSON. To inspect its field names without displaying their values, pipe the result to jq.
 
 ```console
-$ dotenvx 1password show example-public-key --pretty-print | jq -r 'keys[]'
+$ dx 1password show example-public-key --pretty-print | jq -r 'keys[]'
 ```
-{: copy="dotenvx 1password show example-public-key --pretty-print | jq -r 'keys[]'"}
+{: copy="dx 1password show example-public-key --pretty-print | jq -r 'keys[]'"}

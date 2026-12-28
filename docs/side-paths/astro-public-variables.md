@@ -39,7 +39,7 @@ Public variables are included at build time. Update your build script:
 ```json
 {
   "scripts": {
-    "build": "dotenvx run -f .env.production --strict -- astro build"
+    "build": "dx run -f .env.production --strict -- astro build"
   }
 }
 ```

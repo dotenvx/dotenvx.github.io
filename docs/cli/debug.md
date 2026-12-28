@@ -17,8 +17,8 @@ redirect_from:
 Show loading, precedence, and custody details on stderr.
 
 ```console
-$ dotenvx --debug run -- node index.js
+$ dx --debug run -- node index.js
 ```
-{: copy="dotenvx --debug run -- node index.js"}
+{: copy="dx --debug run -- node index.js"}
 
 The -d alias is equivalent. Diagnostics omit secret values and include the child executable for run. This option applies to every command.

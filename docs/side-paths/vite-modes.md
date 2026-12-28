@@ -27,7 +27,7 @@ Commit the encrypted .env.staging file and add this script:
 ```json
 {
   "scripts": {
-    "build:staging": "dotenvx run -f .env.staging -- vite build --mode staging"
+    "build:staging": "dx run -f .env.staging -- vite build --mode staging"
   }
 }
 ```

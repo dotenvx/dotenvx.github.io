@@ -31,20 +31,20 @@ Customize your Dotenvx build. Use [--add](/docs/cli/custom-add/) or [--remove](/
 Add 1Password:
 
 ```console
-$ dotenvx custom --add 1password
+$ dx custom --add 1password
 ```
-{: copy="dotenvx custom --add 1password"}
+{: copy="dx custom --add 1password"}
 
 Remove Armor:
 
 ```console
-$ dotenvx custom --remove armor
+$ dx custom --remove armor
 ```
-{: copy="dotenvx custom --remove armor"}
+{: copy="dx custom --remove armor"}
 
 Repeat --add or --remove, or pass comma-separated feature IDs, to change multiple features.
 
-`dotenvx install` still works as an alias for `dotenvx custom`.
+`dotenvx install` still works as an alias for `dx custom`.
 
 For a custom installation, choose a [version](/docs/cli/custom-version/) or [destination directory](/docs/cli/custom-directory/). See the options below for platform overrides and install requests.
 
@@ -53,87 +53,87 @@ For a custom installation, choose a [version](/docs/cli/custom-version/) or [des
 Add a control to the current installation. To add several controls, repeat --add or pass comma-separated feature IDs.
 
 ```console
-$ dotenvx custom --add 1password
+$ dx custom --add 1password
 ```
-{: copy="dotenvx custom --add 1password"}
+{: copy="dx custom --add 1password"}
 
 ## --remove
 
 Remove a feature from the current installation. This example keeps the other features and the current version.
 
 ```console
-$ dotenvx custom --remove telemetry
+$ dx custom --remove telemetry
 ```
-{: copy="dotenvx custom --remove telemetry"}
+{: copy="dx custom --remove telemetry"}
 
 ## Add and remove controls together
 
 Use both flags in one request. This adds 1Password and removes telemetry from the resulting installation.
 
 ```console
-$ dotenvx custom --add 1password --remove telemetry
+$ dx custom --add 1password --remove telemetry
 ```
-{: copy="dotenvx custom --add 1password --remove telemetry"}
+{: copy="dx custom --add 1password --remove telemetry"}
 
 ## --version
 
 Pin the version to install. Here 3.0.0 is written to a separate directory.
 
 ```console
-$ dotenvx custom --version 3.0.0 --directory ./bin
+$ dx custom --version 3.0.0 --directory ./bin
 ```
-{: copy="dotenvx custom --version 3.0.0 --directory ./bin"}
+{: copy="dx custom --version 3.0.0 --directory ./bin"}
 
 ## --directory
 
 Choose where to write the executable. The default destination is alongside the running executable.
 
 ```console
-$ dotenvx custom --directory ./bin
+$ dx custom --directory ./bin
 ```
-{: copy="dotenvx custom --directory ./bin"}
+{: copy="dx custom --directory ./bin"}
 
 ## --os
 
 Choose the target operating system. When the target differs from your host, supply a separate destination directory.
 
 ```console
-$ dotenvx custom --os linux --directory ./bin/linux
+$ dx custom --os linux --directory ./bin/linux
 ```
-{: copy="dotenvx custom --os linux --directory ./bin/linux"}
+{: copy="dx custom --os linux --directory ./bin/linux"}
 
 ## --arch
 
 Choose the target architecture. Specify the operating system as well when preparing an installation for a particular machine.
 
 ```console
-$ dotenvx custom --os darwin --arch arm64 --directory ./bin/darwin-arm64
+$ dx custom --os darwin --arch arm64 --directory ./bin/darwin-arm64
 ```
-{: copy="dotenvx custom --os darwin --arch arm64 --directory ./bin/darwin-arm64"}
+{: copy="dx custom --os darwin --arch arm64 --directory ./bin/darwin-arm64"}
 
 ## --id
 
 Resume an existing install request. Replace ins_YOUR_REQUEST_ID with its ID. The request already specifies the features, version, and platform.
 
 ```console
-$ dotenvx custom --id ins_YOUR_REQUEST_ID --directory ./bin
+$ dx custom --id ins_YOUR_REQUEST_ID --directory ./bin
 ```
-{: copy="dotenvx custom --id ins_YOUR_REQUEST_ID --directory ./bin"}
+{: copy="dx custom --id ins_YOUR_REQUEST_ID --directory ./bin"}
 
 ## --hostname
 
 Point the installer at your install service. Replace the example URL with the address of your service.
 
 ```console
-$ dotenvx custom --hostname https://armor.example.com --directory ./bin
+$ dx custom --hostname https://armor.example.com --directory ./bin
 ```
-{: copy="dotenvx custom --hostname https://armor.example.com --directory ./bin"}
+{: copy="dx custom --hostname https://armor.example.com --directory ./bin"}
 
 ## Global logging options
 
 Use -v (--verbose), -d (--debug), or -l (--log-level) to control diagnostics. The available levels are error, warn, info, verbose, and debug. This example shows how to request verbose diagnostics for this install.
 
 ```console
-$ dotenvx custom --log-level verbose --directory ./bin
+$ dx custom --log-level verbose --directory ./bin
 ```
-{: copy="dotenvx custom --log-level verbose --directory ./bin"}
+{: copy="dx custom --log-level verbose --directory ./bin"}

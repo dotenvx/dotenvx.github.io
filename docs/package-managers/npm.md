@@ -51,10 +51,10 @@ Preload Astro scripts with dotenvx. This injects environment variables ahead of 
 ```json
 ...
 "scripts": {
-  "dev": "dotenvx run -- astro dev",
-  "start": "dotenvx run -- astro dev",
-  "build": "astro check && dotenvx run -- astro build",
-  "preview": "dotenvx run -- astro preview",
+  "dev": "dx run -- astro dev",
+  "start": "dx run -- astro dev",
+  "build": "astro check && dx run -- astro build",
+  "preview": "dx run -- astro preview",
   "astro": "astro"
 },
 ```
@@ -66,7 +66,7 @@ Run it.
 $ npm run dev
 
 > dev
-> dotenvx run -- astro dev
+> dx run -- astro dev
 
 ┃ Local    http://localhost:4321/
 ```
@@ -99,7 +99,7 @@ app.listen(PORT, () => {
 ```
 {: copy="false"}
 
-Add `dotenvx run --` to your start script.
+Add `dx run --` to your start script.
 
 ```json
 {
@@ -108,7 +108,7 @@ Add `dotenvx run --` to your start script.
     "express": "^4.18.2"
   },
   "scripts": {
-    "start": "dotenvx run -- node index.js"
+    "start": "dx run -- node index.js"
   }
 }
 ```
@@ -120,7 +120,7 @@ Run it.
 $ npm start
 
 > start
-> dotenvx run -- node index.js
+> dx run -- node index.js
 
 Server running on port:3000
 ```
@@ -183,10 +183,10 @@ Preload Remix scripts with dotenvx.
 ```json
 ...
 "scripts": {
-  "build": "dotenvx run -- remix build",
-  "dev": "dotenvx run -- remix dev --manual",
+  "build": "dx run -- remix build",
+  "dev": "dx run -- remix dev --manual",
   "lint": "eslint --ignore-path .gitignore --cache --cache-location ./node_modules/.cache/eslint .",
-  "start": "dotenvx run -- remix-serve ./build/index.js",
+  "start": "dx run -- remix-serve ./build/index.js",
   "typecheck": "tsc"
 },
 ```
@@ -198,7 +198,7 @@ Run it.
 $ npm run dev
 
 > dev
-> dotenvx run -- remix dev --manual
+> dx run -- remix dev --manual
 
 [remix-serve] http://localhost:3000
 ```

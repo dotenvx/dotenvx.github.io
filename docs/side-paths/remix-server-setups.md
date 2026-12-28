@@ -16,7 +16,7 @@ Already running Remix through an Express server? Keep your existing server and b
 ```json
 {
   "scripts": {
-    "start": "dotenvx run -f .env.production --strict -- node server.js"
+    "start": "dx run -f .env.production --strict -- node server.js"
   }
 }
 ```
@@ -24,7 +24,7 @@ Already running Remix through an Express server? Keep your existing server and b
 
 Replace server.js with your server's actual entry point. Follow the main guide's Production steps to provide the encrypted file and production key. Dotenvx decrypts the environment before your server imports the Remix build.
 
-For local development, prefix your existing development command with dotenvx run -- so it loads .env.
+For local development, prefix your existing development command with dx run -- so it loads .env.
 
 ## Cloudflare
 

@@ -46,9 +46,9 @@ HELLO="Secret"
 Encrypt it with a single command.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 The values become ciphertext and only your private key can unlock them.
 
@@ -104,10 +104,10 @@ Dotenvx uses your private key to decrypt and inject your secrets just-in-time to
 Find your private key with the keypair command.
 
 ```console
-$ dotenvx keypair
+$ dx keypair
 {"DOTENV_PUBLIC_KEY":"DOTENV-PUBLIC-KEY-3-SECP256K1-0220d830351410598be484f43a7b07097e09851f50426832876e8b5815a1752990","DOTENV_PRIVATE_KEY":"DOTENV-PRIVATE-KEY-3-SECP256K1-b37dbad0e00206f31486c4f44f8cc7abf2f1be96d5ba352eb791122b5e131bbf"}
 ```
-{: copy="dotenvx keypair" class="design-codeblock--nowrap"}
+{: copy="dx keypair" class="design-codeblock--nowrap"}
 
 Deploy your code and encrypted .env file, install your gems, and set DOTENV_PRIVATE_KEY on your production environment. Keep .env.keys on your local machine.
 
@@ -132,9 +132,9 @@ HELLO="Production"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dx encrypt -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dx encrypt -f .env.production"}
 
 Commit it:
 
@@ -145,7 +145,7 @@ $ git commit -m "encrypt .env.production"
 {: copy="git add .env.production
 git commit -m \"encrypt .env.production\""}
 
-Find the matching private key with dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production. Set it as DOTENV_PRIVATE_KEY_PRODUCTION on your server.
+Find the matching private key with dx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production. Set it as DOTENV_PRIVATE_KEY_PRODUCTION on your server.
 
 {% include components/design-secrets-artifact.html key="DOTENV_PRIVATE_KEY_PRODUCTION" path=".env.production" value="DOTENV-PRIVATE-KEY-3-SECP256K1-c09d6f8918835c82f0df3b7d100c501ac199af5a76405892d641def691b5f015" %}
 

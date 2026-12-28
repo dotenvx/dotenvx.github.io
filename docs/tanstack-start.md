@@ -96,9 +96,9 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run --strict -- vite --port 3000",
+    "dev": "dx run --strict -- vite --port 3000",
     "build": "vite build",
-    "start": "dotenvx run -f .env.production --strict -- node .output/server/index.mjs"
+    "start": "dx run -f .env.production --strict -- node .output/server/index.mjs"
   }
 }
 ```

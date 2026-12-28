@@ -83,8 +83,8 @@ Update these scripts in package.json, keeping your other scripts and any existin
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run -- vite",
-    "build": "dotenvx run -f .env.production -- vite build",
+    "dev": "dx run -- vite",
+    "build": "dx run -f .env.production -- vite build",
     "preview": "vite preview"
   }
 }

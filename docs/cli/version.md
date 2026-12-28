@@ -15,15 +15,15 @@ command: dotenvx --version
 ---
 
 ```console
-$ dotenvx --version
+$ dx --version
 X.X.X
 ```
-{: copy="dotenvx --version"}
+{: copy="dx --version"}
 
 The short `-V` flag is equivalent:
 
 ```console
-$ dotenvx -V
+$ dx -V
 X.X.X
 ```
-{: copy="dotenvx -V"}
+{: copy="dx -V"}

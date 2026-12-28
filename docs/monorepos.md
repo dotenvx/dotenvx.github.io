@@ -26,10 +26,10 @@ my-monorepo/
 From `apps/web`, point `-f` two directories up.
 
 ```console
-$ dotenvx run -f ../.. -- node index.js
+$ dx run -f ../.. -- node index.js
 Hello World
 ```
-{: copy="dotenvx run -f ../.. -- node index.js"}
+{: copy="dx run -f ../.. -- node index.js"}
 
 Encrypted values work without extra configuration when `.env.keys` sits beside the resolved `.env`.
 
@@ -38,18 +38,18 @@ Encrypted values work without extra configuration when `.env.keys` sits beside t
 With a convention, the directory becomes the base for every convention file.
 
 ```console
-$ dotenvx run -f ../.. --convention=nextjs -- node index.js
+$ dx run -f ../.. --convention=nextjs -- node index.js
 Hello development local
 ```
-{: copy="dotenvx run -f ../.. --convention=nextjs -- node index.js"}
+{: copy="dx run -f ../.. --convention=nextjs -- node index.js"}
 
 ## Share only `.env.keys`
 
 If a workspace has its own `.env` but uses the root `.env.keys`, point `-fk` at the root directory.
 
 ```console
-$ dotenvx run -f . -fk ../.. -- node index.js
+$ dx run -f . -fk ../.. -- node index.js
 ```
-{: copy="dotenvx run -f . -fk ../.. -- node index.js"}
+{: copy="dx run -f . -fk ../.. -- node index.js"}
 
 See [Nx](/docs/nx) and [Turborepo](/docs/turborepo) for workspace-specific examples.

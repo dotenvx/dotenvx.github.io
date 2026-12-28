@@ -40,4 +40,4 @@ The package includes the native SDK and a matching default Rust CLI through plat
 
 Local key files and matching environment private keys work directly. Stored-key custody delegates to a compatible CLI with sdk and the required provider feature. SDK loading does not automatically send Armor activity events.
 
-Use [dotenvx set](/docs/cli/set/) to update env files. See the [Node.js quickstart](/docs/nodejs/) for a full walkthrough.
+Use [dx set](/docs/cli/set/) to update env files. See the [Node.js quickstart](/docs/nodejs/) for a full walkthrough.

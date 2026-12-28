@@ -20,8 +20,8 @@ crumbs:
 
 ```console
 $ echo "HELLO=World" > .env
-$ dotenvx get --format colon
+$ dx get --format colon
 HELLO: World
 ```
 {: copy="echo \"HELLO=World\" > .env
-dotenvx get --format colon"}
+dx get --format colon"}

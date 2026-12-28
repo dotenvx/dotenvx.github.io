@@ -65,19 +65,19 @@ HELLO="production"
 {: copy='HELLO="production"'}
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dx encrypt -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dx encrypt -f .env.production"}
 
 Commit the encrypted `.env.production` with your code.
 
 ## Get the private key
 
 ```console
-$ dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
+$ dx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
 DOTENV-PRIVATE-KEY-3-SECP256K1-<production-private-key>
 ```
-{: copy="dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
+{: copy="dx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
 
 ## Set it on your host
 
@@ -93,10 +93,10 @@ Then redeploy. Make sure the variables are available wherever the app runs, and 
 Start your app with Dotenvx, the same way you do locally:
 
 ```console
-$ dotenvx run -- node index.js
+$ dx run -- node index.js
 ⟐ injected env (2) from .env.production (03A 61D) — private key provided by environment
 ```
-{: copy="dotenvx run -- node index.js"}
+{: copy="dx run -- node index.js"}
 
 If you load Dotenvx from your code with an SDK, no command change is needed. With Docker, pass both variables to the container:
 

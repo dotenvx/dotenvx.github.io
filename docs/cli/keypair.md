@@ -36,10 +36,10 @@ global_options: true
 ---
 
 ```console
-$ dotenvx keypair
+$ dx keypair
 {"DOTENV_PUBLIC_KEY":"<publicKey>","DOTENV_PRIVATE_KEY":"<privateKey>"}
 ```
-{: copy="dotenvx keypair"}
+{: copy="dx keypair"}
 
 The default JSON output includes the private key. Select a public key by name when that is all you need. If a trusted local program needs the private key, pipe the output directly to it. Keep key values out of terminal recordings, CI logs, and shared files.
 
@@ -51,24 +51,24 @@ Encrypt a sample file, then list the fields in the JSON object. jq prints only t
 
 ```console
 $ echo 'HELLO=example' > .env
-$ dotenvx encrypt
-$ dotenvx keypair | jq -r 'keys[]'
+$ dx encrypt
+$ dx keypair | jq -r 'keys[]'
 DOTENV_KEY_CUSTODY
 DOTENV_PRIVATE_KEY
 DOTENV_PUBLIC_KEY
 ```
 {: copy="echo 'HELLO=example' > .env
-dotenvx encrypt
-dotenvx keypair | jq -r 'keys[]'"}
+dx encrypt
+dx keypair | jq -r 'keys[]'"}
 
 ## Select one key
 
 Pass the environment variable name as the optional KEY argument. This selects just the public key.
 
 ```console
-$ dotenvx keypair DOTENV_PUBLIC_KEY
+$ dx keypair DOTENV_PUBLIC_KEY
 ```
-{: copy="dotenvx keypair DOTENV_PUBLIC_KEY"}
+{: copy="dx keypair DOTENV_PUBLIC_KEY"}
 
 ## `--file` (-f)
 
@@ -76,12 +76,12 @@ Choose the env file to inspect. For .env.production, the public key name ends in
 
 ```console
 $ echo 'HELLO=production' > .env.production
-$ dotenvx encrypt -f .env.production
-$ dotenvx keypair -f .env.production DOTENV_PUBLIC_KEY_PRODUCTION
+$ dx encrypt -f .env.production
+$ dx keypair -f .env.production DOTENV_PUBLIC_KEY_PRODUCTION
 ```
 {: copy="echo 'HELLO=production' > .env.production
-dotenvx encrypt -f .env.production
-dotenvx keypair -f .env.production DOTENV_PUBLIC_KEY_PRODUCTION"}
+dx encrypt -f .env.production
+dx keypair -f .env.production DOTENV_PUBLIC_KEY_PRODUCTION"}
 
 ## `--keys-file` (-fk)
 
@@ -90,46 +90,46 @@ By default, Dotenvx looks for .env.keys beside the env file. This example puts t
 ```console
 $ mkdir -m 700 keys
 $ echo 'HELLO=staging' > .env.staging
-$ dotenvx encrypt -f .env.staging -fk keys/staging.keys
-$ dotenvx keypair -f .env.staging -fk keys/staging.keys | jq -e '.DOTENV_PRIVATE_KEY_STAGING | length > 0'
+$ dx encrypt -f .env.staging -fk keys/staging.keys
+$ dx keypair -f .env.staging -fk keys/staging.keys | jq -e '.DOTENV_PRIVATE_KEY_STAGING | length > 0'
 true
 ```
 {: copy="mkdir -m 700 keys
 echo 'HELLO=staging' > .env.staging
-dotenvx encrypt -f .env.staging -fk keys/staging.keys
-dotenvx keypair -f .env.staging -fk keys/staging.keys | jq -e '.DOTENV_PRIVATE_KEY_STAGING | length > 0'"}
+dx encrypt -f .env.staging -fk keys/staging.keys
+dx keypair -f .env.staging -fk keys/staging.keys | jq -e '.DOTENV_PRIVATE_KEY_STAGING | length > 0'"}
 
 ## `--pretty-print` (-pp)
 
 Indent the JSON across multiple lines. Here jq reads the formatted object and reports whether it contains a private key.
 
 ```console
-$ dotenvx keypair -pp | jq -e 'has("DOTENV_PRIVATE_KEY")'
+$ dx keypair -pp | jq -e 'has("DOTENV_PRIVATE_KEY")'
 true
 ```
-{: copy="dotenvx keypair -pp | jq -e 'has(\"DOTENV_PRIVATE_KEY\")'"}
+{: copy="dx keypair -pp | jq -e 'has(\"DOTENV_PRIVATE_KEY\")'"}
 
 ## `--format`
 
 Choose json (the default), shell, or colon. All three formats can contain private keys. This checks the shell and colon delimiters without displaying any values.
 
 ```console
-$ dotenvx keypair --format shell | grep -q '^DOTENV_PUBLIC_KEY=' && echo 'shell assignment found'
-$ dotenvx keypair --format colon | grep -q '^DOTENV_PUBLIC_KEY:' && echo 'colon entry found'
+$ dx keypair --format shell | grep -q '^DOTENV_PUBLIC_KEY=' && echo 'shell assignment found'
+$ dx keypair --format colon | grep -q '^DOTENV_PUBLIC_KEY:' && echo 'colon entry found'
 shell assignment found
 colon entry found
 ```
-{: copy="dotenvx keypair --format shell | grep -q '^DOTENV_PUBLIC_KEY=' && echo 'shell assignment found'
-dotenvx keypair --format colon | grep -q '^DOTENV_PUBLIC_KEY:' && echo 'colon entry found'"}
+{: copy="dx keypair --format shell | grep -q '^DOTENV_PUBLIC_KEY=' && echo 'shell assignment found'
+dx keypair --format colon | grep -q '^DOTENV_PUBLIC_KEY:' && echo 'colon entry found'"}
 
 ## Global options
 
 Use -v (--verbose), -d (--debug), or -l (--log-level) to control diagnostics. The log levels are error, warn, info, verbose, and debug. Quiet mode (-q, --quiet) still prints the requested result. This example selects a public key and discards its value.
 
 ```console
-$ dotenvx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null
+$ dx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null
 ```
-{: copy="dotenvx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null"}
+{: copy="dx keypair --log-level error DOTENV_PUBLIC_KEY > /dev/null"}
 
 ## --token (Armor)
 
@@ -140,6 +140,6 @@ Supply an Armor access token for this command.
 Check the options available in your installed build.
 
 ```console
-$ dotenvx keypair --help
+$ dx keypair --help
 ```
-{: copy="dotenvx keypair --help"}
+{: copy="dx keypair --help"}

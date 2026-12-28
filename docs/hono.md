@@ -90,8 +90,8 @@ Update these scripts in package.json, keeping your other scripts:
 ```json
 {
   "scripts": {
-    "dev": "dotenvx run --strict -- node server.mjs",
-    "start": "dotenvx run -f .env.production --strict -- node server.mjs"
+    "dev": "dx run --strict -- node server.mjs",
+    "start": "dx run -f .env.production --strict -- node server.mjs"
   }
 }
 ```

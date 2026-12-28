@@ -29,11 +29,11 @@ global_options: true
 Check staged env files before committing.
 
 ```console
-$ dotenvx precommit
+$ dx precommit
 ```
-{: copy="dotenvx precommit"}
+{: copy="dx precommit"}
 
-Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dotenvx protect](/docs/cli/protect/) instead.
+Deprecated in Dotenvx 3.0. It still runs but prints a warning. Use [dx protect](/docs/cli/protect/) instead.
 
 ## Check staged files
 
@@ -43,31 +43,31 @@ In an empty directory, stage a dummy plaintext env file. The check should exit u
 $ git init -q
 $ echo DEMO_NAME=sample > .env
 $ git add -f .env
-$ dotenvx precommit
+$ dx precommit
 ```
 {: copy="git init -q
 echo DEMO_NAME=sample > .env
 git add -f .env
-dotenvx precommit"}
+dx precommit"}
 
 ## Choose a directory
 
 From the parent of a test repository named demo, pass its path to check that repository.
 
 ```console
-$ dotenvx precommit demo
+$ dx precommit demo
 ```
-{: copy="dotenvx precommit demo"}
+{: copy="dx precommit demo"}
 
 ## --install (-i)
 
 Inside a disposable repository, install the pre-commit hook and check that it is executable.
 
 ```console
-$ dotenvx precommit --install
+$ dx precommit --install
 $ test -x .git/hooks/pre-commit
 ```
-{: copy="dotenvx precommit --install
+{: copy="dx precommit --install
 test -x .git/hooks/pre-commit"}
 
 ## --uninstall
@@ -75,6 +75,6 @@ test -x .git/hooks/pre-commit"}
 Remove the Dotenvx hook installed in the preceding example.
 
 ```console
-$ dotenvx precommit --uninstall
+$ dx precommit --uninstall
 ```
-{: copy="dotenvx precommit --uninstall"}
+{: copy="dx precommit --uninstall"}

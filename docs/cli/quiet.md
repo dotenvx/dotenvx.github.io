@@ -17,8 +17,8 @@ redirect_from:
 Suppress informational diagnostics and report errors only.
 
 ```console
-$ dotenvx --quiet run -- node index.js
+$ dx --quiet run -- node index.js
 ```
-{: copy="dotenvx --quiet run -- node index.js"}
+{: copy="dx --quiet run -- node index.js"}
 
 The -q alias is equivalent. This option applies to every command.

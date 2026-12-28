@@ -55,9 +55,9 @@ HELLO="Secret"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt --custody env-keys
+$ dx encrypt --custody env-keys
 ```
-{: copy="dotenvx encrypt --custody env-keys"}
+{: copy="dx encrypt --custody env-keys"}
 
 The --custody env-keys flag stores the key in .env.keys. The Rust SDK will read that file.
 
@@ -117,9 +117,9 @@ Give your teammate the encrypted file through git and the private key through yo
 Retrieve the key:
 
 ```console
-$ dotenvx keypair
+$ dx keypair
 ```
-{: copy="dotenvx keypair"}
+{: copy="dx keypair"}
 
 Share only the DOTENV_PRIVATE_KEY value. Your teammate puts it in .env.keys at the project root:
 
@@ -151,16 +151,16 @@ HELLO="Production"
 Encrypt it:
 
 ```console
-$ dotenvx encrypt -f .env.production
+$ dx encrypt -f .env.production
 ```
-{: copy="dotenvx encrypt -f .env.production"}
+{: copy="dx encrypt -f .env.production"}
 
 Retrieve its private key:
 
 ```console
-$ dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
+$ dx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production
 ```
-{: copy="dotenvx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
+{: copy="dx keypair DOTENV_PRIVATE_KEY_PRODUCTION -f .env.production"}
 
 Set DOTENV_PRIVATE_KEY_PRODUCTION to that value in your deployment environment's secret settings. Keep .env.keys on your local machine.
 

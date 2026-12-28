@@ -25,13 +25,13 @@ $ curl -sfS https://dotenvx.sh | sh
 Encrypt your .env file.
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 ```
-{: copy="dotenvx encrypt"}
+{: copy="dx encrypt"}
 
 ## Inject
 
-Then inject your encrypted secrets at runtime with `dotenvx run`.
+Then inject your encrypted secrets at runtime with `dx run`.
 
 
 ```java
@@ -44,6 +44,6 @@ public class Index {
 ```
 
 ```console
-$ dotenvx run -- java index.java
+$ dx run -- java index.java
 ```
-{: copy="dotenvx run -- java index.java"}
+{: copy="dx run -- java index.java"}

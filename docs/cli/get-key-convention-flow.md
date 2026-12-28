@@ -27,7 +27,7 @@ $ echo "HELLO=local" > .env.local
 $ echo "HELLO=env" > .env
 $ echo "console.log('Hello ' + process.env.HELLO)" > index.js
 
-$ dotenvx get HELLO --convention=flow
+$ dx get HELLO --convention=flow
 development local
 ```
 {: copy="echo \"HELLO=development local\" > .env.development.local
@@ -35,12 +35,12 @@ echo \"HELLO=development\" > .env.development
 echo \"HELLO=local\" > .env.local
 echo \"HELLO=env\" > .env
 echo \"console.log('Hello ' + process.env.HELLO)\" > index.js
-dotenvx get HELLO --convention=flow"}
+dx get HELLO --convention=flow"}
 
 You can also set `DOTENV_CONFIG_CONVENTION=flow`.
 
 ```console
-$ DOTENV_CONFIG_CONVENTION=flow dotenvx get HELLO
+$ DOTENV_CONFIG_CONVENTION=flow dx get HELLO
 development local
 ```
-{: copy="DOTENV_CONFIG_CONVENTION=flow dotenvx get HELLO"}
+{: copy="DOTENV_CONFIG_CONVENTION=flow dx get HELLO"}

@@ -26,9 +26,9 @@ The directory becomes the base for every file in the convention:
 ```console
 $ cd apps/web
 
-$ dotenvx run -f ../.. --convention=nextjs -- node index.js
+$ dx run -f ../.. --convention=nextjs -- node index.js
 ⟐ injected env (1) from ../../.env.development.local, ../../.env.local, ../../.env.development, ../../.env
 Hello development local
 ```
 {: copy="cd apps/web
-dotenvx run -f ../.. --convention=nextjs -- node index.js"}
+dx run -f ../.. --convention=nextjs -- node index.js"}

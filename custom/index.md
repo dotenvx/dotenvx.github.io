@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⌬" width="768" height="150"></p>
 
-<button type="button" class="main-button" disabled>Coming soon</button> <span class="main-pill">10¢/build</span>
+<button type="button" class="main-button" disabled>Coming Soon</button> <span class="main-pill">10¢/build</span>
 
 For custom workflows.
 

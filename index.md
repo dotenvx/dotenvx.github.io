@@ -17,6 +17,8 @@ For individuals, software teams, and enterprises.
 
 [![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx)
 
+Latest: [{{ site.data.latest_release }}]({{ '/changelog/' | relative_url }}){: data-umami-event="Homepage Latest link"}
+
 ---
 
 ## Usage

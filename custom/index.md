@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
 social_title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
-main_title: "Dotenvx Custom"
+main_title: "Dotenvx Custom ⌬︎"
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software."
 permalink: /custom/
 main_layout: single

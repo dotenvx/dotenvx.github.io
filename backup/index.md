@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
 social_title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
-main_title: "Dotenvx Backup"
+main_title: "Dotenvx Backup ✛︎"
 description: "An end-to-end encrypted copy of your private keys. Only you can decrypt it."
 permalink: /backup/
 main_layout: single

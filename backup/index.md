@@ -41,4 +41,4 @@ For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter yo
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/backup/1-agents-happen.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/1-agents-happen.png' | relative_url }}" alt="An agent deletes 6 private keys and says sorry, dotenvx can't find the private key, and dotenvx restore brings all 6 back. Agents happen. Backup ✛ $1/mo." width="2400" height="1260" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/backup/1-agent-cleanup.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/1-agent-cleanup.png' | relative_url }}" alt="An agent cleaning up a repo deletes 6 untracked files and says sorry, dotenvx can't find the .env file, and dotenvx restore brings back the private keys and .env. Agents happen. Backup ✛ $1/mo." width="2400" height="1260" loading="lazy"></a></p>

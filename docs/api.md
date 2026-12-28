@@ -7,7 +7,10 @@ main_layout: wide
 
 
 
-Served from `https://armor.dotenvx.com`. Every call takes an agent token, from Armor's Settings › Agent Tokens.
+```console
+$ curl "https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs" --oauth2-bearer "$DOTENVX_AGENT_TOKEN"
+```
+{: copy="curl \"https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs\" --oauth2-bearer \"$DOTENVX_AGENT_TOKEN\""}
 
 <table class="main-data-table" id="api-endpoints">
   <tbody>
@@ -38,10 +41,5 @@ Served from `https://armor.dotenvx.com`. Every call takes an agent token, from A
     <tr><td><code>GET&nbsp; /api/armor/teams/:team/logs/:id</code></td><td>Read one event (raw JSON)</td></tr>
   </tbody>
 </table>
-
-```console
-$ curl "https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs" --oauth2-bearer "$DOTENVX_AGENT_TOKEN"
-```
-{: copy="false"}
 
 See [Errors](/docs/errors) for Armor error codes and [Events](/docs/events) for activity names recorded by these operations.

@@ -9,9 +9,9 @@ code_highlighting: true
 
 
 ```console
-$ curl "https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs" --oauth2-bearer "$DOTENVX_AGENT_TOKEN"
+$ curl "https://app.dotenvx.com/api/armor/teams/TEAM/keypairs" --oauth2-bearer "$DOTENVX_AGENT_TOKEN"
 ```
-{: copy="curl \"https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs\" --oauth2-bearer \"$DOTENVX_AGENT_TOKEN\""}
+{: copy="curl \"https://app.dotenvx.com/api/armor/teams/TEAM/keypairs\" --oauth2-bearer \"$DOTENVX_AGENT_TOKEN\""}
 
 <table class="main-data-table" id="api-endpoints">
   <tbody>

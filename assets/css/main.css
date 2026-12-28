@@ -97,6 +97,11 @@ body:not(.main-has-subnav) > .main-header {
 .main-nav-home[aria-current="page"] { font-weight: 600; }
 /* Enlarge the artwork without changing the brand's layout dimensions. */
 .main-nav-home img { display: block; transform: scale(1.55); margin-right: 8px; }
+/* The black logo disappears on a dark page, so dark mode uses the yellow one. */
+:root[data-main-mode="dark"] .main-nav-home img { content: url("/assets/img/logo-env-yellow.svg"); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-main-mode]) .main-nav-home img { content: url("/assets/img/logo-env-yellow.svg"); }
+}
 .main-nav-home { justify-self: start; }
 .main-nav-actions { justify-self: end; }
 .main-nav-links, .main-nav-actions {

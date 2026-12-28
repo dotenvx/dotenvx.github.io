@@ -23,9 +23,8 @@
 <body{% if main_about_section or main_docs_section or main_armor_section or main_backup_section or main_custom_section %} class="main-has-subnav"{% endif %}>
   <header class="main-header">
     <div class="main-nav">
-      <a class="main-nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+      <a class="main-nav-home" href="{{ '/' | relative_url }}" aria-label="Dotenvx"{% if page.url == '/' %} aria-current="page"{% endif %}>
         <img src="{{ '/assets/img/logo-env.svg' | relative_url }}" alt="" width="22" height="22">
-        Dotenvx
       </a>
       <nav class="main-nav-links" aria-label="Primary">
         <a href="{{ '/docs/install/' | relative_url }}"{% if page.url == '/docs/install/' %} aria-current="page"{% endif %} data-umami-event="Primary Nav Install link">Install</a>

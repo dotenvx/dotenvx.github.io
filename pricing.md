@@ -17,10 +17,10 @@ main_layout: single
   </thead>
   <tbody>
     <tr><th scope="row">Dotenvx</th><td>Individuals, software teams, and enterprises</td><td>Free</td><td class="main-action"><a href="{{ '/docs/install/' | relative_url }}" data-umami-event="Pricing Products Dotenvx link">Install</a></td></tr>
-    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Products Armor link">Armor</a>&nbsp;⛨</th><td>Software teams</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Armor Start Trial link">Start Trial</a></td></tr>
-    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Products Heavy link">Armor Heavy</a>&nbsp;⛨</th><td>Teams of 10+</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Pricing Heavy Start Trial link">Start Trial</a></td></tr>
-    <tr><th scope="row"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Products Backup link">Backup</a>&nbsp;✛</th><td>Individuals</td><td>$1/mo</td><td class="main-action">Coming Soon</td></tr>
-    <tr><th scope="row"><a href="{{ '/custom/' | relative_url }}" data-umami-event="Pricing Products Custom link">Custom</a>&nbsp;⌬</th><td>Custom workflows</td><td>10¢/build</td><td class="main-action">Coming Soon</td></tr>
+    <tr><th scope="row">Armor&nbsp;⛨</th><td>Software teams</td><td>$10/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Armor Start Trial link">Start Trial</a></td></tr>
+    <tr><th scope="row">Armor Heavy&nbsp;⛨</th><td>Teams of 10+</td><td>$100/mo</td><td class="main-action"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Heavy Start Trial link">Start Trial</a></td></tr>
+    <tr><th scope="row">Backup&nbsp;✛</th><td>Individuals</td><td>$1/mo</td><td class="main-action"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Backup Coming Soon link">Coming Soon</a></td></tr>
+    <tr><th scope="row">Custom&nbsp;⌬</th><td>Custom workflows</td><td>10¢/build</td><td class="main-action"><a href="{{ '/custom/' | relative_url }}" data-umami-event="Pricing Custom Coming Soon link">Coming Soon</a></td></tr>
   </tbody>
 </table>
 

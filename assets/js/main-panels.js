@@ -57,7 +57,7 @@
         if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
         if (event.key === 'ArrowRight') next()
         else if (event.key === 'ArrowLeft') previous()
-        else return
+        else if (event.key.toLowerCase() !== 'm') return // No switching modes while open: plain mode has no big view.
         event.preventDefault()
       })
       // One-finger sideways swipes. Two fingers, or a page that is already zoomed in, pan and zoom as usual.
@@ -78,7 +78,8 @@
     link.addEventListener('click', function (event) {
       // Leave "open in a new tab" clicks to the browser.
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
-      if (!window.HTMLDialogElement) return
+      // Plain mode has just the one screenshot: the link opens it.
+      if (!window.HTMLDialogElement || document.documentElement.dataset.mainMode === 'plain') return
       event.preventDefault()
       if (!dialog) {
         build()

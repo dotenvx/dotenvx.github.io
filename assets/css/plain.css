@@ -59,7 +59,3 @@ table :is(th, td) { border: 1px inset #808080; padding: 4px; }
 .main-footer-contact p { margin: 0; }
 .main-footer-name::before { content: "© "; }
 .main-footer-name::after { content: " ·"; }
-
-/* A grid screenshot's panels, one at a time, as large as the browser's own dialog allows. */
-:root:has(.main-panels[open]) { overflow: hidden; }
-.main-panels img { max-width: 100%; }

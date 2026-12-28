@@ -3,6 +3,7 @@ title: API
 description: API endpoints available through Dotenvx Armor.
 permalink: /docs/api/
 main_layout: wide
+code_highlighting: true
 ---
 
 
@@ -41,5 +42,3 @@ $ curl "https://armor.dotenvx.com/api/armor/teams/TEAM/keypairs" --oauth2-bearer
     <tr><td><code>GET&nbsp; /api/armor/teams/:team/logs/:id</code></td><td>Read one event (raw JSON)</td></tr>
   </tbody>
 </table>
-
-See [Errors](/docs/errors) for Armor error codes and [Events](/docs/events) for activity names recorded by these operations.

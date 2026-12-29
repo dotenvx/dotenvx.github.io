@@ -108,4 +108,6 @@ For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter yo
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/backup/1-agent-cleanup.png' | relative_url }}?v2" data-main-panels="An agent cleaning up a repo deletes 6 untracked files, then says sorry for deleting the secrets|dotenvx run can’t find the .env file|dotenvx restore brings back 9 private keys and .env|Agents happen. Backup ✛ $1/mo"><img class="main-image" src="{{ '/assets/img/screenshots/backup/1-agent-cleanup.png' | relative_url }}?v2" alt="An agent cleaning up a repo deletes 6 untracked files and says sorry, dotenvx can't find the .env file, and dotenvx restore brings back the private keys and .env. Agents happen. Backup ✛ $1/mo." width="2400" height="1260" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/backup/restore.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/restore.gif' | relative_url }}" alt="An agent asked to clean up a repo deletes four .env files and says sorry. The app can't find its .env file, then dx restore brings back the private keys and every .env file, and the app runs again." width="1000" height="1424" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}" alt="The Dotenvx Backup page: a graph of keys and files backed up over time, the restore command, and the latest backups." width="2000" height="2848" loading="lazy"></a></p>

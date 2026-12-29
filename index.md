@@ -24,13 +24,13 @@ For individuals, software teams, and enterprises.
 ## Usage
 
 ```console
-$ dotenvx encrypt
+$ dx encrypt
 $ git commit -am "encrypted .env"
-$ dotenvx run -- yourapp
+$ dx run -- yourapp
 ```
-{: copy="dotenvx encrypt
+{: copy="dx encrypt
 git commit -am \"encrypted .env\"
-dotenvx run -- yourapp"}
+dx run -- yourapp"}
 
 ---
 

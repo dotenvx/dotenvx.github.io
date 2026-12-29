@@ -1,5 +1,6 @@
 // Big view for a grid screenshot: opens each of its panels one at a time.
 // The link goes to the grid image (name.png); its panels are name-1.png, name-2.png and so on,
+// with the same ?v at the end, so a changed panel isn't served from a cache,
 // two to a row, with their alt text in data-main-panels, split by "|".
 (function () {
   document.querySelectorAll('a[data-main-panels]').forEach(function (link) {
@@ -9,7 +10,7 @@
     var dialog, image, count
 
     function source(index) {
-      return link.href.replace(/\.png$/, '-' + (index + 1) + '.png')
+      return link.href.replace(/\.png(\?.*)?$/, '-' + (index + 1) + '.png$1')
     }
 
     function show(index) {

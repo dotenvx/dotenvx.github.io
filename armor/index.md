@@ -33,35 +33,52 @@ dotenvx run -- yourapp"}
 
 Encrypt, then move keys into Armor with `armor up`. Your app gets its key from Armor at runtime.
 
-{% comment %}Features and Price hidden for now (Scott, 2026-12-21)
 ---
 
 ## Features
 
-<table class="main-data-table v2-features">
-  <tbody>
-    <tr><th scope="row">Offboarding</th><td>Remove someone, and their access ends</td></tr>
-    <tr><th scope="row">Grants</th><td>Decide who can use each key</td></tr>
-    <tr><th scope="row">Guard</th><td>Require approval before a key is released</td></tr>
-    <tr><th scope="row">Sync</th><td>Send keys to infra and CI, never a laptop</td></tr>
-    <tr><th scope="row">Audit</th><td>Every key request logged, with digests</td></tr>
-  </tbody>
-</table>
+The same security features on both plans. Choose by team size.
 
----
+| | Armor ⛨ | Armor Heavy ⛨ |
+| --- | --- | --- |
+| People | 1–9 | 10+ |
+| Price | $10/mo | $100/mo |
 
-## Price
+### Access & Identity
 
-<table class="main-data-table">
-  <tbody>
-    <tr><th scope="row">Armor ⛨</th><td>1–9 people</td><td>$10/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Armor Buy link">Buy</a></td></tr>
-    <tr><th scope="row">Armor Heavy ⛨</th><td>10+ people</td><td>$100/mo</td><td class="main-action"><a href="https://armor.dotenvx.com/signup" data-umami-event="Armor Price Heavy Buy link">Buy</a></td></tr>
-  </tbody>
-</table>
+| Feature | Armor | Heavy |
+| --- | --- | --- |
+| Team access | ✓ | ✓ |
+| Offboarding | ✓ | ✓ |
+| Role-based access | ✓ | ✓ |
+| Per-key access rules | ✓ | ✓ |
+| Automation tokens | ✓ | ✓ |
 
-14-day free trial
+### Security
 
-{% endcomment %}
+| Feature | Armor | Heavy |
+| --- | --- | --- |
+| Armored keys | Unlimited | Unlimited |
+| Guard keys (human approval) | ✓ | ✓ |
+| Enclaved keys | ✓ | ✓ |
+| Sync keys to infrastructure and CI | ✓ | ✓ |
+
+### Auditability
+
+| Feature | Armor | Heavy |
+| --- | --- | --- |
+| Audit logs | ✓ | ✓ |
+| Audit retention | 90 days | 90 days |
+| Weekly email digests | ✓ | ✓ |
+
+### Support
+
+| Feature | Armor | Heavy |
+| --- | --- | --- |
+| Ticket support | ✓ | ✓ |
+
+[Start Trial](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
+
 ---
 
 ## Trust

@@ -39,43 +39,187 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 The same security features on both plans. Choose by team size.
 
-| | Armor ⛨ | Armor Heavy ⛨ |
-| --- | --- | --- |
-| People | 1–9 | 10+ |
-| Price | $10/mo | $100/mo |
+<style>
+  .main .armor-feature-table .design-table { table-layout: fixed; }
+  .main .armor-feature-table tbody th { font-weight: 400; }
+  .main .armor-feature-table .design-table-cell--center { text-align: center; }
+  .main .armor-feature-table .design-check-mark { width: 14px; height: 14px; }
+</style>
+
+{% capture yes %}{% include components/design-check.html tone="success" size="sm" label="Included" %}{% endcapture %}
+
+{% capture armor_features_0 %}
+  <colgroup>
+    <col style="width: 44%">
+    <col style="width: 28%">
+    <col style="width: 28%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Plan</th>
+      <th scope="col" class="design-table-cell--center">Armor</th>
+      <th scope="col" class="design-table-cell--center">Armor Heavy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">People</th>
+      <td class="design-table-cell--center">1–9</td>
+      <td class="design-table-cell--center">10+</td>
+    </tr>
+    <tr>
+      <th scope="row">Price</th>
+      <td class="design-table-cell--center">$10/mo</td>
+      <td class="design-table-cell--center">$100/mo</td>
+    </tr>
+  </tbody>
+{% endcapture %}
+{% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_0 %}
 
 ### Access & Identity
 
-| Feature | Armor | Heavy |
-| --- | --- | --- |
-| Team access | ✓ | ✓ |
-| Offboarding | ✓ | ✓ |
-| Role-based access | ✓ | ✓ |
-| Per-key access rules | ✓ | ✓ |
-| Automation tokens | ✓ | ✓ |
+{% capture armor_features_1 %}
+  <colgroup>
+    <col style="width: 44%">
+    <col style="width: 28%">
+    <col style="width: 28%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Feature</th>
+      <th scope="col" class="design-table-cell--center">Armor</th>
+      <th scope="col" class="design-table-cell--center">Armor Heavy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Team access</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Offboarding</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Role-based access</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Per-key access rules</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Automation tokens</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+  </tbody>
+{% endcapture %}
+{% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_1 %}
 
 ### Security
 
-| Feature | Armor | Heavy |
-| --- | --- | --- |
-| Armored keys | Unlimited | Unlimited |
-| Guard keys (human approval) | ✓ | ✓ |
-| Enclaved keys | ✓ | ✓ |
-| Sync keys to infrastructure and CI | ✓ | ✓ |
+{% capture armor_features_2 %}
+  <colgroup>
+    <col style="width: 44%">
+    <col style="width: 28%">
+    <col style="width: 28%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Feature</th>
+      <th scope="col" class="design-table-cell--center">Armor</th>
+      <th scope="col" class="design-table-cell--center">Armor Heavy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Armored keys</th>
+      <td class="design-table-cell--center">Unlimited</td>
+      <td class="design-table-cell--center">Unlimited</td>
+    </tr>
+    <tr>
+      <th scope="row">Guard keys (human approval)</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Enclaved keys</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Sync keys to infrastructure and CI</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+  </tbody>
+{% endcapture %}
+{% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_2 %}
 
 ### Auditability
 
-| Feature | Armor | Heavy |
-| --- | --- | --- |
-| Audit logs | ✓ | ✓ |
-| Audit retention | 90 days | 90 days |
-| Weekly email digests | ✓ | ✓ |
+{% capture armor_features_3 %}
+  <colgroup>
+    <col style="width: 44%">
+    <col style="width: 28%">
+    <col style="width: 28%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Feature</th>
+      <th scope="col" class="design-table-cell--center">Armor</th>
+      <th scope="col" class="design-table-cell--center">Armor Heavy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Audit logs</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Audit retention</th>
+      <td class="design-table-cell--center">90 days</td>
+      <td class="design-table-cell--center">90 days</td>
+    </tr>
+    <tr>
+      <th scope="row">Weekly email digests</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+  </tbody>
+{% endcapture %}
+{% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_3 %}
 
 ### Support
 
-| Feature | Armor | Heavy |
-| --- | --- | --- |
-| Ticket support | ✓ | ✓ |
+{% capture armor_features_4 %}
+  <colgroup>
+    <col style="width: 44%">
+    <col style="width: 28%">
+    <col style="width: 28%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Feature</th>
+      <th scope="col" class="design-table-cell--center">Armor</th>
+      <th scope="col" class="design-table-cell--center">Armor Heavy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Ticket support</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+  </tbody>
+{% endcapture %}
+{% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_4 %}
 
 [Start Trial](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
 

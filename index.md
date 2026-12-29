@@ -51,4 +51,6 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 <p><a href="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}" alt="The dx command in a terminal, listing every Dotenvx command: run, get, set, encrypt, armor, backup, custom and more." width="2000" height="2848" loading="lazy"></a></p>
 
+<p><a href="{{ '/assets/img/screenshots/home/encrypt.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/encrypt.gif' | relative_url }}" alt="A plain .env file being encrypted: line by line, each secret scrambles and turns into ciphertext." width="1000" height="1424" loading="lazy"></a></p>
+
 <p><a href="{{ '/assets/img/screenshots/home/editor.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/editor.png' | relative_url }}" alt="A project open in a text editor: an encrypted .env file on top and its Dotenv.toml below." width="2000" height="2848" loading="lazy"></a></p>

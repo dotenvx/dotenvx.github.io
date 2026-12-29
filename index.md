@@ -49,4 +49,4 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}?v2" data-main-panels="A plain .env with its secrets readable|The same .env encrypted with Dotenvx|The encrypted .env committed in a repo|Go ahead. Commit it."><img class="main-image" src="{{ '/assets/img/screenshots/home/1-commit-it.png' | relative_url }}?v2" alt="A plain .env, the same .env encrypted with Dotenvx, and the encrypted .env committed in a repo. Go ahead. Commit it." width="2400" height="1260" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}" alt="The dx command in a terminal, listing every Dotenvx command: run, get, set, encrypt, armor, backup, custom and more." width="2000" height="2848" loading="lazy"></a></p>

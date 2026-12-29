@@ -23,9 +23,9 @@ For individuals.
 ## Usage
 
 ```console
-$ dotenvx backup
+$ dx backup
 ```
-{: copy="dotenvx backup"}
+{: copy="dx backup"}
 
 Backs up your private keys with end-to-end encryption. Only you can decrypt them.
 

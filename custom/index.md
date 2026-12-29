@@ -21,11 +21,11 @@ For custom workflows.
 ## Usage
 
 ```console
-$ dotenvx custom --add 1password
-$ dotenvx custom --remove telemetry
+$ dx custom --add 1password
+$ dx custom --remove telemetry
 ```
-{: copy="dotenvx custom --add 1password
-dotenvx custom --remove telemetry"}
+{: copy="dx custom --add 1password
+dx custom --remove telemetry"}
 
 Adds or removes features in your Dotenvx build.
 

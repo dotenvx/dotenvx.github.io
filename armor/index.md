@@ -23,13 +23,13 @@ For software teams.
 ## Usage
 
 ```console
-$ dotenvx encrypt
-$ dotenvx armor up
-$ dotenvx run -- yourapp
+$ dx encrypt
+$ dx armor up
+$ dx run -- yourapp
 ```
-{: copy="dotenvx encrypt
-dotenvx armor up
-dotenvx run -- yourapp"}
+{: copy="dx encrypt
+dx armor up
+dx run -- yourapp"}
 
 Encrypt, then move keys into Armor with `armor up`. Your app gets its key from Armor at runtime.
 

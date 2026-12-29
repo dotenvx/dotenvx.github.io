@@ -27,7 +27,7 @@ $ dx backup
 ```
 {: copy="dx backup"}
 
-Backs up your private keys with end-to-end encryption. Only you can decrypt them.
+Backs up your private keys and `.env` files with end-to-end encryption. Only you can decrypt them.
 
 ---
 
@@ -57,15 +57,15 @@ Your backups are yours alone. Not even Dotenvx can decrypt them.
   </thead>
   <tbody>
     <tr>
-      <th scope="row">Private key backup</th>
+      <th scope="row">Private keys</th>
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
-      <th scope="row">Automatic backup of new private keys</th>
+      <th scope="row">.env files, encrypted or plain</th>
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
-      <th scope="row">Plain .env file backup</th>
+      <th scope="row">New private keys, automatically</th>
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
@@ -73,27 +73,23 @@ Your backups are yours alone. Not even Dotenvx can decrypt them.
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
+      <th scope="row">Never overwrites your .env</th>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
       <th scope="row">End-to-end encryption</th>
+      <td class="design-table-cell--center">secp256k1 +<br>ML-KEM-768</td>
+    </tr>
+    <tr>
+      <th scope="row">Post-quantum</th>
       <td class="design-table-cell--center">{{ yes }}</td>
-    </tr>
-    <tr>
-      <th scope="row">Double-wrapped encryption</th>
-      <td class="design-table-cell--center">{{ yes }}</td>
-    </tr>
-    <tr>
-      <th scope="row">Elliptic curve encryption</th>
-      <td class="design-table-cell--center">secp256k1</td>
-    </tr>
-    <tr>
-      <th scope="row">Post-quantum encryption</th>
-      <td class="design-table-cell--center">ML-KEM-768</td>
     </tr>
     <tr>
       <th scope="row">Password hardening</th>
       <td class="design-table-cell--center">Argon2id (1 GiB)</td>
     </tr>
     <tr>
-      <th scope="row">Password stored or transmitted</th>
+      <th scope="row">Password stored or sent</th>
       <td class="design-table-cell--center">Never</td>
     </tr>
   </tbody>

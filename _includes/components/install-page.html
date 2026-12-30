@@ -25,9 +25,7 @@ $ {{ cli.command }}
 ## 3.0
 {: #v3}
 
-3.0 is a release candidate, scheduled to release on January 5th, 2027.
-
-It's rebuilt in Rust, so it's faster and much smaller. Keys and secrets come in a new [versioned envelope]({{ '/docs/encryption-formats/#3' | relative_url }}) that names its algorithm, with [post-quantum encryption]({{ '/docs/encryption-formats/#mlkem768' | relative_url }}) when you want it. It also adds support for new products: [Backup]({{ '/backup/' | relative_url }}), [Custom]({{ '/custom/' | relative_url }}), and more.
+3.0 is a release candidate, scheduled to release on January 5th, 2027. It's smaller and faster.
 
 ```console
 $ curl -sfS https://install.dotenvx.com/install.sh | sh

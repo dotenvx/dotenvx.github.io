@@ -8,10 +8,6 @@ permalink: /docs/events/
 
 Events appear in Armor logs as `name` plus metadata. The event name identifies what happened; metadata adds context such as who performed the action, which team it affected, and where it occurred.
 
-## Dotenvx
-
-No events are recorded without Armor. Local encrypt, decrypt, and run do not write an audit log.
-
 ## Armor
 
 {% capture armor_events %}

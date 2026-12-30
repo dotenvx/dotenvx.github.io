@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 social_title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
-description: "By default, Armor never sees your secrets. You hold the encrypted files, Armor holds the key, and access ends when someone leaves."
+description: "You hold the encrypted files, Armor holds the key, and access ends when someone leaves."
 image: "/assets/img/og-image-armor.png"
 main_title: "Dotenvx Armor ⛨"
 main_layout: single
@@ -228,7 +228,7 @@ The same security features on both plans. Choose by team size.
 ## Trust
 
 **Custody**  
-By default, Armor never sees your secrets. You hold the encrypted files, Armor holds the key. A thief needs both.
+You hold the encrypted files, Armor holds the key. A thief needs both.
 
 **Security**  
 A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. secp256k1, the same curve as Bitcoin, with AES-256-GCM.

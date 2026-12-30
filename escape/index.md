@@ -64,7 +64,7 @@ The people who built dotenv and Dotenvx. You talk to us, not a ticket queue.
 
 Own your secrets. Don't rent them.
 
-You hold the encrypted files. Armor holds the key. A thief needs both.
+You hold the encrypted files. Armor holds the key. A thief needs both. Armor never stores your secrets. Vaults do.
 
 ---
 

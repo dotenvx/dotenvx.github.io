@@ -233,7 +233,7 @@ Armor Heavy is for teams of 10+, or any team that wants human approval and remot
 ## Trust
 
 **Custody**  
-You hold the encrypted files, Armor holds the key. A thief needs both. Armor never stores your secrets.
+You hold the encrypted files, Armor holds the key. A thief needs both. Armor never stores your secrets. Vaults do.
 
 **Security**  
 A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. secp256k1, the same curve as Bitcoin, with AES-256-GCM.

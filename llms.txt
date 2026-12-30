@@ -16,6 +16,7 @@ Follow the current Quickstart before changing a project's environment files. It 
 - [Quickstart](https://dotenvx.com/docs/quickstart.md): Encrypt, commit, and run your first .env, then configure production.
 - [Docs](https://dotenvx.com/docs.md): Current guides, SDKs, CLI commands, custody options, and reference material.
 - [Advanced](https://dotenvx.com/docs/advanced.md): Browse configuration and command references.
+- [Skill](https://dotenvx.com/skill.md): Install it so your coding agent keeps every .env file encrypted.
 - [What changed in 3.0](https://dotenvx.com/docs/v3.md): Breaking changes from 2.x. Read this before using commands or flags learned from Dotenvx 2.x.
 
 ## Dotenvx 3.0 defaults

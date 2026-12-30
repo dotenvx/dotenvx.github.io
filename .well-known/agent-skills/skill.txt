@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /.well-known/agent-skills/dotenvx/SKILL.md
+sitemap: false
+---
+{% include skill.txt %}

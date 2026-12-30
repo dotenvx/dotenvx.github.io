@@ -6,8 +6,6 @@ main_pill: "Free"
 main_heading_id: pulse
 description: "Your last 30 days with Dotenvx, drawn as a pulse. Earn a stamp for each thing you try."
 permalink: /pulse/
-image: "/assets/img/og-image-pulse.png"
-og_image: false
 main_layout: single
 code_highlighting: true
 ---

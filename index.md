@@ -6,8 +6,6 @@ description: "Encrypt .env files, commit them safely, and load environment varia
 main_title: "Dotenvx"
 main_pill: "Open source"
 main_heading_id: dotenvx
-image: "/assets/img/og-image-home.png"
-og_image: false
 main_layout: single
 code_highlighting: true
 ---

@@ -6,7 +6,11 @@ main_pill: "10¢/build"
 main_heading_id: custom
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software."
 permalink: /custom/
-image: "/assets/img/og-image-custom.png"
+# The hero is a GIF, so links share its first frame.
+image:
+  path: "/assets/img/screenshots/custom/mountains.png"
+  width: 1000
+  height: 1424
 og_image: false
 main_layout: single
 code_highlighting: true

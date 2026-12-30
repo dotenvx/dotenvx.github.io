@@ -12,7 +12,7 @@ code_highlighting: true
 
 > Bulletproof Backup–Recoverable Dotenvx
 
-<p><img class="main-image" src="{{ '/backup.png' | relative_url }}" alt="BACKUP ✚" width="768" height="150"></p>
+<p><a href="https://backup.dotenvx.com" rel="nofollow" data-umami-event="Backup Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}?v3" alt="The Dotenvx Backup page: a graph of keys and files backed up over time, the latest backups, and the restore command." width="2000" height="2848"></a></p>
 
 <button type="button" class="main-button" disabled>Coming Soon</button>
 
@@ -111,5 +111,3 @@ For $1/mo, Backup keeps an end-to-end encrypted copy. On a new machine, enter yo
 ## Screenshots
 
 <p><a href="{{ '/assets/img/screenshots/backup/restore.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/backup/restore.gif' | relative_url }}" alt="An agent asked to clean up a repo deletes four .env files and says sorry. The app can't find its .env file, then dx restore brings back the private keys and every .env file, and the app runs again." width="1000" height="1424" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}?v2"><img class="main-image" src="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}?v2" alt="The Dotenvx Backup page: a graph of keys and files backed up over time, the restore command, and the latest backups." width="2000" height="2848" loading="lazy"></a></p>

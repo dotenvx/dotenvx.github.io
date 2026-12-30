@@ -12,7 +12,7 @@ code_highlighting: true
 
 > Vital Signs–Visible Dotenvx
 
-<p><a href="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}?v2"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}?v2" alt="The Pulse page: a line of the last 30 days, taller on busier days, above the latest events and 24 stamps, 13 of them earned." width="2000" height="2848"></a></p>
+<p><a href="https://app.dotenvx.com/pulse" rel="nofollow" data-umami-event="Pulse Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}?v2" alt="The Pulse page: a line of the last 30 days, taller on busier days, above the latest events and 24 stamps, 13 of them earned." width="2000" height="2848"></a></p>
 
 [Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"}
 

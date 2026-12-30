@@ -12,7 +12,7 @@ code_highlighting: true
 
 > Vital Signs–Visible Dotenvx
 
-<p><a href="https://app.dotenvx.com/pulse" rel="nofollow" data-umami-event="Pulse Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}?v2" alt="The Pulse page: a line of the last 30 days, taller on busier days, above the latest events and 24 stamps, 13 of them earned." width="2000" height="2848"></a></p>
+<p><a href="https://app.dotenvx.com/pulse" rel="nofollow" data-umami-event="Pulse Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}?v3" alt="The Pulse page: a yellow line of the last 30 days, taller on busier days, above the latest events and 22 stamps, 13 of them earned." width="2000" height="2848"></a></p>
 
 [Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"}
 
@@ -35,4 +35,4 @@ Log in, then use Dotenvx as usual. Your last 30 days become a pulse, and each ne
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}?v2" alt="Claude asked to show my pulse: a line of the last 30 days, taller on busier days, above 13 earned stamps." width="2000" height="2848" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}?v3" alt="Claude asked to show my pulse: a line of the last 30 days, taller on busier days, above 13 earned stamps." width="2000" height="2848" loading="lazy"></a></p>

@@ -11,7 +11,20 @@ main_layout: single
 
 ## Products
 
-<style>.main .pricing-products :is(th, td):last-child { text-align: right; white-space: nowrap; }</style>
+<style>
+  .main .pricing-products :is(th, td):last-child { position: relative; padding-right: 30px; text-align: right; vertical-align: middle; white-space: nowrap; }
+  .main .pricing-products :is(th, td):first-child { border-right: 0; }
+  .main .pricing-products :is(th, td):last-child { border-left: 0; }
+  /* The whole row is the link: the product's own link covers it, and the chevron says so. */
+  .main .pricing-products tbody tr { position: relative; }
+  .main .pricing-products tbody a { text-decoration: none; }
+  .main .pricing-products tbody a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+  .main .pricing-products tbody a:focus-visible { outline: none; }
+  .main .pricing-products tbody a:focus-visible::after { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .main .pricing-products tbody tr:is(:hover, :focus-within) { background-color: light-dark(#e8e8ea, #242424); }
+  .main .pricing-products tbody td::after { content: ""; position: absolute; top: 50%; right: 13px; width: 6px; height: 6px; border: solid var(--syntax); border-width: 1.5px 1.5px 0 0; transform: translateY(-50%) rotate(45deg); }
+  .main .pricing-products tbody tr:hover td::after { border-color: var(--ink); }
+</style>
 
 <table class="main-data-table pricing-products">
   <thead>

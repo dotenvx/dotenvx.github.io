@@ -44,3 +44,30 @@ $ cosign verify-blob \
     dotenvx-3.0.0-rc9-darwin-arm64.tar.gz
 Verified OK
 ```
+
+---
+
+## 3.0
+{: #v3}
+
+3.0 is a release candidate. It adds [Backup]({{ '/backup/' | relative_url }}) and [Custom]({{ '/custom/' | relative_url }}).
+
+```console
+$ curl -sfS https://install.dotenvx.com/install.sh | sh
+```
+{: copy="curl -sfS https://install.dotenvx.com/install.sh | sh"}
+
+Or with npm:
+
+```console
+$ npm install @dotenvx/dotenvx@next
+```
+{: copy="npm install @dotenvx/dotenvx@next"}
+
+Check that you're on it. An older dotenvx can come first on your PATH.
+
+```console
+$ dx --version
+{{ site.data.latest_release }}
+```
+{: copy="dx --version"}

@@ -54,4 +54,4 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 
 <p><a href="{{ '/assets/img/screenshots/home/editor.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/editor.png' | relative_url }}" alt="A project open in a text editor: an encrypted .env file on top and its Dotenv.toml below." width="2000" height="2848" loading="lazy"></a></p>
 
-<p><a href="{{ '/assets/img/screenshots/home/protect.png' | relative_url }}?v3"><img class="main-image" src="{{ '/assets/img/screenshots/home/protect.png' | relative_url }}?v3" alt="dx protect in a terminal: git refuses to add a plaintext .env, dx encrypt fixes it and the commit goes through, then git refuses to add .env.keys." width="2000" height="2848" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/home/protect.png' | relative_url }}?v4"><img class="main-image" src="{{ '/assets/img/screenshots/home/protect.png' | relative_url }}?v4" alt="dx protect in a terminal: git refuses to add a plaintext .env, dx encrypt fixes it and the commit goes through, then git refuses to add .env.keys." width="2000" height="2848" loading="lazy"></a></p>

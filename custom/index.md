@@ -2,7 +2,7 @@
 title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
 social_title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
 main_title: "Custom ⌬︎"
-main_price: "10¢/build"
+main_pill: "10¢/build"
 main_heading_id: custom
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software."
 permalink: /custom/

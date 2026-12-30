@@ -2,7 +2,7 @@
 title: "Dotenvx Pulse · Vital Signs–Visible Dotenvx"
 social_title: "Dotenvx Pulse · Vital Signs–Visible Dotenvx"
 main_title: "Pulse ⎍"
-main_price: "Free"
+main_pill: "Free"
 main_heading_id: pulse
 description: "Your last 30 days with Dotenvx, drawn as a pulse. Earn a stamp for each thing you try."
 permalink: /pulse/

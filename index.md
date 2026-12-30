@@ -3,6 +3,9 @@ seo_title: "Dotenvx · Encrypt your .env files"
 title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
 social_title: "Dotenvx · Secure Dotenv–from the creator of dotenv"
 description: "Encrypt .env files, commit them safely, and load environment variables in any language or framework with Dotenvx, from the creator of dotenv."
+main_title: "Dotenvx"
+main_pill: "Open source"
+main_heading_id: dotenvx
 main_layout: single
 code_highlighting: true
 ---
@@ -11,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/home.png' | relative_url }}?v2" alt="dotenv. secured." width="768" height="307"></p>
 
-[Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"} • <span class="main-pill">Free</span>
+[Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
 For individuals, software teams, and enterprises.
 

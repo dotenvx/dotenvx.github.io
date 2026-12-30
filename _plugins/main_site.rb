@@ -57,7 +57,7 @@ class MainSite < Jekyll::Generator
     links = canonical_links(site)
     home = site.pages.find { |page| page.url == '/' }
     markdown = render_source(site, home, home.content)
-    publish(site, home, "# Dotenvx\n\n#{markdown}", links)
+    publish(site, home, titled_markdown(home, markdown), links)
 
     %w[pricing about armor opensource corporate legal privacy terms changelog blog newsletter pricing-old docs/install docs/quickstart docs/advanced docs/cli docs/sdk docs/guides docs careers careers/agent-engineer careers/corporate-sponsorships members/watt members/supermemory search sitemap 404.html].each do |slug|
       page = site.pages.find { |candidate| candidate.url.delete_suffix('/') == "/#{slug}" && candidate.data['layout'] != 'redirect' }
@@ -119,8 +119,8 @@ class MainSite < Jekyll::Generator
       title = page.data['cli_heading']
     end
     heading = "# #{CGI.escapeHTML(title)}"
-    # What the product costs, in a pill beside its name.
-    heading += %Q( <span class="main-pill">#{CGI.escapeHTML(page.data['main_price'])}</span>) if page.data['main_price']
+    # What the product costs, or "Open source", in a pill beside its name.
+    heading += %Q( <span class="main-pill">#{CGI.escapeHTML(page.data['main_pill'])}</span>) if page.data['main_pill']
     heading += "\n{: ##{anchor}}" if anchor && !anchor.empty?
     if page.data['main_heading_id']
       heading += %Q(\n{: id="#{CGI.escapeHTML(page.data['main_heading_id'])}"})

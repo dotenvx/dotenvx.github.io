@@ -2,7 +2,7 @@
 title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
 social_title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
 main_title: "Backup ✛︎"
-main_price: "$1/mo"
+main_pill: "$1/mo"
 main_heading_id: backup
 description: "An end-to-end encrypted copy of your private keys. Only you can decrypt it."
 permalink: /backup/

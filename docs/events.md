@@ -40,7 +40,7 @@ Events appear in Armor logs as `name` plus metadata. The event name identifies w
           <tr><td><code>join_requests/view</code></td><td>The team join requests list was opened.</td></tr>
           <tr><td><code>keypair/access</code></td><td>The private key was accessed.</td></tr>
           <tr><td><code>keypair/create</code></td><td>An armored key was created.</td></tr>
-          <tr><td><code>keypair/decrypt</code></td><td>Secrets were decrypted via Enclave without revealing the private key.</td></tr>
+          <tr><td><code>keypair/decrypt</code></td><td>Secrets were decrypted by Remote decryption without revealing the private key.</td></tr>
           <tr><td><code>keypair/delete</code></td><td>An armored key was deleted.</td></tr>
           <tr><td><code>keypair/move</code></td><td>An armored key was moved to another team.</td></tr>
           <tr><td><code>keypair/view</code></td><td>The keypair Details page was opened.</td></tr>
@@ -48,7 +48,7 @@ Events appear in Armor logs as `name` plus metadata. The event name identifies w
           <tr><td><code>keypair_access/revoke</code></td><td>A member's keypair access was revoked.</td></tr>
           <tr><td><code>keypair_infra/view</code></td><td>The Infra tab for an armored key was opened.</td></tr>
           <tr><td><code>keypair_name/update</code></td><td>A keypair name was changed.</td></tr>
-          <tr><td><code>keypair_setting_enclave/update</code></td><td>Enclave was turned on or off.</td></tr>
+          <tr><td><code>keypair_setting_enclave/update</code></td><td>Remote decryption was turned on or off.</td></tr>
           <tr><td><code>keypair_setting_guard/update</code></td><td>Guard was turned on or off.</td></tr>
           <tr><td><code>keypair_settings/view</code></td><td>The keypair Settings page was opened.</td></tr>
           <tr><td><code>keypair_team/view</code></td><td>The keypair Team page was opened.</td></tr>

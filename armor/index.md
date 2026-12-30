@@ -37,7 +37,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 ## Features
 
-Armor Heavy is for teams of 10+, or any team that wants human approval.
+Armor Heavy is for teams of 10+, or any team that wants human approval and remote decryption.
 
 <style>
   .main .armor-feature-table .design-table { table-layout: fixed; }
@@ -148,7 +148,12 @@ Armor Heavy is for teams of 10+, or any team that wants human approval.
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
-      <th scope="row">Enclaved keys</th>
+      <th scope="row">Remote decryption (the key never leaves Armor)</th>
+      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Keys in your own cloud</th>
       <td class="design-table-cell--center">{{ yes }}</td>
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>

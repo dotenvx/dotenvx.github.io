@@ -38,8 +38,6 @@ main_layout: single
   </tbody>
 </table>
 
----
-
 ## Billing
 
 **Trial**  

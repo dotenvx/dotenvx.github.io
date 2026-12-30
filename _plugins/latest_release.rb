@@ -1,25 +1,33 @@
-# Sets site.data.latest_release to the newest Dotenvx version on npm,
-# release candidates included. Falls back to FALLBACK when npm can't be reached.
+# Sets site.data.latest_release to the newest Dotenvx version on npm, release candidates included,
+# and site.data.latest_release_date to the day it came out. Falls back to FALLBACK, without a day,
+# when npm can't be reached.
 require "json"
 require "net/http"
+require "time"
+require "tzinfo"
 
 module LatestRelease
-  FALLBACK = "3.0.0-rc14"
-  TAGS_URL = URI("https://registry.npmjs.org/-/package/@dotenvx/dotenvx/dist-tags")
+  FALLBACK = "3.0.0-rc15"
+  PACKAGE_URL = URI("https://registry.npmjs.org/@dotenvx/dotenvx")
+  ZONE = TZInfo::Timezone.get("America/Los_Angeles")
 
-  def self.version
-    response = Net::HTTP.start(TAGS_URL.host, TAGS_URL.port, :ENV, use_ssl: true, open_timeout: 5, read_timeout: 5) do |http|
-      http.get(TAGS_URL.request_uri)
+  def self.find
+    response = Net::HTTP.start(PACKAGE_URL.host, PACKAGE_URL.port, :ENV, use_ssl: true, open_timeout: 5, read_timeout: 10) do |http|
+      http.get(PACKAGE_URL.request_uri)
     end
     response.value
-    versions = JSON.parse(response.body).values_at("latest", "next").compact
-    versions.grep(/\A\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?\z/).max_by { |v| Gem::Version.new(v) } || FALLBACK
+    package = JSON.parse(response.body)
+    versions = package.fetch("dist-tags").values_at("latest", "next").compact
+    version = versions.grep(/\A\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?\z/).max_by { |v| Gem::Version.new(v) }
+    return [FALLBACK, nil] unless version
+
+    [version, ZONE.utc_to_local(Time.parse(package.fetch("time").fetch(version)).getutc).to_date]
   rescue StandardError => e
     Jekyll.logger.warn "Latest release:", "using #{FALLBACK} (#{e.message})"
-    FALLBACK
+    [FALLBACK, nil]
   end
 end
 
 Jekyll::Hooks.register :site, :post_read do |site|
-  site.data["latest_release"] = (@latest_release ||= LatestRelease.version)
+  site.data["latest_release"], site.data["latest_release_date"] = (@latest_release ||= LatestRelease.find)
 end

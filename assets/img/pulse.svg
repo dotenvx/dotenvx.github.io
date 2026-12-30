@@ -1,4 +1,0 @@
----
-layout: null
----
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 307" width="768" height="307"><path fill="#0a0a0a" d="M0 0h768v307H0z"/><path fill="#ecd53f" d="M0 0h768v23H0z"/><path transform="translate(54 80)" d="{{ site.data.pulse.image }}" fill="none" stroke="#ecd53f" stroke-width="4"/></svg>

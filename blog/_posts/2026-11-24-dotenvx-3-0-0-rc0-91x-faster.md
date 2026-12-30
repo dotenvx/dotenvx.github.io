@@ -48,7 +48,7 @@ Finally, we have a Dotenvx that:
 - travels light under 10mb
 - and can be customized
 
-Full feature catalog: [https://armor.dotenvx.com/catalog.json](https://armor.dotenvx.com/catalog.json)
+Full feature catalog: [https://app.dotenvx.com/catalog.json](https://app.dotenvx.com/catalog.json)
 
 Next: We're updating the docs for Dotenvx 3 and putting it through its paces on our own infrastructure. Once that's done, we'll officially release 3.0.0. We don't have a firm date yet, but it'll be soon.
 

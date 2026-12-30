@@ -186,7 +186,7 @@ Last, we set `DOTENVX_ARMOR_TOKEN` in <a href="https://github.com/username/proje
 
 <img src="https://github.com/user-attachments/assets/db12882b-8b35-40db-a62f-238df32ff3f6" />
 
-Tip: Find your `DOTENVX_ARMOR_TOKEN` on your <a href="https://armor.dotenvx.com/settings">Dotenvx Settings Page</a>.
+Tip: Find your `DOTENVX_ARMOR_TOKEN` on your <a href="https://app.dotenvx.com/settings">Dotenvx Settings Page</a>.
 
 <img src="https://github.com/user-attachments/assets/df4f6146-5cf9-44a7-9a22-b967d675f3d8" />
 

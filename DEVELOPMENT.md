@@ -51,7 +51,7 @@ bundle exec ruby scripts/test-seo.rb
 Optionally sync from Radar by setting `PLANS_API_URL`:
 
 ```
-PLANS_API_URL=https://armor.dotenvx.com/public/plans bundle exec jekyll serve
+PLANS_API_URL=https://app.dotenvx.com/public/plans bundle exec jekyll serve
 PLANS_API_URL=http://localhost:3000/public/plans bundle exec jekyll serve
 ```
 
@@ -250,7 +250,7 @@ Pass the build directory as an argument if you used a custom destination.
 ### Newsletter signup
 
 The newsletter page, blog index, and article footer share `_includes/components/newsletter-signup.html`.
-The form posts to `https://armor.dotenvx.com/public/newsletter/subscribe` with
+The form posts to `https://app.dotenvx.com/public/newsletter/subscribe` with
 `email`, `source` (`newsletter`, `blog`, or `blog-post`), and an empty `website` honeypot.
 Armor sends a confirmation email; subscribers enter the newsletter list only
 when they confirm. The source is stored on the confirmed subscriber.

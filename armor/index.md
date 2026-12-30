@@ -14,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"}
+[Start Trial](https://app.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"}
 
 For software teams.
 
@@ -226,7 +226,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 {% endcapture %}
 {% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_4 %}
 
-[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
+[Start Trial](https://app.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
 
 ---
 

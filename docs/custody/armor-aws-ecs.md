@@ -325,9 +325,9 @@ From a workstation permitted by the task's security group, the response should b
 Record the deployment time in UTC and the production public key in .env.production. On your workstation, set DOTENVX_ARMOR_TOKEN to an operator token with log-read access. Query the team's key-access events, replacing the team slug and public key:
 
 ```console
-$ curl --fail --get 'https://armor.dotenvx.com/api/logs' --header "Authorization: Bearer $DOTENVX_ARMOR_TOKEN" --data-urlencode 'team=YOUR_PRODUCTION_TEAM' --data-urlencode 'events=keypair/access' --data-urlencode 'keypair=YOUR_PRODUCTION_PUBLIC_KEY' --data-urlencode 'per=100'
+$ curl --fail --get 'https://app.dotenvx.com/api/logs' --header "Authorization: Bearer $DOTENVX_ARMOR_TOKEN" --data-urlencode 'team=YOUR_PRODUCTION_TEAM' --data-urlencode 'events=keypair/access' --data-urlencode 'keypair=YOUR_PRODUCTION_PUBLIC_KEY' --data-urlencode 'per=100'
 ```
-{: copy="curl --fail --get 'https://armor.dotenvx.com/api/logs' --header \"Authorization: Bearer $DOTENVX_ARMOR_TOKEN\" --data-urlencode 'team=YOUR_PRODUCTION_TEAM' --data-urlencode 'events=keypair/access' --data-urlencode 'keypair=YOUR_PRODUCTION_PUBLIC_KEY' --data-urlencode 'per=100'"}
+{: copy="curl --fail --get 'https://app.dotenvx.com/api/logs' --header \"Authorization: Bearer $DOTENVX_ARMOR_TOKEN\" --data-urlencode 'team=YOUR_PRODUCTION_TEAM' --data-urlencode 'events=keypair/access' --data-urlencode 'keypair=YOUR_PRODUCTION_PUBLIC_KEY' --data-urlencode 'per=100'"}
 
 Find an entry with name keypair/access, outcome success, metadata.endpoint /api/armor/keyring, the matching metadata.public_key, and the automation token's metadata.access_token_short prefix. Its occurred_at or created_at should match the deployment window. Audit writes are asynchronous; retry if the event has not appeared yet.
 

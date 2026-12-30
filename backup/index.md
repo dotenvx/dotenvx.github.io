@@ -1,7 +1,9 @@
 ---
 title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
 social_title: "Dotenvx Backup · Bulletproof Backup–Recoverable Dotenvx"
-main_title: "Dotenvx Backup ✛︎"
+main_title: "Backup ✛︎"
+main_price: "$1/mo"
+main_heading_id: backup
 description: "An end-to-end encrypted copy of your private keys. Only you can decrypt it."
 permalink: /backup/
 main_layout: single
@@ -12,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/backup.png' | relative_url }}" alt="BACKUP ✚" width="768" height="150"></p>
 
-<button type="button" class="main-button" disabled>Coming Soon</button> <span class="main-pill">$1/mo</span>
+<button type="button" class="main-button" disabled>Coming Soon</button>
 
 For individuals.
 

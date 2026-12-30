@@ -119,6 +119,8 @@ class MainSite < Jekyll::Generator
       title = page.data['cli_heading']
     end
     heading = "# #{CGI.escapeHTML(title)}"
+    # What the product costs, in a pill beside its name.
+    heading += %Q( <span class="main-pill">#{CGI.escapeHTML(page.data['main_price'])}</span>) if page.data['main_price']
     heading += "\n{: ##{anchor}}" if anchor && !anchor.empty?
     if page.data['main_heading_id']
       heading += %Q(\n{: id="#{CGI.escapeHTML(page.data['main_heading_id'])}"})

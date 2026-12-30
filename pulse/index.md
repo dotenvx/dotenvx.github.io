@@ -1,7 +1,9 @@
 ---
 title: "Dotenvx Pulse · Vital Signs–Visible Dotenvx"
 social_title: "Dotenvx Pulse · Vital Signs–Visible Dotenvx"
-main_title: "Dotenvx Pulse ⎍"
+main_title: "Pulse ⎍"
+main_price: "Free"
+main_heading_id: pulse
 description: "Your last 30 days with Dotenvx, drawn as a pulse. Earn a stamp for each thing you try."
 permalink: /pulse/
 main_layout: single
@@ -12,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/pulse.png' | relative_url }}" alt="PULSE ⎍" width="768" height="150"></p>
 
-[Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"} <span class="main-pill">Free</span>
+[Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"}
 
 For individuals.
 

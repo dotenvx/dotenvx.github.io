@@ -332,6 +332,7 @@ body:not(.main-has-subnav) > .main-header {
   margin-bottom: 12px;
 }
 .main .main-page-heading h1 { margin: 0; }
+.main .main-page-heading h1 .main-pill { margin-inline-start: 4px; vertical-align: 2px; }
 .main-markdown-action {
   margin: auto 0 0;
   padding: 0 var(--main-nav-gutter) 24px;
@@ -1020,7 +1021,7 @@ body.overflow-hidden { overflow: hidden; }
 }
 .armor-keysee-fallback code { overflow-wrap: anywhere; }
 .armor-keysee[data-keysee-active="true"] .armor-keysee-fallback { visibility: hidden; }
-/* Pill: a small, quiet label, like Armor's plan pill. Beside a CTA it holds the price (Free, $1/mo). */
+/* Pill: a small, quiet label, like Armor's plan pill. Beside a product's name it holds the price (Free, $1/mo). */
 .main-pill {
   display: inline-block;
   padding: 1px 9px;

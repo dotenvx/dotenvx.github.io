@@ -3,7 +3,9 @@ title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 social_title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 description: "You hold the encrypted files, Armor holds the key, and access ends when someone leaves."
 image: "/assets/img/og-image-armor.png"
-main_title: "Dotenvx Armor ⛨"
+main_title: "Armor ⛨"
+main_price: "$10/mo"
+main_heading_id: armor
 main_layout: single
 code_highlighting: true
 ---
@@ -12,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"} <span class="main-pill">$10/mo</span>
+[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"}
 
 For software teams.
 

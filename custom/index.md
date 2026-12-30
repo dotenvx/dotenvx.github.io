@@ -1,7 +1,9 @@
 ---
 title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
 social_title: "Dotenvx Custom · Forged to Order–Composable Dotenvx"
-main_title: "Dotenvx Custom ⌬︎"
+main_title: "Custom ⌬︎"
+main_price: "10¢/build"
+main_heading_id: custom
 description: "Take only what you need. Dotenvx Custom builds are made from primitives, built into your software."
 permalink: /custom/
 main_layout: single
@@ -12,7 +14,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/custom.png' | relative_url }}" alt="CUSTOM ⌬" width="768" height="150"></p>
 
-<button type="button" class="main-button" disabled>Coming Soon</button> <span class="main-pill">10¢/build</span>
+<button type="button" class="main-button" disabled>Coming Soon</button>
 
 For custom workflows.
 

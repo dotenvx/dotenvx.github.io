@@ -6,13 +6,15 @@ description: "Encrypt .env files, commit them safely, and load environment varia
 main_title: "Dotenvx"
 main_pill: "Open source"
 main_heading_id: dotenvx
+image: "/assets/img/og-image-home.png"
+og_image: false
 main_layout: single
 code_highlighting: true
 ---
 
 > Secure Dotenv–from the creator of [dotenv](https://github.com/motdotla/dotenv){: .design-link}
 
-<p><img class="main-image" src="{{ '/home.png' | relative_url }}?v2" alt="dotenv. secured." width="768" height="307"></p>
+<p><a href="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}" alt="The dx command in a terminal, listing every Dotenvx command: run, get, set, encrypt, armor, backup, custom and more." width="2000" height="2848"></a></p>
 
 [Install]({{ '/docs/install/' | relative_url }}){: data-umami-event="Homepage Install button"} • [Quickstart]({{ '/docs/quickstart/' | relative_url }}){: data-umami-event="Homepage Quickstart button"}
 
@@ -49,8 +51,6 @@ From the creator of dotenv. Secrets are the glue of everything you build, so the
 ---
 
 ## Screenshots
-
-<p><a href="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/dx.png' | relative_url }}" alt="The dx command in a terminal, listing every Dotenvx command: run, get, set, encrypt, armor, backup, custom and more." width="2000" height="2848" loading="lazy"></a></p>
 
 <p><a href="{{ '/assets/img/screenshots/home/encrypt.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/home/encrypt.gif' | relative_url }}" alt="A plain .env file being encrypted: line by line, each secret scrambles and turns into ciphertext." width="1000" height="1424" loading="lazy"></a></p>
 

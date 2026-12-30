@@ -1,25 +1,25 @@
 ---
-title: "Dotenvx Escape · Leave Big Vault–Guided Dotenvx"
-social_title: "Dotenvx Escape · Leave Big Vault–Guided Dotenvx"
+title: "Dotenvx Escape · Leave Your Rent-a-Vault–Guided Dotenvx"
+social_title: "Dotenvx Escape · Leave Your Rent-a-Vault–Guided Dotenvx"
 main_title: "Dotenvx Escape"
-description: "We move your team off Big Vault and onto Dotenvx, by hand, with you."
+description: "We move your team off your Rent-a-Vault and onto Dotenvx, by hand, with you."
 permalink: /escape/
 main_layout: single
 noindex: true
 search: false
 ---
 
-> Leave Big Vault–Guided Dotenvx
+> Leave Your Rent-a-Vault–Guided Dotenvx
 
 <button type="button" class="main-button" disabled>Coming later</button> <span class="main-pill">$1,000</span>
 
-For small teams leaving Big Vault. One time, done for you.
+For small teams leaving a Rent-a-Vault. One time, done for you.
 
 ---
 
 ## Escape
 
-Big Vault rents your secrets back to you, by the seat, forever.
+A Rent-a-Vault rents your secrets back to you, by the seat, forever.
 
 Escape moves your team off it and onto Dotenvx. We do the move with you, by hand, until your team is running on it.
 
@@ -36,8 +36,8 @@ Escape moves your team off it and onto Dotenvx. We do the move with you, by hand
 ## What's Included
 
 - **A kickoff call** with the people who built dotenv and Dotenvx.
-- **A full inventory.** Every project, every environment, every secret you have in Big Vault.
-- **The move, done for you.** Your secrets come out of Big Vault and into encrypted `.env` files in your repos.
+- **A full inventory.** Every project, every environment, every secret you have in your Rent-a-Vault.
+- **The move, done for you.** Your secrets come out of your Rent-a-Vault and into encrypted `.env` files in your repos.
 - **Armor, set up.** Your keys armored, your team invited, access by person.
 - **A switch-over plan** for your CI and deploys, and we are on the call when you flip it.
 - **A direct line to us** from the first call until the old vault is canceled.
@@ -46,7 +46,7 @@ Escape moves your team off it and onto Dotenvx. We do the move with you, by hand
 
 ## $1,000, Once
 
-One price, one time. Big Vault bills you every month, so Escape pays for itself.
+One price, one time. A Rent-a-Vault bills you every month, so Escape pays for itself.
 
 After that you are on Armor: $10/mo for up to 9 people.
 

@@ -6,13 +6,15 @@ main_pill: "Free"
 main_heading_id: pulse
 description: "Your last 30 days with Dotenvx, drawn as a pulse. Earn a stamp for each thing you try."
 permalink: /pulse/
+image: "/pulse.png"
+og_image: false
 main_layout: single
 code_highlighting: true
 ---
 
 > Vital Signs–Visible Dotenvx
 
-<p><img class="main-image" src="{{ '/pulse.png' | relative_url }}" alt="PULSE ⎍" width="768" height="150"></p>
+<p><a href="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}" alt="The Pulse page: a line of the last 30 days, taller on busier days, above 24 stamps, 13 of them earned, and the latest events." width="2000" height="2848"></a></p>
 
 [Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"}
 
@@ -30,9 +32,3 @@ $ dx run -- yourapp
 dx run -- yourapp"}
 
 Log in, then use Dotenvx as usual. Your last 30 days become a pulse, and each new thing you try earns a stamp. [See what's recorded]({{ '/docs/events/' | relative_url }}).
-
----
-
-## Screenshots
-
-<p><a href="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/page.png' | relative_url }}" alt="The Pulse page: a line of the last 30 days, taller on busier days, above 24 stamps, 13 of them earned, and the latest events." width="2000" height="2848" loading="lazy"></a></p>

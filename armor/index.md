@@ -37,7 +37,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 ## Features
 
-The same security features on both plans. Choose by team size.
+Armor Heavy is for teams of 10+, or any team that wants human approval.
 
 <style>
   .main .armor-feature-table .design-table { table-layout: fixed; }
@@ -144,7 +144,7 @@ The same security features on both plans. Choose by team size.
     </tr>
     <tr>
       <th scope="row">Guard keys (human approval)</th>
-      <td class="design-table-cell--center">{{ yes }}</td>
+      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
       <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>

@@ -228,7 +228,7 @@ The same security features on both plans. Choose by team size.
 ## Trust
 
 **Custody**  
-You hold the encrypted files, Armor holds the key. A thief needs both.
+You hold the encrypted files, Armor holds the key. A thief needs both. Armor never stores your secrets.
 
 **Security**  
 A leaked repo isn’t a leaked secret, and a stolen laptop holds no keys. secp256k1, the same curve as Bitcoin, with AES-256-GCM.

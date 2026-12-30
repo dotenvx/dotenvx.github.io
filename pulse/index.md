@@ -30,3 +30,9 @@ $ dx run -- yourapp
 dx run -- yourapp"}
 
 Log in, then use Dotenvx as usual. Your last 30 days become a pulse, and each new thing you try earns a stamp. [See what's recorded]({{ '/docs/events/' | relative_url }}).
+
+---
+
+## Screenshots
+
+<p><a href="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}" alt="Claude asked to show my pulse: a line of the last 30 days, taller on busier days, above 13 earned stamps." width="2000" height="2848" loading="lazy"></a></p>

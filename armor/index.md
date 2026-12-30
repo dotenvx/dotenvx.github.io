@@ -248,3 +248,5 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 <p><a href="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}" alt="The Dotenvx Armor page: a fortress builds itself as keys and people are added, ending at 9 keys, 5 people and 40 days guarded." width="1000" height="1424" loading="lazy"></a></p>
 
 <p><a href="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}" alt="One key in Armor: its public key, who has access, and its custody in Armor, Vercel, GitHub Actions and AWS Secrets Manager." width="2000" height="2848" loading="lazy"></a></p>
+
+<p><a href="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}" alt="Claude asked to show my armor: the team drawn as a castle, a tower for each of 5 people, with 9 keys guarded for 40 days." width="2000" height="2848" loading="lazy"></a></p>

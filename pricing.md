@@ -34,7 +34,7 @@ main_layout: single
     <tr><th scope="row" colspan="2"><a href="{{ '/custom/' | relative_url }}" data-umami-event="Pricing Custom link">Custom&nbsp;⌬</a><br><span style="font-weight: 400;">For custom workflows</span></th><td>10¢/build</td></tr>
     <tr><th scope="row"><a href="{{ '/backup/' | relative_url }}" data-umami-event="Pricing Backup link">Backup&nbsp;✛</a><br><span style="font-weight: 400;">For individuals</span></th><td class="pricing-soc2"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="SOC 2 Type II" width="22" height="22"></td><td>$1/mo</td></tr>
     <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Armor link">Armor&nbsp;⛨</a><br><span style="font-weight: 400;">For teams of up to 9</span></th><td class="pricing-soc2"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="SOC 2 Type II" width="22" height="22"></td><td>$10/mo</td></tr>
-    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Heavy link">Armor Heavy&nbsp;⛨</a><br><span style="font-weight: 400;">For teams of 10+. Adds human approval and remote decryption.</span></th><td class="pricing-soc2"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="SOC 2 Type II" width="22" height="22"></td><td>$100/mo</td></tr>
+    <tr><th scope="row"><a href="{{ '/armor/' | relative_url }}" data-umami-event="Pricing Heavy link">Armor Heavy&nbsp;⛨</a><br><span style="font-weight: 400;">For teams of 10+. Adds human approval.</span></th><td class="pricing-soc2"><img src="{{ '/assets/img/aicpa-soc2.svg' | relative_url }}" alt="SOC 2 Type II" width="22" height="22"></td><td>$100/mo</td></tr>
   </tbody>
 </table>
 

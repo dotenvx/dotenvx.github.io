@@ -12,7 +12,7 @@ code_highlighting: true
 
 > Heavy Metal Security–Hardened Dotenvx
 
-<p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
+<p><a href="https://app.dotenvx.com/armor" rel="nofollow" data-umami-event="Armor Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}?v2" alt="The Dotenvx Armor page: a castle builds itself as keys and people are added, ending at 9 keys, 5 people and 40 days guarded." width="1000" height="1424"></a></p>
 
 [Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"}
 
@@ -244,8 +244,6 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 ---
 
 ## Screenshots
-
-<p><a href="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}" alt="The Dotenvx Armor page: a fortress builds itself as keys and people are added, ending at 9 keys, 5 people and 40 days guarded." width="1000" height="1424" loading="lazy"></a></p>
 
 <p><a href="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}" alt="One key in Armor: its public key, who has access, and its custody in Armor, Vercel, GitHub Actions and AWS Secrets Manager." width="2000" height="2848" loading="lazy"></a></p>
 

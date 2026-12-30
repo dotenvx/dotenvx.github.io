@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/armor.png' | relative_url }}" alt="Black armor with gold trim" width="768" height="620"></p>
 
-[Start Trial](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"} <span class="main-pill">$10/mo</span>
+[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Start Trial link"} <span class="main-pill">$10/mo</span>
 
 For software teams.
 
@@ -221,7 +221,7 @@ The same security features on both plans. Choose by team size.
 {% endcapture %}
 {% include components/design-table.html class="design-table-wrap--fill armor-feature-table" content=armor_features_4 %}
 
-[Start Trial](https://armor.dotenvx.com/signup){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
+[Start Trial](https://armor.dotenvx.com/new/team){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Features Start Trial link"} · 14-day free trial
 
 ---
 

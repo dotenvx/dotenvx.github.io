@@ -12,7 +12,7 @@ code_highlighting: true
 
 <p><img class="main-image" src="{{ '/pulse.png' | relative_url }}" alt="PULSE ⎍" width="768" height="150"></p>
 
-[See Yours](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"} <span class="main-pill">Free</span>
+[Log In](https://app.dotenvx.com/pulse){: .main-button .main-button-default rel="nofollow" data-umami-event="Pulse See Yours link"} <span class="main-pill">Free</span>
 
 For individuals.
 

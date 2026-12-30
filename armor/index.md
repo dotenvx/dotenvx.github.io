@@ -37,9 +37,19 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 ---
 
-## Features
+## Armor Heavy ⛨
 
-Armor Heavy is for teams of 10+, or any team that wants human approval and remote decryption.
+The key never leaves Armor, and a person approves its use.
+
+<p><a href="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}" alt="An agent deploying the api finds .env.production encrypted and asks for the key. You approve and it deploys. It asks again, you reject, and Armor denies access. Not on a Friday." width="1000" height="1424" loading="lazy"></a></p>
+
+[Start Trial](https://armor.dotenvx.com/new/team?plan=heavy){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Heavy Start Trial link"} <span class="main-pill">$100/mo</span>
+
+For teams running agents, and teams of 10+.
+
+---
+
+## Features
 
 <style>
   .main .armor-feature-table .design-table { table-layout: fixed; }
@@ -66,13 +76,23 @@ Armor Heavy is for teams of 10+, or any team that wants human approval and remot
   <tbody>
     <tr>
       <th scope="row">People</th>
-      <td class="design-table-cell--center">1–9</td>
-      <td class="design-table-cell--center">10+</td>
+      <td class="design-table-cell--center">Up to 9</td>
+      <td class="design-table-cell--center">Any size</td>
     </tr>
     <tr>
       <th scope="row">Price</th>
       <td class="design-table-cell--center">$10/mo</td>
       <td class="design-table-cell--center">$100/mo</td>
+    </tr>
+    <tr>
+      <th scope="row">Human approval</th>
+      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
+      <td class="design-table-cell--center">{{ yes }}</td>
+    </tr>
+    <tr>
+      <th scope="row">Remote decryption</th>
+      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
+      <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
   </tbody>
 {% endcapture %}
@@ -143,16 +163,6 @@ Armor Heavy is for teams of 10+, or any team that wants human approval and remot
       <th scope="row">Armored keys</th>
       <td class="design-table-cell--center">Unlimited</td>
       <td class="design-table-cell--center">Unlimited</td>
-    </tr>
-    <tr>
-      <th scope="row">Guard keys (human approval)</th>
-      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
-      <td class="design-table-cell--center">{{ yes }}</td>
-    </tr>
-    <tr>
-      <th scope="row">Remote decryption (the key never leaves Armor)</th>
-      <td class="design-table-cell--center"><span aria-label="Not included">—</span></td>
-      <td class="design-table-cell--center">{{ yes }}</td>
     </tr>
     <tr>
       <th scope="row">Keys in your own cloud</th>
@@ -248,7 +258,5 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 ## Screenshots
 
 <p><a href="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}" alt="The Dotenvx Armor page: a fortress builds itself as keys and people are added, ending at 9 keys, 5 people and 40 days guarded." width="1000" height="1424" loading="lazy"></a></p>
-
-<p><a href="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}" alt="An agent deploying the api finds .env.production encrypted and asks for the key. You approve and it deploys. It asks again, you reject, and Armor denies access. Not on a Friday." width="1000" height="1424" loading="lazy"></a></p>
 
 <p><a href="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}" alt="One key in Armor: its public key, who has access, and its custody in Armor, Vercel, GitHub Actions and AWS Secrets Manager." width="2000" height="2848" loading="lazy"></a></p>

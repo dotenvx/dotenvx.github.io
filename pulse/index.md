@@ -35,4 +35,4 @@ Log in, then use Dotenvx as usual. Your last 30 days become a pulse, and each ne
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}?v5" alt="Claude asked to show my Dotenvx pulse: a line of the last 30 days, taller on busier days, above 13 earned stamps." width="2000" height="2848" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude.png' | relative_url }}?v6" alt="Claude asked to show my Dotenvx pulse: a line of the last 30 days, taller on busier days, above 13 earned stamps." width="2000" height="2848" loading="lazy"></a></p>

@@ -1,7 +1,7 @@
 ---
 title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
 social_title: "Dotenvx Armor · Heavy Metal Security–Hardened Dotenvx"
-description: "You hold the encrypted files, Armor holds the key, and access ends when someone leaves."
+description: "You hold your secrets. We hold just the keys. If we're ever breached, there are no secrets to find."
 image: "/assets/img/og-image-armor.png"
 main_title: "Armor ⛨"
 main_pill: "$10/mo"

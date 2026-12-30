@@ -65,7 +65,7 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
     <tr>
       <th scope="row">People</th>
       <td class="design-table-cell--center">Up to 9</td>
-      <td class="design-table-cell--center">Any size</td>
+      <td class="design-table-cell--center">10+</td>
     </tr>
     <tr>
       <th scope="row">Price</th>

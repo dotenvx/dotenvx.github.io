@@ -871,7 +871,7 @@ body.overflow-hidden { overflow: hidden; }
   overflow-x: auto;
 }
 .main .docs-stats-table .design-table { min-width: 38rem; }
-.main .docs-stats-table img { vertical-align: middle; }
+.main :is(.docs-stats-table img, img[alt="downloads"]) { vertical-align: middle; }
 .main .docs-stats-note {
   column-span: all;
   color: var(--syntax);

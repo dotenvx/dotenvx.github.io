@@ -18,9 +18,7 @@ code_highlighting: true
 
 For individuals, software teams, and enterprises.
 
-[![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx)
-
-{{ site.data.latest_release }}{% if site.data.latest_release_date %}, {{ site.data.latest_release_date | date: "%b&nbsp;%-d" }}{% endif %}
+[![downloads](https://img.shields.io/npm/dw/@dotenvx/dotenvx)](https://www.npmjs.com/package/@dotenvx/dotenvx) • {{ site.data.latest_release }}{% if site.data.latest_release_date %}, {{ site.data.latest_release_date | date: "%b&nbsp;%-d" }}{% endif %}
 
 ---
 

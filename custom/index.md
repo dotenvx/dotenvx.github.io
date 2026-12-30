@@ -31,36 +31,6 @@ Adds or removes features in your Dotenvx build.
 
 ---
 
-## Catalog
-
-Add what you need. Remove what you don't.
-
-<style>.main .v2-prices :is(th, td):last-child { text-align: right; }</style>
-
-<table class="main-data-table v2-prices">
-  <tbody>
-    <tr><th scope="row">1Password</th><td>+ add</td></tr>
-    <tr><th scope="row">Bitwarden</th><td>+ add</td></tr>
-    <tr><th scope="row">Run</th><td>✓ included</td></tr>
-    <tr><th scope="row">Expand</th><td>✓ included</td></tr>
-    <tr><th scope="row">Exec</th><td>✓ included</td></tr>
-    <tr><th scope="row">Get</th><td>✓ included</td></tr>
-    <tr><th scope="row">Set</th><td>✓ included</td></tr>
-    <tr><th scope="row">Del</th><td>✓ included</td></tr>
-    <tr><th scope="row">Encrypt</th><td>✓ included</td></tr>
-    <tr><th scope="row">Decrypt</th><td>✓ included</td></tr>
-    <tr><th scope="row">Keypair</th><td>✓ included</td></tr>
-    <tr><th scope="row">Env Keys</th><td>✓ included</td></tr>
-    <tr><th scope="row">Keyring</th><td>✓ included</td></tr>
-    <tr><th scope="row">Auth</th><td>✓ included</td></tr>
-    <tr><th scope="row">Armor</th><td>✓ included</td></tr>
-    <tr><th scope="row">SDK</th><td>✓ included</td></tr>
-    <tr><th scope="row">Telemetry</th><td>✓ included</td></tr>
-  </tbody>
-</table>
-
----
-
 ## Screenshots
 
 <p><a href="{{ '/assets/img/screenshots/custom/mountains.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/custom/mountains.gif' | relative_url }}" alt="The Dotenvx Custom page: as features are unticked one by one, a mountain range sinks from 19 features to a single small peak of 2." width="1000" height="1424" loading="lazy"></a></p>

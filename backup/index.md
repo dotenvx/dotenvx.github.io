@@ -14,7 +14,7 @@ code_highlighting: true
 
 <p><a href="https://backup.dotenvx.com" rel="nofollow" data-umami-event="Backup Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/backup/page.png' | relative_url }}?v3" alt="The Dotenvx Backup page: a graph of keys and files backed up over time, the latest backups, and the restore command." width="2000" height="2848"></a></p>
 
-<button type="button" class="main-button" disabled>Coming Soon</button>
+[Buy](https://backup.dotenvx.com){: .main-button .main-button-default rel="nofollow" data-umami-event="Backup Buy link"}
 
 For individuals.
 

@@ -20,7 +20,7 @@ code_highlighting: true
 
 <p><a href="https://custom.dotenvx.com" rel="nofollow" data-umami-event="Custom Hero link"><img class="main-image" src="{{ '/assets/img/screenshots/custom/mountains.gif' | relative_url }}?v2" alt="The Dotenvx Custom page: as features are unticked one by one, a mountain range sinks from 19 features to a single small peak of 2." width="1000" height="1424"></a></p>
 
-<button type="button" class="main-button" disabled>Coming Soon</button>
+[Build](https://custom.dotenvx.com){: .main-button .main-button-default rel="nofollow" data-umami-event="Custom Build link"}
 
 For custom workflows.
 

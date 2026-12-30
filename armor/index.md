@@ -37,18 +37,6 @@ Encrypt, then move keys into Armor with `armor up`. Your app gets its key from A
 
 ---
 
-## Armor Heavy ⛨
-
-Adds human approval and remote decryption.
-
-<p><a href="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/approve.gif' | relative_url }}" alt="An agent deploying the api finds .env.production encrypted and asks for the key. You approve and it deploys. It asks again, you reject, and Armor denies access. Not on a Friday." width="1000" height="1424" loading="lazy"></a></p>
-
-[Start Trial](https://armor.dotenvx.com/new/team?plan=heavy){: .main-button .main-button-default rel="nofollow" data-umami-event="Armor Heavy Start Trial link"} <span class="main-pill">$100/mo</span>
-
-For teams running agents, and teams of 10+.
-
----
-
 ## Features
 
 <style>

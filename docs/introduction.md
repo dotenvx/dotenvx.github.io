@@ -43,6 +43,7 @@ $ dx help
 ## Agents
 
 - [Dotenv.toml](/docs/dotenv-toml/)
+- [MCP](/docs/mcp/)
 
 ## CLI
 

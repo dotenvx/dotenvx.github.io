@@ -80,6 +80,13 @@ entries:
       - secrets in codex
       - runtime leak protection
       - log redaction
+  /docs/mcp/:
+    boost: 80
+    aliases:
+      - mcp server
+      - model context protocol
+      - connector
+      - chatgpt
   /docs/dotenv-toml/:
     boost: 80
     aliases:

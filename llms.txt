@@ -40,6 +40,7 @@ These differ from 2.x and from most examples written before December 2026:
 - [1Password custody](https://dotenvx.com/docs/custody/1password.md): Store private keys in 1Password.
 - [Bitwarden custody](https://dotenvx.com/docs/custody/bitwarden.md): Store private keys in Bitwarden.
 - [Dotenv.toml](https://dotenvx.com/docs/dotenv-toml.md): Environment-variable declarations and policies for validation, encryption, and redaction.
+- [MCP](https://dotenvx.com/docs/mcp.md): Connect Dotenvx to Claude, ChatGPT or Codex at `https://app.dotenvx.com/mcp`. Sign-in is OAuth.
 - [Backup](https://dotenvx.com/docs/cli/backup.md): `dotenvx backup` keeps an end-to-end encrypted copy of your private keys. Covers what happens without a terminal.
 - [Custom builds](https://dotenvx.com/docs/cli/custom.md): Add or remove commands and integrations with `dotenvx custom`.
 - [Errors](https://dotenvx.com/docs/errors.md): Error codes with their causes and fixes.

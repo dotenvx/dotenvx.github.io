@@ -89,6 +89,8 @@ guide_sections:
       - label: Cursor
         href: /docs/cursor/
         icon: cursor
+      - label: MCP
+        href: /docs/mcp/
   - title: Password Managers
     links:
       - label: 1Password

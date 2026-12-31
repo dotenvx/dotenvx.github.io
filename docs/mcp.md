@@ -88,6 +88,18 @@ show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
 
+### HTTP ERROR 431
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/localhost-cookies.gif' | relative_url }}" alt="Clearing localhost cookies in Chrome: the info icon left of the address, Cookies and site data, Manage on-device site data, delete localhost, Done. Then Authenticate again in Claude Code, and it is signed in." width="1000" height="1424" loading="lazy"></p>
+
+Your browser has too many `localhost` cookies, from your local projects. Clear them in Chrome.
+
+1. Click the info icon left of the address, then **Cookies and site data**.
+2. Click **Manage on-device site data**, delete `localhost`, and click **Done**.
+3. In Claude Code, choose **Authenticate** again.
+
+This logs you out of your local projects.
+
 ---
 
 ## ChatGPT Desktop

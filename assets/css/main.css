@@ -325,7 +325,9 @@ body:not(.main-has-subnav) > .main-header {
   }
 }
 
-.main--wide { max-width: 1024px; }
+.main--wide { max-width: calc(680px + 2 * var(--main-gutter)); } /* as wide as Pulse, Backup and Custom in the app */
+.main--wide:has(.main-pricing-comparison) { max-width: 1024px; } /* the legacy pricing tables */
+@media (min-width: 701px) { .main--wide .design-table td:first-child:has(code) { white-space: nowrap; } }
 
 .main-page-heading {
   column-span: all;

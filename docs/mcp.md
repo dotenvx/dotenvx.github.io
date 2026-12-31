@@ -25,7 +25,7 @@ https://app.dotenvx.com/mcp
 
 There is no key to paste. You sign in to Dotenvx in your browser and press Connect. Don't have an account? [Sign up](https://app.dotenvx.com/signup), it's free.
 
-## Claude
+## Claude Desktop
 
 1. Open **Plugins**, click **Add**, then **Add custom connector**.
 2. Enter `https://app.dotenvx.com/mcp` and click **Continue**.
@@ -34,18 +34,43 @@ There is no key to paste. You sign in to Dotenvx in your browser and press Conne
 
 On a Team or Enterprise plan, an owner adds it first under Organization settings → Connectors. Then each person connects.
 
-### Claude Code
+## Claude Code
 
-Added it in Claude already? Claude Code has it too when you're logged in with the same Claude account. Type `/mcp` to check.
-
-Or add it from your terminal.
+In your terminal, add Dotenvx.
 
 ```console
-$ claude mcp add --transport http dotenvx https://app.dotenvx.com/mcp
+$ claude mcp add --scope user --transport http dotenvx https://app.dotenvx.com/mcp
 ```
-{: copy="claude mcp add --transport http dotenvx https://app.dotenvx.com/mcp"}
+{: copy="claude mcp add --scope user --transport http dotenvx https://app.dotenvx.com/mcp"}
 
-Then open Claude Code, type `/mcp`, pick `dotenvx` and sign in.
+Then open Claude Code.
+
+```console
+$ claude
+```
+{: copy="claude"}
+
+Then type `/mcp`.
+
+```text
+/mcp
+```
+{: copy="/mcp"}
+
+Pick `dotenvx`, then **Authenticate**. Your browser opens. Sign in and press **Connect**.
+
+```text
+Signed in and connected to dotenvx.
+```
+
+Now ask for your armor.
+
+```text
+show my dotenvx armor
+```
+{: copy="show my dotenvx armor"}
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-code.gif' | relative_url }}" alt="Adding Dotenvx to Claude Code: claude mcp add in the terminal, claude, /mcp, Authenticate, and Connect in the browser. Then it is signed in, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 ## ChatGPT
 

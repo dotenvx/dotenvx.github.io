@@ -25,10 +25,30 @@ https://app.dotenvx.com/mcp
 
 ## Claude Desktop
 
-1. Open **Plugins**, click **Add**, then **Add custom connector**.
-2. Enter `https://app.dotenvx.com/mcp` and click **Continue**.
-3. Name it `Dotenvx`. Claude finds OAuth by itself. Click **Add**.
-4. Sign in and press **Connect**.
+Open **Plugins**, click **Add**, then **Add custom connector**. Enter the server URL.
+
+```text
+https://app.dotenvx.com/mcp
+```
+{: copy="https://app.dotenvx.com/mcp"}
+
+Click **Continue** and name it.
+
+```text
+Dotenvx
+```
+{: copy="Dotenvx"}
+
+Click **Add**. Your browser opens. Sign in and press **Connect**.
+
+Now ask for your armor.
+
+```text
+show my dotenvx armor
+```
+{: copy="show my dotenvx armor"}
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-desktop.gif' | relative_url }}" alt="Adding Dotenvx to Claude Desktop: Plugins, Add, Add custom connector, the server URL, Continue, the name, Add, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 On a Team or Enterprise plan, an owner adds it first under Organization settings → Connectors. Then each person connects.
 
@@ -74,17 +94,30 @@ show my dotenvx armor
 
 ## ChatGPT Desktop
 
-1. Open **Plugins**, click **Add**, then **Add custom MCP server**.
-2. Fill in the form.
+Open **Plugins**, click **Add**, then **Add custom MCP server**. Name it.
 
-   | Field | Value |
-   | --- | --- |
-   | Name | `Dotenvx` |
-   | Server URL | `https://app.dotenvx.com/mcp` |
-   | Authentication | `OAuth` |
+```text
+Dotenvx
+```
+{: copy="Dotenvx"}
 
-3. Check **I understand and want to continue** and click **Create as a plugin**.
-4. Sign in and press **Connect**.
+Enter the server URL.
+
+```text
+https://app.dotenvx.com/mcp
+```
+{: copy="https://app.dotenvx.com/mcp"}
+
+Leave **Authentication** on OAuth. Check **I understand and want to continue** and click **Create as a plugin**. Your browser opens. Sign in and press **Connect**.
+
+Now ask for your armor.
+
+```text
+show my dotenvx armor
+```
+{: copy="show my dotenvx armor"}
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/chatgpt-desktop.gif' | relative_url }}" alt="Adding Dotenvx to ChatGPT Desktop: Plugins, Add, Add custom MCP server, the name and server URL, Create as a plugin, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 ## Codex
 
@@ -114,6 +147,8 @@ Now ask for your armor.
 show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/codex.gif' | relative_url }}" alt="Adding Dotenvx to Codex: codex mcp add in the terminal, and Connect in the browser. Then codex is opened, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 ---
 

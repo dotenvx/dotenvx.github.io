@@ -35,4 +35,4 @@ Log in, then use Dotenvx as usual. Your last 30 days become a pulse, and each ne
 
 ## Screenshots
 
-<p><a href="{{ '/assets/img/screenshots/pulse/claude-code.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude-code.png' | relative_url }}" alt="Claude Code asked to show my dotenvx pulse: a chart in the terminal of the last 30 days, busiest on December 20 with 61, a 6-day streak, 13 of 22 stamps, and the latest commands." width="2000" height="2848" loading="lazy"></a></p>
+<p><a href="{{ '/assets/img/screenshots/pulse/claude-code.gif' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/pulse/claude-code.gif' | relative_url }}" alt="dx login and dx encrypt in a terminal. Then Claude Code is asked to show my dotenvx pulse: a chart of the last 30 days, busiest on December 20 with 61, a 6-day streak, 13 of 22 stamps, and the latest events, with the encrypt and the login on top." width="1000" height="1424" loading="lazy"></a></p>

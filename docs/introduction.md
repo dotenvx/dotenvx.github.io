@@ -24,6 +24,7 @@ $ dx help
 - [Quickstart]({{ '/docs/quickstart/' | relative_url }})
 - [Custody]({{ '/docs/custody/' | relative_url }})
 - [Agents]({{ '/docs/dotenv-toml/' | relative_url }})
+- [MCP]({{ '/docs/mcp/' | relative_url }})
 - [Advanced]({{ '/docs/advanced/' | relative_url }})
 - [CLI]({{ '/docs/cli/' | relative_url }})
 - [Whitepaper]({{ '/whitepaper.pdf' | relative_url }})
@@ -43,7 +44,6 @@ $ dx help
 ## Agents
 
 - [Dotenv.toml](/docs/dotenv-toml/)
-- [MCP](/docs/mcp/)
 
 ## CLI
 

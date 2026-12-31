@@ -23,6 +23,8 @@ https://app.dotenvx.com/mcp
 
 ## Claude Desktop
 
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-desktop.gif' | relative_url }}" alt="Adding Dotenvx to Claude Desktop: Plugins, Add, Add custom connector, the server URL, Continue, the name, Add, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
+
 Open **Plugins**, click **Add**, then **Add custom connector**. Enter the server URL.
 
 ```text
@@ -46,11 +48,11 @@ show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
 
-<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-desktop.gif' | relative_url }}" alt="Adding Dotenvx to Claude Desktop: Plugins, Add, Add custom connector, the server URL, Continue, the name, Add, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
-
 On a Team or Enterprise plan, an owner adds it first under Organization settings → Connectors. Then each person connects.
 
 ## Claude Code
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-code.gif' | relative_url }}" alt="Adding Dotenvx to Claude Code: claude mcp add in the terminal, claude, /mcp, Authenticate, and Connect in the browser. Then it is signed in, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 In your terminal, add Dotenvx.
 
@@ -86,11 +88,11 @@ show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
 
-<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-code.gif' | relative_url }}" alt="Adding Dotenvx to Claude Code: claude mcp add in the terminal, claude, /mcp, Authenticate, and Connect in the browser. Then it is signed in, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
-
 ---
 
 ## ChatGPT Desktop
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/chatgpt-desktop.gif' | relative_url }}" alt="Adding Dotenvx to ChatGPT Desktop: Plugins, Add, Add custom MCP server, the name and server URL, Create as a plugin, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 Open **Plugins**, click **Add**, then **Add custom MCP server**. Name it.
 
@@ -115,9 +117,9 @@ show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
 
-<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/chatgpt-desktop.gif' | relative_url }}" alt="Adding Dotenvx to ChatGPT Desktop: Plugins, Add, Add custom MCP server, the name and server URL, Create as a plugin, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
-
 ## Codex
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/codex.gif' | relative_url }}" alt="Adding Dotenvx to Codex: codex mcp add in the terminal, and Connect in the browser. Then codex is opened, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
 In your terminal, add Dotenvx.
 
@@ -146,25 +148,13 @@ show my dotenvx armor
 ```
 {: copy="show my dotenvx armor"}
 
-<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/codex.gif' | relative_url }}" alt="Adding Dotenvx to Codex: codex mcp add in the terminal, and Connect in the browser. Then codex is opened, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
-
 ---
-
-## Ask
-
-Start a new chat and ask for one of these.
-
-- Show my Dotenvx armor
-- Show my Dotenvx backup
-- Show my Dotenvx pulse
-- Who used our production key this week?
-- How do I encrypt my .env with Dotenvx?
-
-<p><a href="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}?v6"><img class="main-image" src="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}?v6" alt="Claude asked to show my Dotenvx armor: the team drawn as a castle, a tower for each of 5 people, with 9 keys guarded for 40 days." width="2000" height="2848" loading="lazy"></a></p>
 
 ## Tools
 
-Every tool only reads.
+<p><a href="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}?v6"><img class="main-image" src="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}?v6" alt="Claude asked to show my Dotenvx armor: the team drawn as a castle, a tower for each of 5 people, with 9 keys guarded for 40 days." width="2000" height="2848" loading="lazy"></a></p>
+
+Ask your agent what tools are available, and what you can ask for.
 
 | Tool | What it reads |
 | --- | --- |

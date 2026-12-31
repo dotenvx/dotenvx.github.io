@@ -251,4 +251,6 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 
 <p><a href="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/claude.png' | relative_url }}?v6" alt="Claude asked to show my Dotenvx armor: the team drawn as a castle, a tower for each of 5 people, with 9 keys guarded for 40 days." width="2000" height="2848" loading="lazy"></a></p>
 
+<p><a href="{{ '/assets/img/screenshots/armor/claude-code.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/claude-code.png' | relative_url }}" alt="Claude Code asked to show my dotenvx armor: a chart in the terminal of keys guarded by Armor, growing from 2 to 9 in 40 days, and a table of how many keys each of 5 people can use." width="2000" height="2848" loading="lazy"></a></p>
+
 [Connect Claude, ChatGPT or Codex →](/docs/mcp/)

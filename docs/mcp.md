@@ -172,6 +172,8 @@ Ask your agent what tools are available, and what you can ask for.
 | --- | --- |
 | `armor` | A team's castle: its people, keys and days guarded |
 | `armor_teams` | Your teams and your role on each |
+| `armor_members` | Who is on a team and their role, for owners and admins |
+| `armor_invitations` | A team's invitations, for owners and admins |
 | `armor_logs` | A team's audit log, for owners and admins |
 | `armor_log` | One event from that log |
 | `armor_keyring` | The private key for one encrypted `.env` file |

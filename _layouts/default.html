@@ -22,7 +22,7 @@
   <script src="{{ '/assets/js/main-mode.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
 <body{% if main_about_section or main_docs_section or main_armor_section or main_backup_section or main_custom_section or main_pulse_section %} class="main-has-subnav"{% endif %}>
-  <div class="main-notice"><a href="{{ '/docs/install/' | relative_url }}#v3" data-umami-event="Notice 3.0 link"><strong>New</strong> · <span>Dotenvx 3.0, January 5th</span></a></div>
+  <div class="main-notice"><a href="{{ '/docs/v3/' | relative_url }}" data-umami-event="Notice 3.0 link"><strong>New</strong> · <span>Dotenvx 3.0, January 5th</span></a></div>
   <header class="main-header">
     <div class="main-nav">
       <a class="main-nav-home" href="{{ '/' | relative_url }}" aria-label="Dotenvx"{% if page.url == '/' %} aria-current="page"{% endif %}>

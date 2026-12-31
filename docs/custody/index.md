@@ -13,12 +13,12 @@ options:
   href: "/docs/custody/keyring/"
 - title: Armor ⛨
   href: "/docs/custody/armor/"
-- title: ".env.keys"
-  href: "/docs/custody/env-keys/"
 - title: 1Password
   href: "/docs/custody/1password/"
 - title: Bitwarden
   href: "/docs/custody/bitwarden/"
+- title: ".env.keys"
+  href: "/docs/custody/env-keys/"
 ---
 
 ## <span id="native">Keyring</span>
@@ -61,10 +61,10 @@ When you run your app with Dotenvx, it requests key access from Armor.
 ## <span id="production"><span id="change-custody"><span id="more">More Custody Options</span></span></span>
 {: #custodians}
 
-Store keys in a `.env.keys` file or a password manager your organization already uses. Each guide explains where your private keys are stored and how to set it up.
+Store keys in a password manager your organization already uses or a `.env.keys` file. Each guide explains where your private keys are stored and how to set it up.
 
-- <span id="env-keys"></span><span id="local-development"></span><span id="local"></span><span id="classic"></span>[.env.keys](/docs/custody/env-keys/)
 - <span id="password-managers"></span>[1Password](/docs/custody/1password/)
 - [Bitwarden](/docs/custody/bitwarden/)
+- <span id="env-keys"></span><span id="local-development"></span><span id="local"></span><span id="classic"></span>[.env.keys](/docs/custody/env-keys/)
 
 Each custodian has `up` and `down` commands to move an existing key in or out, such as `dx keyring up` or `dx 1password up`.

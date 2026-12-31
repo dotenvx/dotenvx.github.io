@@ -4,7 +4,7 @@ main_layout: single
 code_highlighting: true
 description: "Connect Dotenvx to your coding agent."
 permalink: /docs/mcp/
-# The hero is a GIF, so links share one frame of it.
+# What a shared link shows.
 image:
   path: "/assets/img/screenshots/mcp/connect.png"
   width: 1000
@@ -18,8 +18,6 @@ eyebrow_href: "/docs/introduction/"
 https://app.dotenvx.com/mcp
 ```
 {: copy="https://app.dotenvx.com/mcp"}
-
-<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/connect.gif' | relative_url }}" alt="Adding Dotenvx to a chat app: Plugins, Add, Add custom MCP server, the address https://app.dotenvx.com/mcp, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424"></p>
 
 ---
 

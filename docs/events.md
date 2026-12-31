@@ -33,11 +33,13 @@ Events appear in Armor logs as `name` plus metadata. The event name identifies w
           <tr><td><code>invitation/delete</code></td><td>A team invitation was cancelled.</td></tr>
           <tr><td><code>invitation/update</code></td><td>A team invitation was updated.</td></tr>
           <tr><td><code>invitation/view</code></td><td>A team invitation was opened for management.</td></tr>
+          <tr><td><code>invitations/read</code></td><td>The team's invitations were read through the API.</td></tr>
           <tr><td><code>invitations/view</code></td><td>The team invitations list was opened.</td></tr>
           <tr><td><code>join_request/cancel</code></td><td>A join request was cancelled.</td></tr>
           <tr><td><code>join_request/create</code></td><td>Someone requested to join the team.</td></tr>
           <tr><td><code>join_request/update</code></td><td>A join request was accepted or declined.</td></tr>
           <tr><td><code>join_request/view</code></td><td>A join request was opened for review.</td></tr>
+          <tr><td><code>join_requests/read</code></td><td>The team's join requests were read through the API.</td></tr>
           <tr><td><code>join_requests/view</code></td><td>The team join requests list was opened.</td></tr>
           <tr><td><code>keypair/access</code></td><td>The private key was accessed.</td></tr>
           <tr><td><code>keypair/create</code></td><td>An armored key was created.</td></tr>
@@ -62,6 +64,7 @@ Events appear in Armor logs as `name` plus metadata. The event name identifies w
           <tr><td><code>member/update</code></td><td>A member's role was changed.</td></tr>
           <tr><td><code>member/view</code></td><td>A team member's profile was opened.</td></tr>
           <tr><td><code>member_keypairs/view</code></td><td>A team member's keypair access was opened.</td></tr>
+          <tr><td><code>members/read</code></td><td>The team's members were read through the API.</td></tr>
           <tr><td><code>oauth_token/activate</code></td><td>An OAuth access token was activated.</td></tr>
           <tr><td><code>oauth_token/create</code></td><td>An OAuth access token was created.</td></tr>
           <tr><td><code>oauth_token/delete</code></td><td>An OAuth access token was deleted.</td></tr>
@@ -91,9 +94,10 @@ Events appear in Armor logs as `name` plus metadata. The event name identifies w
           <tr><td><code>settings_security/view</code></td><td>Security settings were opened.</td></tr>
           <tr><td><code>settings_slack/request</code></td><td>A Slack support-channel request was submitted.</td></tr>
           <tr><td><code>settings_slack/view</code></td><td>Support settings were opened.</td></tr>
-          <tr><td><code>settings_team/read</code></td><td>Team members, invitations, or join requests were read.</td></tr>
-          <tr><td><code>settings_team/view</code></td><td>The team settings page was opened.</td></tr>
           <tr><td><code>settings_tokens/view</code></td><td>Automation tokens were opened.</td></tr>
+          <tr><td><code>team/read</code></td><td>The team was read through the API.</td></tr>
+          <tr><td><code>team/view</code></td><td>The team page was opened.</td></tr>
+          <tr><td><code>teams/read</code></td><td>The list of teams a person is on was read through the API.</td></tr>
           <tr><td><code>user/create</code></td><td>A user signed up.</td></tr>
         </tbody>
 {% endcapture %}

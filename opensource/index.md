@@ -69,7 +69,7 @@ sponsorships:
 
 > Tools for environment variables, encryption, and agent identity
 
-[Dotenvx on GitHub](https://github.com/dotenvx)
+[Dotenvx on GitHub](https://github.com/dotenvx/dotenvx)
 
 ## Projects
 

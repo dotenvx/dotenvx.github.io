@@ -6,7 +6,7 @@
 {% if page.url == '/pulse/' %}{% assign main_pulse_section = true %}{% endif %}
 {% if page.url == '/custom/' %}{% assign main_custom_section = true %}{% endif %}
 {% assign main_whitepaper_url = '/whitepaper.pdf' | relative_url %}
-{% assign main_github_url = 'https://github.com/dotenvx' %}
+{% assign main_github_url = 'https://github.com/dotenvx/dotenvx' %}
 {% assign main_layout = page.main_layout | default: 'columns' %}
 {% if main_layout == 'columns' or main_layout == 'two-columns' %}{% assign main_multicolumn = true %}{% endif %}
 {% if page.url == '/blog/' or page.main_blog_post %}{% assign main_blog_section = true %}{% endif %}

@@ -40,8 +40,16 @@
     "href": "/docs/mcp/"
   },
   {
-    "label": "What changed in 3.0",
+    "label": "V3",
     "href": "/docs/v3/"
+  },
+  {
+    "label": "V2",
+    "href": "/docs/v2/"
+  },
+  {
+    "label": "V1",
+    "href": "/docs/v1/"
   },
   {
     "label": "Errors",

@@ -4,11 +4,19 @@ main_layout: single
 code_highlighting: true
 description: "Connect Dotenvx to Claude, ChatGPT or Codex, and ask for your Armor, Backup and Pulse in the chat."
 permalink: /docs/mcp/
+# The hero is a GIF, so links share one frame of it.
+image:
+  path: "/assets/img/screenshots/mcp/connect.png"
+  width: 1000
+  height: 1424
+og_image: false
 eyebrow: Docs
 eyebrow_href: "/docs/introduction/"
 ---
 
 Add Dotenvx to Claude, ChatGPT or Codex with one address.
+
+<p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/connect.gif' | relative_url }}" alt="Adding Dotenvx to a chat app: Plugins, Add, Add custom MCP server, the address https://app.dotenvx.com/mcp, and Connect. Then the chat is asked to show my Dotenvx armor, and answers with a castle and a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424"></p>
 
 ```text
 https://app.dotenvx.com/mcp
@@ -19,9 +27,10 @@ There is no key to paste. You sign in to Dotenvx in your browser and press Conne
 
 ## Claude
 
-1. Open [Customize → Connectors](https://claude.ai/customize/connectors) and click **Add custom connector**.
-2. Name it `Dotenvx` and enter `https://app.dotenvx.com/mcp`.
-3. Click **Add**, then **Connect**, and sign in.
+1. Open **Plugins**, click **Add**, then **Add custom connector**.
+2. Enter `https://app.dotenvx.com/mcp` and click **Continue**.
+3. Name it `Dotenvx`. Claude finds OAuth by itself. Click **Add**.
+4. Sign in and press **Connect**.
 
 On a Team or Enterprise plan, an owner adds it first under Organization settings → Connectors. Then each person connects.
 
@@ -31,7 +40,7 @@ Add it in Claude, as above. Claude Code has it too when you're logged in with th
 
 ## ChatGPT
 
-1. On the web, open [Plugins](https://chatgpt.com/plugins), click **+**, then **Add custom MCP server**.
+1. Open [Plugins](https://chatgpt.com/plugins), click **Add**, then **Add custom MCP server**.
 2. Fill in the form.
 
    | Field | Value |
@@ -41,7 +50,7 @@ Add it in Claude, as above. Claude Code has it too when you're logged in with th
    | Authentication | `OAuth` |
 
 3. Check **I understand and want to continue** and click **Create as a plugin**.
-4. Install the plugin, sign in, and press **Connect**.
+4. Sign in and press **Connect**.
 
 ## Codex
 

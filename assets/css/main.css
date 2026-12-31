@@ -54,6 +54,18 @@ body {
   color: var(--ink);
 }
 
+/* One line above the nav, on every page. It scrolls away; the nav stays. */
+.main-notice {
+  background: var(--dotenv-yellow);
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+}
+.main-notice a { display: block; padding: 6px var(--main-nav-gutter); color: #202017; text-decoration: none; }
+.main-notice strong { font-weight: 600; }
+.main-notice span { text-decoration: underline; text-underline-offset: 0.22em; }
+.main-notice a:focus-visible { outline: 2px solid #202017; outline-offset: -4px; }
+
 .main-header {
   position: sticky;
   z-index: 1;

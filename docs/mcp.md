@@ -23,8 +23,6 @@ https://app.dotenvx.com/mcp
 ```
 {: copy="https://app.dotenvx.com/mcp"}
 
-There is no key to paste. You sign in to Dotenvx in your browser and press Connect. Don't have an account? [Sign up](https://app.dotenvx.com/signup), it's free.
-
 ---
 
 ## Claude Desktop

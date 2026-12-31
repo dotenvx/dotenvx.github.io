@@ -36,7 +36,16 @@ On a Team or Enterprise plan, an owner adds it first under Organization settings
 
 ### Claude Code
 
-Add it in Claude, as above. Claude Code has it too when you're logged in with the same Claude account. Type `/mcp` to check.
+Added it in Claude already? Claude Code has it too when you're logged in with the same Claude account. Type `/mcp` to check.
+
+Or add it from your terminal.
+
+```console
+$ claude mcp add --transport http dotenvx https://app.dotenvx.com/mcp
+```
+{: copy="claude mcp add --transport http dotenvx https://app.dotenvx.com/mcp"}
+
+Then open Claude Code, type `/mcp`, pick `dotenvx` and sign in.
 
 ## ChatGPT
 

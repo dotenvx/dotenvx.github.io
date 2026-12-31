@@ -25,6 +25,8 @@ https://app.dotenvx.com/mcp
 
 There is no key to paste. You sign in to Dotenvx in your browser and press Connect. Don't have an account? [Sign up](https://app.dotenvx.com/signup), it's free.
 
+---
+
 ## Claude Desktop
 
 1. Open **Plugins**, click **Add**, then **Add custom connector**.
@@ -72,9 +74,11 @@ show my dotenvx armor
 
 <p><img class="main-image" src="{{ '/assets/img/screenshots/mcp/claude-code.gif' | relative_url }}" alt="Adding Dotenvx to Claude Code: claude mcp add in the terminal, claude, /mcp, Authenticate, and Connect in the browser. Then it is signed in, and show my dotenvx armor answers with a table of 9 keys, 40 days guarded and 5 members." width="1000" height="1424" loading="lazy"></p>
 
-## ChatGPT
+---
 
-1. Open [Plugins](https://chatgpt.com/plugins), click **Add**, then **Add custom MCP server**.
+## ChatGPT Desktop
+
+1. Open **Plugins**, click **Add**, then **Add custom MCP server**.
 2. Fill in the form.
 
    | Field | Value |
@@ -88,12 +92,34 @@ show my dotenvx armor
 
 ## Codex
 
+In your terminal, add Dotenvx.
+
 ```console
 $ codex mcp add dotenvx --url https://app.dotenvx.com/mcp
-$ codex mcp login dotenvx
 ```
-{: copy="codex mcp add dotenvx --url https://app.dotenvx.com/mcp
-codex mcp login dotenvx"}
+{: copy="codex mcp add dotenvx --url https://app.dotenvx.com/mcp"}
+
+Your browser opens. Sign in and press **Connect**.
+
+```text
+Successfully logged in.
+```
+
+Then open Codex.
+
+```console
+$ codex
+```
+{: copy="codex"}
+
+Now ask for your armor.
+
+```text
+show my dotenvx armor
+```
+{: copy="show my dotenvx armor"}
+
+---
 
 ## Ask
 
@@ -121,11 +147,3 @@ Every tool only reads.
 | `backup` | What is backed up and when, never the keys or files |
 | `pulse` | Your last 30 days and your stamps |
 | `docs` | These docs |
-
-## Private keys
-
-`armor_keyring` gives your agent a real private key, so it can run your app where it can't reach Armor itself, like in a sandbox. It follows the same rules as `dx run`: only keys you have access to, and a key that needs approval waits for it.
-
-## Disconnect
-
-Remove Dotenvx in the app you added it to. Then revoke its token under [User Tokens](https://app.dotenvx.com/account/tokens).

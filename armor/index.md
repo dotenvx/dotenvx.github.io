@@ -245,6 +245,8 @@ Dotenvx is SOC 2 Type II certified. Request the report and review our controls a
 
 ## Screenshots
 
+<p><a href="{{ '/assets/img/screenshots/armor/cli.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/cli.png' | relative_url }}" alt="A terminal: dx encrypt encrypts a .env file, dx armor up moves its private key to Armor, and dx run starts the app with the key from Armor." width="2000" height="2848" loading="lazy"></a></p>
+
 <p><a href="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}?v2"><img class="main-image" src="{{ '/assets/img/screenshots/armor/fortress.gif' | relative_url }}?v2" alt="The Dotenvx Armor page: a castle builds itself as keys and people are added, ending at 9 keys, 5 people and 40 days guarded." width="1000" height="1424" loading="lazy"></a></p>
 
 <p><a href="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}"><img class="main-image" src="{{ '/assets/img/screenshots/armor/key.png' | relative_url }}" alt="One key in Armor: its public key, who has access, and its custody in Armor, Vercel, GitHub Actions and AWS Secrets Manager." width="2000" height="2848" loading="lazy"></a></p>
